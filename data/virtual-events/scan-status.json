@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-11-28T20:41:05.556Z",
+  "startedAt": "2026-11-29T21:03:41.954Z",
   "mode": "daily",
   "sourceChecks": [
     {
@@ -15,20 +15,8 @@
       "eventsExtracted": 0
     },
     {
-      "source": "siemens",
-      "url": "https://www.siemens.com/en-us/content/automation-news-and-webinars/",
-      "status": "ok",
-      "eventsExtracted": 0
-    },
-    {
       "source": "nvidia",
       "url": "https://www.nvidia.com/en-us/events/events-robotics-virtual-learning-series/",
-      "status": "ok",
-      "eventsExtracted": 0
-    },
-    {
-      "source": "siemens",
-      "url": "https://www.siemens.com/en-us/events/sps-fair/",
       "status": "ok",
       "eventsExtracted": 0
     },
@@ -39,26 +27,8 @@
       "eventsExtracted": 0
     },
     {
-      "source": "universal-robots",
-      "url": "https://video.universal-robots.com/webinars",
-      "status": "ok",
-      "eventsExtracted": 0
-    },
-    {
       "source": "nvidia",
       "url": "https://www.nvidia.com/en-eu/about-nvidia/webinar-portal/",
-      "status": "ok",
-      "eventsExtracted": 0
-    },
-    {
-      "source": "siemens",
-      "url": "https://www.siemens.com/de-de/content/automation-news-and-webinars/",
-      "status": "ok",
-      "eventsExtracted": 0
-    },
-    {
-      "source": "universal-robots",
-      "url": "https://video.universal-robots.com/resources/um/script/libraries/feed-1.0.js",
       "status": "ok",
       "eventsExtracted": 0
     },
@@ -82,7 +52,13 @@
     },
     {
       "source": "siemens",
-      "url": "https://www.siemens.com/cs-cz/content/automation-news-and-webinars/",
+      "url": "https://www.siemens.com/en-us/content/automation-news-and-webinars/",
+      "status": "ok",
+      "eventsExtracted": 0
+    },
+    {
+      "source": "siemens",
+      "url": "https://www.siemens.com/en-us/events/sps-fair/",
       "status": "ok",
       "eventsExtracted": 0
     },
@@ -99,12 +75,6 @@
       "eventsExtracted": 0
     },
     {
-      "source": "siemens",
-      "url": "https://www.siemens.com/da-dk/content/automation-news-and-webinars/",
-      "status": "ok",
-      "eventsExtracted": 0
-    },
-    {
       "source": "nvidia",
       "url": "https://www.nvidia.com/pl-pl/about-nvidia/webinar-portal/",
       "status": "ok",
@@ -113,6 +83,36 @@
     {
       "source": "nvidia",
       "url": "https://www.nvidia.com/en-eu/events/",
+      "status": "ok",
+      "eventsExtracted": 0
+    },
+    {
+      "source": "siemens",
+      "url": "https://www.siemens.com/de-de/content/automation-news-and-webinars/",
+      "status": "ok",
+      "eventsExtracted": 0
+    },
+    {
+      "source": "universal-robots",
+      "url": "https://video.universal-robots.com/webinars",
+      "status": "ok",
+      "eventsExtracted": 0
+    },
+    {
+      "source": "siemens",
+      "url": "https://www.siemens.com/cs-cz/content/automation-news-and-webinars/",
+      "status": "ok",
+      "eventsExtracted": 0
+    },
+    {
+      "source": "siemens",
+      "url": "https://www.siemens.com/da-dk/content/automation-news-and-webinars/",
+      "status": "ok",
+      "eventsExtracted": 0
+    },
+    {
+      "source": "universal-robots",
+      "url": "https://video.universal-robots.com/resources/um/script/libraries/feed-1.0.js",
       "status": "ok",
       "eventsExtracted": 0
     },
@@ -159,6 +159,12 @@
       "eventsExtracted": 0
     },
     {
+      "source": "teradyne",
+      "url": "https://www.teradyne.com/",
+      "status": "ok",
+      "eventsExtracted": 0
+    },
+    {
       "source": "boston-dynamics",
       "url": "https://bostondynamics.com/",
       "status": "ok",
@@ -171,14 +177,8 @@
       "eventsExtracted": 0
     },
     {
-      "source": "teradyne",
-      "url": "https://www.teradyne.com/",
-      "status": "ok",
-      "eventsExtracted": 0
-    },
-    {
-      "source": "boston-dynamics",
-      "url": "https://bostondynamics.com/webinars/what-to-expect-when-automating-your-dock/",
+      "source": "fanuc",
+      "url": "https://www.fanucamerica.com/events/acte-2026",
       "status": "ok",
       "eventsExtracted": 0
     },
@@ -190,7 +190,43 @@
     },
     {
       "source": "boston-dynamics",
+      "url": "https://bostondynamics.com/webinars/what-to-expect-when-automating-your-dock/",
+      "status": "ok",
+      "eventsExtracted": 0
+    },
+    {
+      "source": "fanuc",
+      "url": "https://www.fanucamerica.com/uploads/events/logos/FANUC-North-Carolina-Open-House_EmailHeaderGraphic.jpg?fit=contain&format=auto&quality=78&width=280&s=vxk0HrYLvry8S8QsT3Zn0yzeeNnEi29BqDtcwQ4r5YY",
+      "status": "ok",
+      "eventsExtracted": 0
+    },
+    {
+      "source": "teradyne",
+      "url": "https://www.teradyne.com/comments/feed/",
+      "status": "ok",
+      "eventsExtracted": 0
+    },
+    {
+      "source": "boston-dynamics",
       "url": "https://bostondynamics.com/events/",
+      "status": "ok",
+      "eventsExtracted": 0
+    },
+    {
+      "source": "fanuc",
+      "url": "https://www.fanucamerica.com/events/north-carolina-open-house",
+      "status": "ok",
+      "eventsExtracted": 0
+    },
+    {
+      "source": "teradyne",
+      "url": "https://investors.teradyne.com/news-events/press-releases/detail/443/teradyne-introduces-integrated-test-solution-for-ai-and-data-center-devices-in-collaboration-with-tokyo-electron",
+      "status": "ok",
+      "eventsExtracted": 0
+    },
+    {
+      "source": "fanuc",
+      "url": "https://www.fanucamerica.com/uploads/events/logos/pri.png?fit=contain&format=auto&quality=78&width=280&s=RPErb-KtoPHTYAf_zdQjGYqYCc-_TZc-zeno0A9ZQaQ",
       "status": "ok",
       "eventsExtracted": 0
     },
@@ -202,43 +238,7 @@
     },
     {
       "source": "teradyne",
-      "url": "https://www.teradyne.com/comments/feed/",
-      "status": "ok",
-      "eventsExtracted": 0
-    },
-    {
-      "source": "teradyne",
-      "url": "https://investors.teradyne.com/news-events/press-releases/detail/443/teradyne-introduces-integrated-test-solution-for-ai-and-data-center-devices-in-collaboration-with-tokyo-electron",
-      "status": "ok",
-      "eventsExtracted": 0
-    },
-    {
-      "source": "teradyne",
       "url": "https://investors.teradyne.com/news-events/press-releases/detail/456/teradyne-introduces-omnyx-edge-inline-board-test-for-physical-and-edge-ai",
-      "status": "ok",
-      "eventsExtracted": 0
-    },
-    {
-      "source": "fanuc",
-      "url": "https://www.fanucamerica.com/events/acte-2026",
-      "status": "ok",
-      "eventsExtracted": 0
-    },
-    {
-      "source": "fanuc",
-      "url": "https://www.fanucamerica.com/uploads/events/logos/FANUC-North-Carolina-Open-House_EmailHeaderGraphic.jpg?fit=contain&format=auto&quality=78&width=280&s=vxk0HrYLvry8S8QsT3Zn0yzeeNnEi29BqDtcwQ4r5YY",
-      "status": "ok",
-      "eventsExtracted": 0
-    },
-    {
-      "source": "fanuc",
-      "url": "https://www.fanucamerica.com/events/north-carolina-open-house",
-      "status": "ok",
-      "eventsExtracted": 0
-    },
-    {
-      "source": "fanuc",
-      "url": "https://www.fanucamerica.com/uploads/events/logos/pri.png?fit=contain&format=auto&quality=78&width=280&s=RPErb-KtoPHTYAf_zdQjGYqYCc-_TZc-zeno0A9ZQaQ",
       "status": "ok",
       "eventsExtracted": 0
     },
@@ -267,12 +267,6 @@
       "error": "HTTP 403: https://www.ptc.com/"
     },
     {
-      "source": "intrinsic",
-      "url": "https://www.intrinsic.ai/",
-      "status": "ok",
-      "eventsExtracted": 0
-    },
-    {
       "source": "mathworks",
       "url": "https://www.mathworks.com/",
       "status": "failed",
@@ -283,6 +277,12 @@
       "url": "https://www.automate.org/webinars/upcoming-webinars",
       "status": "failed",
       "error": "HTTP 403: https://www.automate.org/webinars/upcoming-webinars"
+    },
+    {
+      "source": "intrinsic",
+      "url": "https://www.intrinsic.ai/",
+      "status": "ok",
+      "eventsExtracted": 0
     },
     {
       "source": "intrinsic",
@@ -315,14 +315,26 @@
       "eventsExtracted": 0
     },
     {
+      "source": "ros-industrial",
+      "url": "https://rosindustrial.org/events",
+      "status": "ok",
+      "eventsExtracted": 0
+    },
+    {
       "source": "massrobotics",
       "url": "https://www.massrobotics.org/",
       "status": "ok",
       "eventsExtracted": 0
     },
     {
-      "source": "ros-industrial",
-      "url": "https://rosindustrial.org/events",
+      "source": "ieee-ras",
+      "url": "https://www.ieee-ras.org/events/category/conferences/",
+      "status": "ok",
+      "eventsExtracted": 2
+    },
+    {
+      "source": "ieee-ras",
+      "url": "https://www.ieee-ras.org/wp-json/tribe/events/v1/",
       "status": "ok",
       "eventsExtracted": 0
     },
@@ -333,8 +345,50 @@
       "eventsExtracted": 0
     },
     {
+      "source": "ieee-ras",
+      "url": "https://www.ieee-ras.org/events/category/important-dates/deadlines/",
+      "status": "ok",
+      "eventsExtracted": 0
+    },
+    {
+      "source": "ros-industrial",
+      "url": "https://rosindustrial.org/events/2026/12/2/ros-i-eu-workshops-dec-2026?format=ical",
+      "status": "ok",
+      "eventsExtracted": 0
+    },
+    {
+      "source": "ros-industrial",
+      "url": "https://rosindustrial.org/events/2026/12/3/ros-industrial-conference-europe-2026",
+      "status": "ok",
+      "eventsExtracted": 0
+    },
+    {
+      "source": "ieee-ras",
+      "url": "https://www.ieee-ras.org/events/category/important-dates/",
+      "status": "ok",
+      "eventsExtracted": 0
+    },
+    {
+      "source": "ieee-ras",
+      "url": "https://www.ieee-ras.org/feed/",
+      "status": "ok",
+      "eventsExtracted": 0
+    },
+    {
+      "source": "ros-industrial",
+      "url": "https://rosindustrial.org/events/2026/12/3/ros-industrial-conference-europe-2026?format=ical",
+      "status": "ok",
+      "eventsExtracted": 0
+    },
+    {
       "source": "massrobotics",
       "url": "https://www.massrobotics.org/wp-json/tribe/events/v1/",
+      "status": "ok",
+      "eventsExtracted": 0
+    },
+    {
+      "source": "ros-industrial",
+      "url": "https://rosindustrial.org/events/2024/ros-industrial-conference-2024",
       "status": "ok",
       "eventsExtracted": 0
     },
@@ -352,13 +406,19 @@
     },
     {
       "source": "ros-industrial",
-      "url": "https://rosindustrial.org/events/2026/12/2/ros-i-eu-workshops-dec-2026?format=ical",
+      "url": "https://rosindustrial.org/events/2025/11/17/ros-industrial-conference-europe-2025",
       "status": "ok",
       "eventsExtracted": 0
     },
     {
       "source": "massrobotics",
       "url": "https://www.massrobotics.org/wp-content/plugins/events-calendar-pro/build/css/tribe-events-pro-mini-calendar-block.css?ver=7.8.5",
+      "status": "ok",
+      "eventsExtracted": 0
+    },
+    {
+      "source": "ieee-ras",
+      "url": "https://www.ieee-ras.org/comments/feed/",
       "status": "ok",
       "eventsExtracted": 0
     },
@@ -370,7 +430,7 @@
     },
     {
       "source": "ros-industrial",
-      "url": "https://rosindustrial.org/events/2026/12/3/ros-industrial-conference-europe-2026",
+      "url": "https://rosindustrial.org/events/2026/10/27/ros-i-apac-summit-amp-switch-beyond-2026-r8ysx-cb4hm",
       "status": "ok",
       "eventsExtracted": 0
     },
@@ -388,67 +448,7 @@
     },
     {
       "source": "ros-industrial",
-      "url": "https://rosindustrial.org/events/2026/12/3/ros-industrial-conference-europe-2026?format=ical",
-      "status": "ok",
-      "eventsExtracted": 0
-    },
-    {
-      "source": "ros-industrial",
-      "url": "https://rosindustrial.org/events/2024/ros-industrial-conference-2024",
-      "status": "ok",
-      "eventsExtracted": 0
-    },
-    {
-      "source": "ros-industrial",
-      "url": "https://rosindustrial.org/events/2025/11/17/ros-industrial-conference-europe-2025",
-      "status": "ok",
-      "eventsExtracted": 0
-    },
-    {
-      "source": "ros-industrial",
-      "url": "https://rosindustrial.org/events/2026/10/27/ros-i-apac-summit-amp-switch-beyond-2026-r8ysx-cb4hm",
-      "status": "ok",
-      "eventsExtracted": 0
-    },
-    {
-      "source": "ros-industrial",
       "url": "https://rosindustrial.org/events/2026/10/27/ros-i-apac-summit-amp-switch-beyond-2026-r8ysx-cb4hm?format=ical",
-      "status": "ok",
-      "eventsExtracted": 0
-    },
-    {
-      "source": "ieee-ras",
-      "url": "https://www.ieee-ras.org/events/category/conferences/",
-      "status": "ok",
-      "eventsExtracted": 2
-    },
-    {
-      "source": "ieee-ras",
-      "url": "https://www.ieee-ras.org/wp-json/tribe/events/v1/",
-      "status": "ok",
-      "eventsExtracted": 0
-    },
-    {
-      "source": "ieee-ras",
-      "url": "https://www.ieee-ras.org/events/category/important-dates/deadlines/",
-      "status": "ok",
-      "eventsExtracted": 0
-    },
-    {
-      "source": "ieee-ras",
-      "url": "https://www.ieee-ras.org/events/category/important-dates/",
-      "status": "ok",
-      "eventsExtracted": 0
-    },
-    {
-      "source": "ieee-ras",
-      "url": "https://www.ieee-ras.org/feed/",
-      "status": "ok",
-      "eventsExtracted": 0
-    },
-    {
-      "source": "ieee-ras",
-      "url": "https://www.ieee-ras.org/comments/feed/",
       "status": "ok",
       "eventsExtracted": 0
     },
@@ -507,12 +507,6 @@
       "eventsExtracted": 0
     },
     {
-      "source": "cmu-ri",
-      "url": "https://www.ri.cmu.edu/",
-      "status": "ok",
-      "eventsExtracted": 0
-    },
-    {
       "source": "fraunhofer-ipa",
       "url": "https://www.ipa.fraunhofer.de/de/presse/rss-feeds/rss-presse.rss",
       "status": "ok",
@@ -527,6 +521,12 @@
     {
       "source": "fraunhofer-ipa",
       "url": "https://www.ipa.fraunhofer.de/en/Events/2026/biointelligence_insights.html",
+      "status": "ok",
+      "eventsExtracted": 0
+    },
+    {
+      "source": "cmu-ri",
+      "url": "https://www.ri.cmu.edu/",
       "status": "ok",
       "eventsExtracted": 0
     },
@@ -579,12 +579,6 @@
       "eventsExtracted": 0
     },
     {
-      "source": "agility",
-      "url": "https://www.agilityrobotics.com/",
-      "status": "ok",
-      "eventsExtracted": 0
-    },
-    {
       "source": "figure",
       "url": "https://www.figure.ai/",
       "status": "ok",
@@ -595,6 +589,12 @@
       "url": "https://www.physicalintelligence.company/",
       "status": "failed",
       "error": "HTTP 429: https://www.physicalintelligence.company/"
+    },
+    {
+      "source": "agility",
+      "url": "https://www.agilityrobotics.com/",
+      "status": "ok",
+      "eventsExtracted": 0
     },
     {
       "source": "covariant",
@@ -615,14 +615,14 @@
       "eventsExtracted": 0
     },
     {
-      "source": "foxglove",
-      "url": "https://foxglove.dev/rss.xml",
+      "source": "skild",
+      "url": "https://www.skild.ai/",
       "status": "ok",
       "eventsExtracted": 0
     },
     {
-      "source": "skild",
-      "url": "https://www.skild.ai/",
+      "source": "foxglove",
+      "url": "https://foxglove.dev/rss.xml",
       "status": "ok",
       "eventsExtracted": 0
     },
@@ -633,14 +633,14 @@
       "error": "HTTP 403: https://www.anybotics.com/"
     },
     {
-      "source": "moveit",
-      "url": "https://picknik.ai/",
+      "source": "roboflow",
+      "url": "https://roboflow.com/",
       "status": "ok",
       "eventsExtracted": 0
     },
     {
       "source": "moveit",
-      "url": "https://picknik.ai/events",
+      "url": "https://picknik.ai/",
       "status": "ok",
       "eventsExtracted": 0
     },
@@ -651,8 +651,8 @@
       "eventsExtracted": 0
     },
     {
-      "source": "roboflow",
-      "url": "https://roboflow.com/",
+      "source": "moveit",
+      "url": "https://picknik.ai/events",
       "status": "ok",
       "eventsExtracted": 0
     },
@@ -699,20 +699,26 @@
       "error": "HTTP 429: https://www.cognex.com/"
     },
     {
+      "source": "basler",
+      "url": "https://www.baslerweb.com/",
+      "status": "failed",
+      "error": "HTTP 406: https://www.baslerweb.com/"
+    },
+    {
       "source": "yaskawa",
       "url": "https://www.motoman.com/",
       "status": "ok",
       "eventsExtracted": 0
     },
     {
-      "source": "kuka",
-      "url": "https://www.kuka.com/",
+      "source": "yaskawa",
+      "url": "https://www.motoman.com/about/media-center/events/archive",
       "status": "ok",
       "eventsExtracted": 0
     },
     {
-      "source": "yaskawa",
-      "url": "https://www.motoman.com/about/media-center/events/archive",
+      "source": "kuka",
+      "url": "https://www.kuka.com/",
       "status": "ok",
       "eventsExtracted": 0
     },
@@ -727,12 +733,6 @@
       "url": "https://www.motoman.com/about/media-center/events",
       "status": "ok",
       "eventsExtracted": 0
-    },
-    {
-      "source": "basler",
-      "url": "https://www.baslerweb.com/",
-      "status": "failed",
-      "error": "HTTP 406: https://www.baslerweb.com/"
     },
     {
       "source": "kuka",
@@ -753,14 +753,20 @@
       "eventsExtracted": 0
     },
     {
+      "source": "infineon",
+      "url": "https://www.infineon.com/event/webinar/2026/robotics-webinar-series",
+      "status": "ok",
+      "eventsExtracted": 0
+    },
+    {
       "source": "open-robotics",
       "url": "https://www.openrobotics.org/",
       "status": "ok",
       "eventsExtracted": 0
     },
     {
-      "source": "infineon",
-      "url": "https://www.infineon.com/event/webinar/2026/robotics-webinar-series",
+      "source": "ansys",
+      "url": "https://ansys.synopsys.com/events/industrial-equipment-webinar-series",
       "status": "ok",
       "eventsExtracted": 0
     },
@@ -777,14 +783,14 @@
       "eventsExtracted": 0
     },
     {
-      "source": "infineon",
-      "url": "https://www.infineon.com/event/oktobertech",
+      "source": "beckhoff",
+      "url": "https://www.beckhoff.com/en-en/support/webinars/",
       "status": "ok",
       "eventsExtracted": 0
     },
     {
-      "source": "beckhoff",
-      "url": "https://www.beckhoff.com/en-en/support/webinars/",
+      "source": "infineon",
+      "url": "https://www.infineon.com/event/oktobertech",
       "status": "ok",
       "eventsExtracted": 0
     },
@@ -808,7 +814,7 @@
     },
     {
       "source": "ansys",
-      "url": "https://ansys.synopsys.com/events/industrial-equipment-webinar-series",
+      "url": "https://ansys.synopsys.com/en-gb/events/industrial-equipment-webinar-series",
       "status": "ok",
       "eventsExtracted": 0
     },
@@ -825,32 +831,26 @@
       "eventsExtracted": 0
     },
     {
-      "source": "infineon",
-      "url": "https://www.infineon.com/event/webinar/2026",
-      "status": "ok",
-      "eventsExtracted": 0
-    },
-    {
-      "source": "infineon",
-      "url": "https://www.infineon.com/event/webinar/2026/barometric_absolute_pressure_sensors_drones?intc=202610_glob_en_es.p.pressure&type=virtualeventplatformreferral&intcid=intc0159760001&aid=ai015976",
-      "status": "ok",
-      "eventsExtracted": 0
-    },
-    {
       "source": "beckhoff",
       "url": "https://www.beckhoff.com/de-ch/support/webinare/",
       "status": "ok",
       "eventsExtracted": 0
     },
     {
-      "source": "ansys",
-      "url": "https://ansys.synopsys.com/en-gb/events/industrial-equipment-webinar-series",
+      "source": "infineon",
+      "url": "https://www.infineon.com/event/webinar/2026",
       "status": "ok",
       "eventsExtracted": 0
     },
     {
       "source": "beckhoff",
       "url": "https://www.beckhoff.com/en-gb/support/webinars/",
+      "status": "ok",
+      "eventsExtracted": 0
+    },
+    {
+      "source": "infineon",
+      "url": "https://www.infineon.com/event/webinar/2026/barometric_absolute_pressure_sensors_drones?intc=202610_glob_en_es.p.pressure&type=virtualeventplatformreferral&intcid=intc0159760001&aid=ai015976",
       "status": "ok",
       "eventsExtracted": 0
     },
