@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-30",
+  "verifiedAt": "2026-12-01T12:27:38.409033+00:00",
+  "markets": [
+    {
+      "mic": "XJPX",
+      "timeZone": "Asia/Tokyo",
+      "sourceUrl": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/index.html",
+      "evidence": "The official 2026 calendar lists November 3 and 23 as holidays; November 30 is a normal Monday.",
+      "session": "open",
+      "carryForward": false
+    },
+    {
+      "mic": "XSHE",
+      "timeZone": "Asia/Shanghai",
+      "sourceUrl": "https://www.szse.cn/disclosure/notice/general/t20251222_618087.html",
+      "evidence": "The official 2026 annual holiday notice was retrieved on December 1 and lists no November closure. Both requested-date Shenzhen closes were received.",
+      "session": "open",
+      "carryForward": false
+    },
+    {
+      "mic": "XNAS",
+      "timeZone": "America/New_York",
+      "sourceUrl": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+      "evidence": "Official US cash-market calendars list Thanksgiving on November 26 and an early close November 27. November 30 is a normal Monday session; date-specific closes received.",
+      "session": "open",
+      "carryForward": false
+    },
+    {
+      "mic": "XNYS",
+      "timeZone": "America/New_York",
+      "sourceUrl": "https://www.nyse.com/trade/hours-calendars",
+      "evidence": "Official US cash-market calendars list Thanksgiving on November 26 and an early close November 27. November 30 is a normal Monday session; date-specific closes received.",
+      "session": "open",
+      "carryForward": false
+    },
+    {
+      "mic": "XETR",
+      "timeZone": "Europe/Berlin",
+      "sourceUrl": "https://www.cashmarket.deutsche-boerse.com/cash-en/trading/trading-calendar-and-trading-hours",
+      "evidence": "Official 2026 non-trading-day list has no November closure. November 30 is a normal Monday.",
+      "session": "open",
+      "carryForward": false
+    },
+    {
+      "mic": "XSTO",
+      "timeZone": "Europe/Stockholm",
+      "sourceUrl": "https://www.nasdaq.com/european-market-activity/trading-hours",
+      "evidence": "Official Stockholm 2026 closure and half-day lists have no November 30 exception.",
+      "session": "open",
+      "carryForward": false
+    },
+    {
+      "mic": "INDX",
+      "timeZone": "America/New_York",
+      "sourceUrl": "https://www.nyse.com/trade/hours-calendars",
+      "additionalSourceUrl": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+      "session": "open",
+      "carryForward": false,
+      "evidence": "Official US cash-market calendars list Thanksgiving on November 26 and an early close November 27. November 30 is a normal Monday session; date-specific closes received."
+    }
+  ],
+  "requiredDateObservationsReceived": 17,
+  "verifiedClosureCarries": 0
+}
