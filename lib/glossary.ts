@@ -2,7 +2,8 @@
 import entries from "@/content/physical-ai-glossary/entries.json";
 import controls from "@/content/physical-ai-glossary/publication.json";
 import { glossaryTargetPhrases } from "@/lib/glossary-linking";
-import { getGlossaryVideo, getGlossaryVideoSchema } from "@/lib/glossary-video";
+import { getGlossaryVideo } from "@/lib/glossary-video";
+import { getYouTubeVideoSchema } from "@/lib/youtube-video";
 import {
   GLOSSARY_PATH, glossaryEditorialIssues, glossaryReleaseIssues, glossaryRevision,
   publishedGlossaryArticles, validateGlossary,
@@ -91,7 +92,7 @@ export function getGlossarySchema(article: GlossaryArticle) {
       { "@type": "ListItem", position: 1, name: "Physical AI Glossary", item: hubUrl },
       { "@type": "ListItem", position: 2, name: article.displayName, item: url },
     ] },
-    ...(video ? [getGlossaryVideoSchema(video, url)] : []),
+    ...(video ? [getYouTubeVideoSchema(video, url)] : []),
   ] };
 }
 

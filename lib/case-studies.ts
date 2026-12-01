@@ -6,6 +6,7 @@ import { roboticPalletizersDeepDive } from "@/lib/robotic-palletizers";
 import { fccSupplyChainDeepDive } from "@/lib/fcc-supply-chain";
 import { robotPoliciesDeepDive } from "@/lib/robot-policies";
 import type { ArticleTaxonomy } from "@/lib/content-taxonomy";
+import type { YouTubeVideo } from "@/lib/youtube-video";
 import { humanoidAnatomyDeepDive } from "@/lib/humanoid-anatomy";
 import { mexicoAutomationDeepDive } from "@/lib/mexico-automation";
 import { antiochDeepDive } from "@/lib/antioch";
@@ -346,6 +347,7 @@ export type CaseStudyArticle = {
   imageCaption?: string;
   imageFit?: "cover" | "contain";
   seoDescription: string;
+  video?: YouTubeVideo;
   tags?: string[];
   linkedinUrl?: string;
   author?: {
@@ -16879,6 +16881,14 @@ export const caseStudies: CaseStudyArticle[] = [
       "Edge AI agriculture deployment with drones, field sensors, on-site compute, and an operations laptop in a farm environment.",
     seoDescription:
       "How Edge AI and onboard NVIDIA Jetson processors helped reduce herbicide waste, improve targeting, and drive per-acre savings in modern agriculture.",
+    video: {
+      youtube_video_id: "o9clSgigys0",
+      title: "How John Deere Saved 31 Million Gallons Using Edge AI",
+      description: "Black Scarab explains how John Deere’s See & Spray system uses onboard cameras and edge AI to apply herbicide selectively.",
+      thumbnail_url: "https://i.ytimg.com/vi/o9clSgigys0/maxresdefault.jpg",
+      upload_date: "2026-05-03T20:42:56-07:00",
+      duration_seconds: 97,
+    },
     sections: [
       {
         paragraphs: [
