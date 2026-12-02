@@ -19,7 +19,7 @@ export default function JoinTalentPage() {
         <section className={`${styles.content} ${styles.joinPage}`} aria-labelledby="join-title">
           <Link className={styles.backLink} href="/talent">Back to Talent</Link>
           <h1 id="join-title">Join the network</h1>
-          <p className={styles.deck}>For independent freelancers and consultants working in physical AI.</p>
+          <p className={styles.deck}>For independent engineers, specialists, and consultants working in physical AI.</p>
           <TalentProfileForm />
         </section>
         <SiteFooter />

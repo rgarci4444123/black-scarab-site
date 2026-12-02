@@ -12,7 +12,7 @@ import styles from "./talent.module.css";
 
 export const metadata: Metadata = {
   title: "Physical AI Talent Network",
-  description: "Find freelance engineers and specialists for robotics, edge AI, and industrial deployment.",
+  description: "Find independent engineers and specialists for robotics, edge AI, and industrial deployment.",
   robots: { index: false },
 };
 
@@ -28,8 +28,7 @@ export default function TalentPage() {
               <h1 id="talent-title">Find talent for physical AI<span>.</span></h1>
               <p className={styles.deck}>Independent engineers and specialists for robotics, edge AI, and deployment.</p>
               <div className={styles.heroActions}>
-                <a className={styles.primary} href="#freelancers">Browse talent</a>
-                <Link className={styles.secondary} href="/talent/join">Join the network</Link>
+                <Link className={styles.primary} href="/talent/join">Join the network</Link>
               </div>
             </div>
             <figure className={styles.heroMedia}>
@@ -37,10 +36,10 @@ export default function TalentPage() {
             </figure>
           </section>
           <nav className={styles.sectionLinks} aria-label="Talent sections">
-            <a href="#freelancers" aria-current="location">Freelance Network</a>
+            <a href="#freelancers" aria-current="location">Talent Network</a>
             <Link href="/career-paths">Career Paths</Link>
           </nav>
-          <TalentDirectory profiles={approvedTalent} sampleProfiles={process.env.NODE_ENV === "development" ? sampleProfiles : []} />
+          <TalentDirectory profiles={[...approvedTalent, ...sampleProfiles]} />
           <ListingOwnerContact listing="Talent profile" />
         </div>
         <SiteFooter />

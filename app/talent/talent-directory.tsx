@@ -48,16 +48,18 @@ function ProfileCard({ profile, onOpen }: { profile: TalentProfile; onOpen: () =
       </div>
       <p className={styles.summary}>{profile.summary}</p>
       <Skills skills={profile.skills} />
-      <div className={styles.cardFooter}>
-        <button type="button" className={styles.textAction} aria-label={`View profile: ${profile.name}`} onClick={onOpen}>
-          View profile
-        </button>
-      </div>
+      <button
+        type="button"
+        className={styles.cardTrigger}
+        aria-label={`View profile: ${profile.name}`}
+        aria-haspopup="dialog"
+        onClick={onOpen}
+      />
     </article>
   );
 }
 
-export default function TalentDirectory({ profiles, sampleProfiles }: { profiles: TalentProfile[]; sampleProfiles: TalentProfile[] }) {
+export default function TalentDirectory({ profiles }: { profiles: TalentProfile[] }) {
   const [query, setQuery] = useState("");
   const [specialty, setSpecialty] = useState("");
   const [availability, setAvailability] = useState("");
@@ -69,7 +71,7 @@ export default function TalentDirectory({ profiles, sampleProfiles }: { profiles
   }, [activeProfile]);
 
   const keywords = query.toLowerCase().trim().split(/\s+/).filter(Boolean);
-  const filtered = [...sampleProfiles, ...profiles].filter((profile) => {
+  const filtered = profiles.filter((profile) => {
     if (specialty && profile.specialty !== specialty && profile.secondarySpecialty !== specialty) return false;
     if (availability && profile.availability !== availability) return false;
     const searchable = [profile.name, profile.headline, profile.location, profile.workMode, profile.specialty, profile.secondarySpecialty, ...profile.skills].join(" ").toLowerCase();
@@ -85,8 +87,8 @@ export default function TalentDirectory({ profiles, sampleProfiles }: { profiles
 
   return (
     <section id="freelancers" className={styles.directory} aria-labelledby="freelancers-title">
-      <h2 id="freelancers-title" className={styles.directoryTitle}>Browse freelancers</h2>
-      <div className={styles.filters} role="search" aria-label="Find freelance talent">
+      <h2 id="freelancers-title" className={styles.directoryTitle}>Browse talent</h2>
+      <div className={styles.filters} role="search" aria-label="Find talent">
         <label className={styles.field}>Search
           <input type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Name, skill, or location" />
         </label>

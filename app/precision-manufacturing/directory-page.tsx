@@ -24,6 +24,10 @@ export default function DirectoryPage({ sectionLabel = "U.S. supplier directory"
               <p className={styles.eyebrow}>{sectionLabel}</p>
               <h1 id="manufacturing-title">{directoryTitle}<span aria-hidden="true">.</span></h1>
               <p className={styles.intro}>{directoryDescription}</p>
+              <div className={styles.shopInvitation}>
+                <Link href={intakePath}>Feature your shop</Link>
+                <p>Get listed and share your story.</p>
+              </div>
             </div>
             <figure className={styles.heroMedia}>
               <Image
@@ -35,13 +39,6 @@ export default function DirectoryPage({ sectionLabel = "U.S. supplier directory"
               />
             </figure>
           </section>
-          <aside className={styles.shopInvitation} aria-label="For shop owners">
-            <div>
-              <p className={styles.eyebrow}>For shop owners</p>
-              <p>Get listed and tell buyers what your shop does best.</p>
-            </div>
-            <Link href={intakePath}>Feature your shop</Link>
-          </aside>
           <ManufacturingDirectory companies={[...approvedShops.map(({ company }) => company), ...companies]} />
           <ListingOwnerContact listing="Shop listing" />
         </div>
