@@ -22,7 +22,8 @@ function listingDetails(item: Extract<PilotItem, { kind: "Shop" | "Talent" }>) {
     const profile = item.profile;
     return [
       entry("Headline", profile.headline), entry("Location", profile.location), entry("Work mode", profile.workMode),
-      entry("Specialty", profile.specialty), entry("Availability", profile.availability), entry("Skills", profile.skills),
+      entry("Primary specialty", profile.specialty), entry("Secondary specialty", profile.secondarySpecialty),
+      entry("Availability", profile.availability), entry("Skills", profile.skills),
       entry("Portfolio", profile.portfolio), entry("About", profile.summary),
     ].filter(Boolean).join("\n");
   }
@@ -62,6 +63,7 @@ export function makeReviewEmail(item: PilotItem, email: string, id: string, to: 
       text: [
         `${title}\nSubmission ID: ${id}\nContact email: ${email}`,
         listingDetails(item),
+        item.kind === "Talent" && item.feedback ? `Intake feedback: ${item.feedback}` : "",
         attachments.length ? `Attachments: ${attachments.map(({ filename }) => filename).join(", ")}` : "",
         item.kind === "Shop"
           ? "To review in Codex, paste this email into the Black Scarab project and ask for a draft listing and story. Attach the photo if one was submitted."

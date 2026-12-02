@@ -1,4 +1,4 @@
-import { availabilityOptions, specialties, specialtySkills, workModes, type TalentProfile } from "@/app/talent/talent-data";
+import { availabilityOptions, specialties, skillsForSpecialties, workModes, type TalentProfile } from "@/app/talent/talent-data";
 import { photoDataLimit } from "./attachments";
 import companies from "@/app/precision-manufacturing/companies.json";
 import {
@@ -7,7 +7,7 @@ import {
 } from "@/app/precision-manufacturing/shop-intake";
 
 export type PilotItem =
-  | { kind: "Talent"; profile: TalentProfile; photo?: string; resume?: string }
+  | { kind: "Talent"; profile: TalentProfile; photo?: string; resume?: string; feedback?: string }
   | { kind: "Shop"; preview: ShopPreview }
   | { kind: "Introduction"; name: string; message: string; target: string; title: string };
 
@@ -67,12 +67,16 @@ function webAddress(value: unknown, required = false) {
 export function talentItem(value: unknown, id: string): Extract<PilotItem, { kind: "Talent" }> {
   const profile = object(value);
   const specialty = oneOf(profile.specialty, specialties, "specialty");
-  const skills = selections(profile.skills, specialtySkills[specialty]);
+  const secondarySpecialty = profile.secondarySpecialty === undefined
+    ? undefined
+    : oneOf(profile.secondarySpecialty, specialties, "secondary specialty");
+  if (secondarySpecialty === specialty) throw new PilotInputError("Choose a different secondary specialty.");
+  const skills = selections(profile.skills, skillsForSpecialties(specialty, secondarySpecialty));
   if (!skills.length) throw new PilotInputError("Choose at least one skill.");
   return {
     kind: "Talent",
     profile: {
-      id, skills, specialty,
+      id, skills, specialty, secondarySpecialty,
       name: field(profile.name, "name", 90),
       headline: field(profile.headline, "headline", 100),
       location: field(profile.location, "location", 100),

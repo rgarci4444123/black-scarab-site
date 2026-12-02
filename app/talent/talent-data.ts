@@ -9,6 +9,10 @@ export const specialtySkills = {
 
 export type Specialty = keyof typeof specialtySkills;
 export const specialties = Object.keys(specialtySkills) as Specialty[];
+export function skillsForSpecialties(primary: Specialty, secondary?: Specialty) {
+  return [...new Set([...specialtySkills[primary], ...(secondary ? specialtySkills[secondary] : [])])];
+}
+
 export const availabilityOptions = ["Available now", "Available soon", "Limited availability"] as const;
 export const workModes = ["Remote", "On-site", "Hybrid"] as const;
 
@@ -19,6 +23,7 @@ export type TalentProfile = {
   location: string;
   workMode: (typeof workModes)[number];
   specialty: Specialty;
+  secondarySpecialty?: Specialty;
   availability: (typeof availabilityOptions)[number];
   skills: string[];
   summary: string;

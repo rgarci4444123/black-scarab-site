@@ -10,7 +10,7 @@ For local preview, run `npm run dev -- --hostname 127.0.0.1 --port 3065`. Develo
 
 ## Review in Codex
 
-1. Paste the submission email into the Black Scarab project and attach the shop or profile photo if supplied. Ask for a local draft. A Talent resume goes to the review inbox as a PDF and stays out of the public listing.
+1. Paste the submission email into the Black Scarab project and attach the shop or profile photo if supplied. Ask for a local draft. Talent resumes and intake feedback go to the review inbox. Use feedback to refine the checklist.
 2. Check the directory tags and read the preview. Approve publishing in the chat once it’s ready.
 3. Add the approved profile or shop to `lib/directory-pilot/listings.ts`. Use the **Submission ID** from the review email as the profile ID or shop slug, and store any approved shop photo in `public/images/precision-manufacturing/companies/`. Keep contact emails in Gmail.
 4. Deploy the approved change and check the listing on the public site.

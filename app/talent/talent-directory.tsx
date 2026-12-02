@@ -80,10 +80,10 @@ export default function TalentDirectory({ profiles, sampleProfiles }: { profiles
 
   const keywords = query.toLowerCase().trim().split(/\s+/).filter(Boolean);
   const filtered = [...sampleProfiles, ...profiles].filter((profile) => {
-    if (specialty && profile.specialty !== specialty) return false;
+    if (specialty && profile.specialty !== specialty && profile.secondarySpecialty !== specialty) return false;
     if (availability && profile.availability !== availability) return false;
     if (savedOnly && !shortlist.includes(profile.id)) return false;
-    const searchable = [profile.name, profile.headline, profile.location, profile.workMode, profile.specialty, ...profile.skills].join(" ").toLowerCase();
+    const searchable = [profile.name, profile.headline, profile.location, profile.workMode, profile.specialty, profile.secondarySpecialty, ...profile.skills].join(" ").toLowerCase();
     return keywords.every((word) => searchable.includes(word));
   });
   const hasFilters = Boolean(query || specialty || availability || savedOnly);
@@ -144,7 +144,7 @@ export default function TalentDirectory({ profiles, sampleProfiles }: { profiles
           ))}
         </div>
       ) : (
-        <p className={styles.empty}>{savedOnly && shortlist.length === 0 ? "Save a profile to add it to your shortlist." : "No profiles match these filters."}</p>
+        <p className={styles.empty}>{savedOnly && shortlist.length === 0 ? "Save a profile to add it to your shortlist." : hasFilters ? "No profiles match these filters." : "No profiles published yet."}</p>
       )}
       <dialog className={styles.dialog} aria-labelledby="talent-profile-title" ref={dialog} onClose={() => setActiveProfile(null)}>
         <form method="dialog" className={styles.close}><button type="submit" aria-label="Close profile">×</button></form>
@@ -160,6 +160,7 @@ export default function TalentDirectory({ profiles, sampleProfiles }: { profiles
             <p className={styles.location}>{activeProfile.location} · {activeProfile.workMode}</p>
             <Availability value={activeProfile.availability} />
             <p className={styles.profileSummary}>{activeProfile.summary}</p>
+            <p className={styles.location}>{[activeProfile.specialty, activeProfile.secondarySpecialty].filter(Boolean).join(" · ")}</p>
             <Skills skills={activeProfile.skills} />
             {activeProfile.projects && (
               <section className={styles.projects}>

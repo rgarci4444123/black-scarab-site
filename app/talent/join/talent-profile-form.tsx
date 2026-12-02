@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useRef, useState, type FormEvent } from "react";
-import { availabilityOptions, specialties, specialtySkills, workModes, type Specialty, type TalentProfile } from "../talent-data";
+import { availabilityOptions, specialties, skillsForSpecialties, workModes, type Specialty, type TalentProfile } from "../talent-data";
 import { preparePhoto, prepareResume } from "@/lib/directory-pilot/attachments";
 import { sendPilotForm } from "@/lib/directory-pilot/submit-client";
 import styles from "../talent.module.css";
@@ -10,10 +10,18 @@ import styles from "../talent.module.css";
 export default function TalentProfileForm() {
   const submissionId = useRef<string | null>(null);
   const [specialty, setSpecialty] = useState<Specialty | "">("");
+  const [secondarySpecialty, setSecondarySpecialty] = useState<Specialty>();
   const [error, setError] = useState("");
   const [saving, setSaving] = useState(false);
 
   const [submitted, setSubmitted] = useState(false);
+  const availableSkills = specialty ? skillsForSpecialties(specialty, secondarySpecialty) : [];
+
+  function changeSpecialty(value: string) {
+    const primary = specialties.find((option) => option === value);
+    setSpecialty(primary ?? "");
+    if (!primary || primary === secondarySpecialty) setSecondarySpecialty(undefined);
+  }
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -34,7 +42,7 @@ export default function TalentProfileForm() {
     }
 
     const checkedSkills = new Set(data.getAll("skill"));
-    const skills = specialtySkills[specialty].filter((skill) => checkedSkills.has(skill));
+    const skills = availableSkills.filter((skill) => checkedSkills.has(skill));
     if (skills.length === 0) {
       setError("Select at least one skill so buyers can find your profile.");
       return;
@@ -55,7 +63,7 @@ export default function TalentProfileForm() {
     const id = submissionId.current ??= crypto.randomUUID();
     const profile: TalentProfile = {
       id, name, headline, location, workMode,
-      specialty, availability, skills, summary, portfolio,
+      specialty, secondarySpecialty, availability, skills, summary, portfolio,
     };
     setSaving(true);
     try {
@@ -65,7 +73,7 @@ export default function TalentProfileForm() {
         photoFile instanceof File && photoFile.name ? preparePhoto(photoFile) : undefined,
         resumeFile instanceof File && resumeFile.name ? prepareResume(resumeFile) : undefined,
       ]);
-      await sendPilotForm("/api/pilot/submit", { id, kind: "Talent", email: read("email"), profile, photo, resume });
+      await sendPilotForm("/api/pilot/submit", { id, kind: "Talent", email: read("email"), profile, photo, resume, feedback: read("feedback") });
       setSubmitted(true);
     } catch (error) {
       setError(error instanceof Error ? error.message : "Couldn’t submit the profile. Please try again.");
@@ -94,10 +102,17 @@ export default function TalentProfileForm() {
             {workModes.map((mode) => <option key={mode}>{mode}</option>)}
           </select>
         </label>
-        <label className={styles.field}>Specialty
-          <select value={specialty} required onChange={(event) => setSpecialty(specialties.find((item) => item === event.target.value) ?? "")}>
+        <label className={styles.field}>Primary specialty
+          <select value={specialty} required onChange={(event) => changeSpecialty(event.target.value)}>
             <option value="">Select one</option>
             {specialties.map((item) => <option key={item}>{item}</option>)}
+          </select>
+        </label>
+        <label className={styles.field}>Secondary specialty (optional)
+          <select value={secondarySpecialty ?? ""} disabled={!specialty}
+            onChange={(event) => setSecondarySpecialty(specialties.find((item) => item === event.target.value))}>
+            <option value="">None</option>
+            {specialties.filter((item) => item !== specialty).map((item) => <option key={item}>{item}</option>)}
           </select>
         </label>
         <label className={styles.field}>Availability
@@ -108,9 +123,9 @@ export default function TalentProfileForm() {
         </label>
       </div>
       {specialty && (
-        <fieldset className={styles.skillChecklist} key={specialty}>
+        <fieldset className={styles.skillChecklist}>
           <legend>Skills</legend>
-          {specialtySkills[specialty].map((skill) => (
+          {availableSkills.map((skill) => (
             <label key={skill}><input type="checkbox" name="skill" value={skill} />{skill}</label>
           ))}
         </fieldset>
@@ -120,15 +135,18 @@ export default function TalentProfileForm() {
       </label>
       <label className={styles.field}>Portfolio URL (optional)<input type="url" name="portfolio" maxLength={500} /></label>
       <div className={styles.joinFields}>
-        <label className={styles.field}>Profile photo (optional)
+        <label className={styles.field}>Profile photo (recommended)
           <input type="file" name="photo" accept="image/jpeg,image/png,image/webp" />
-          <small>JPG, PNG, or WebP up to 10 MB</small>
+          <small>Optional · JPG, PNG, or WebP up to 10 MB</small>
         </label>
         <label className={styles.field}>Resume (optional)
           <input type="file" name="resume" accept="application/pdf,.pdf" />
           <small>PDF up to 2 MB</small>
         </label>
       </div>
+      <label className={styles.field}>Anything missing? (optional)
+        <textarea name="feedback" rows={2} maxLength={600} placeholder="Tell us about a skill or specialty you didn’t see." />
+      </label>
       {error && <p className={styles.error} role="alert">{error}</p>}
       <div className={styles.joinActions}>
         <button className={styles.primary} type="submit" disabled={saving}>{saving ? "Submitting…" : "Submit for review"}</button>
