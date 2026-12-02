@@ -91,16 +91,20 @@ export default function TalentDirectory({ profiles, sampleProfiles }: { profiles
           <input type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Name, skill, or location" />
         </label>
         <label className={styles.field}>Specialty
-          <select value={specialty} onChange={(event) => setSpecialty(event.target.value)}>
-            <option value="">All specialties</option>
-            {specialties.map((option) => <option key={option}>{option}</option>)}
-          </select>
+          <span className={styles.selectFrame}>
+            <select value={specialty} onChange={(event) => setSpecialty(event.target.value)}>
+              <option value="">All specialties</option>
+              {specialties.map((option) => <option key={option}>{option}</option>)}
+            </select>
+          </span>
         </label>
         <label className={styles.field}>Availability
-          <select value={availability} onChange={(event) => setAvailability(event.target.value)}>
-            <option value="">Any availability</option>
-            {availabilityOptions.map((option) => <option key={option}>{option}</option>)}
-          </select>
+          <span className={styles.selectFrame}>
+            <select value={availability} onChange={(event) => setAvailability(event.target.value)}>
+              <option value="">Any availability</option>
+              {availabilityOptions.map((option) => <option key={option}>{option}</option>)}
+            </select>
+          </span>
         </label>
       </div>
       <div className={styles.resultCount}>

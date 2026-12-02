@@ -208,6 +208,33 @@
   text-overflow: ellipsis;
 }
 
+.filters :is(input, select) {
+  background: #f7f7f8;
+}
+
+.selectFrame {
+  position: relative;
+  min-width: 0;
+}
+
+.selectFrame select {
+  appearance: none;
+  padding-inline-end: 28px;
+}
+
+.selectFrame::after {
+  position: absolute;
+  top: calc(50% - 5px);
+  inset-inline-end: 13px;
+  width: 7px;
+  height: 7px;
+  transform: rotate(45deg);
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  content: "";
+  pointer-events: none;
+}
+
 .resultCount {
   min-height: 24px;
   margin-block: 12px;
