@@ -5,7 +5,9 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import styles from "./precision-manufacturing.module.css";
 
-import { distinct, shopPreviewPath, stateNames, type Company } from "./shop-intake";
+import { distinct, leadTimeOptions, shopPreviewPath, stateNames, type Company } from "./shop-intake";
+
+const leadTimes = leadTimeOptions.map((label) => ({ value: label, label }));
 
 function locationLabel(location: Company["locations"][number]) {
   return `${location.city}, ${location.state}`;
@@ -127,9 +129,6 @@ export default function ManufacturingDirectory({ companies }: { companies: Compa
   const processes = distinct(companies.flatMap((company) => company.processes))
     .map((label) => ({ value: label, label }));
   const materials = distinct(companies.flatMap((company) => company.materials))
-    .map((label) => ({ value: label, label }));
-
-  const leadTimes = distinct(companies.flatMap((company) => company.leadTimeBucket ? [company.leadTimeBucket] : []))
     .map((label) => ({ value: label, label }));
 
   const results = companies.filter((company) => {
