@@ -4,7 +4,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { availabilityOptions, specialties, type TalentProfile } from "./talent-data";
-import { toggleShortlist, useLocalTalent } from "./talent-store";
 import styles from "./talent.module.css";
 
 const exampleLabel = " · Fictional example";
@@ -33,12 +32,7 @@ function Skills({ skills }: { skills: string[] }) {
   );
 }
 
-function ProfileCard({ profile, saved, onOpen, onSave }: {
-  profile: TalentProfile;
-  saved: boolean;
-  onOpen: () => void;
-  onSave: () => void;
-}) {
+function ProfileCard({ profile, onOpen }: { profile: TalentProfile; onOpen: () => void }) {
   return (
     <article className={styles.card} aria-labelledby={`talent-${profile.id}`}>
       <div className={styles.cardIdentity}>
@@ -58,22 +52,16 @@ function ProfileCard({ profile, saved, onOpen, onSave }: {
         <button type="button" className={styles.textAction} aria-label={`View profile: ${profile.name}`} onClick={onOpen}>
           View profile
         </button>
-        <button type="button" className={styles.save} aria-label={`Shortlist ${profile.name}`} aria-pressed={saved} onClick={onSave}>
-          {saved ? "Saved" : "Save"}
-        </button>
       </div>
     </article>
   );
 }
 
 export default function TalentDirectory({ profiles, sampleProfiles }: { profiles: TalentProfile[]; sampleProfiles: TalentProfile[] }) {
-  const { shortlist } = useLocalTalent();
   const [query, setQuery] = useState("");
   const [specialty, setSpecialty] = useState("");
   const [availability, setAvailability] = useState("");
-  const [savedOnly, setSavedOnly] = useState(false);
   const [activeProfile, setActiveProfile] = useState<TalentProfile | null>(null);
-  const [storageError, setStorageError] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
 
   useEffect(() => {
@@ -84,38 +72,20 @@ export default function TalentDirectory({ profiles, sampleProfiles }: { profiles
   const filtered = [...sampleProfiles, ...profiles].filter((profile) => {
     if (specialty && profile.specialty !== specialty && profile.secondarySpecialty !== specialty) return false;
     if (availability && profile.availability !== availability) return false;
-    if (savedOnly && !shortlist.includes(profile.id)) return false;
     const searchable = [profile.name, profile.headline, profile.location, profile.workMode, profile.specialty, profile.secondarySpecialty, ...profile.skills].join(" ").toLowerCase();
     return keywords.every((word) => searchable.includes(word));
   });
-  const hasFilters = Boolean(query || specialty || availability || savedOnly);
+  const hasFilters = Boolean(query || specialty || availability);
 
   function clearFilters() {
     setQuery("");
     setSpecialty("");
     setAvailability("");
-    setSavedOnly(false);
-  }
-
-  function save(id: string) {
-    setStorageError(false);
-    try {
-      toggleShortlist(id);
-    } catch {
-      setStorageError(true);
-    }
   }
 
   return (
     <section id="freelancers" className={styles.directory} aria-labelledby="freelancers-title">
-      <div className={styles.directoryHeader}>
-        <div>
-          <h2 id="freelancers-title">Browse freelancers</h2>
-        </div>
-        <button type="button" className={styles.secondary} aria-pressed={savedOnly} onClick={() => setSavedOnly((value) => !value)}>
-          Shortlist ({shortlist.length})
-        </button>
-      </div>
+      <h2 id="freelancers-title" className={styles.directoryTitle}>Browse freelancers</h2>
       <div className={styles.filters} role="search" aria-label="Find freelance talent">
         <label className={styles.field}>Search
           <input type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Name, skill, or location" />
@@ -137,15 +107,14 @@ export default function TalentDirectory({ profiles, sampleProfiles }: { profiles
         <p role="status">{filtered.length} {filtered.length === 1 ? "profile" : "profiles"}</p>
         {hasFilters && <button type="button" className={styles.textAction} onClick={clearFilters}>Clear filters</button>}
       </div>
-      {storageError && <p className={styles.error} role="alert">The browser couldn’t save your shortlist.</p>}
       {filtered.length > 0 ? (
         <div className={styles.grid}>
           {filtered.map((profile) => (
-            <ProfileCard key={profile.id} profile={profile} saved={shortlist.includes(profile.id)} onOpen={() => setActiveProfile(profile)} onSave={() => save(profile.id)} />
+            <ProfileCard key={profile.id} profile={profile} onOpen={() => setActiveProfile(profile)} />
           ))}
         </div>
       ) : (
-        <p className={styles.empty}>{savedOnly && shortlist.length === 0 ? "Save a profile to add it to your shortlist." : hasFilters ? "No profiles match these filters." : "No profiles published yet."}</p>
+        <p className={styles.empty}>{hasFilters ? "No profiles match these filters." : "No profiles published yet."}</p>
       )}
       <dialog className={styles.dialog} aria-labelledby="talent-profile-title" ref={dialog} onClose={() => setActiveProfile(null)}>
         <form method="dialog" className={styles.close}><button type="submit" aria-label="Close profile">×</button></form>
@@ -169,14 +138,13 @@ export default function TalentDirectory({ profiles, sampleProfiles }: { profiles
                 <ul>{activeProfile.projects.map((project) => <li key={project}>{project}</li>)}</ul>
               </section>
             )}
-            <div className={styles.profileActions}>
-              {!activeProfile.sample && <Link className={styles.primary} href={`/pilot-request/${activeProfile.id}`}>Request an introduction</Link>}
-              <button type="button" className={styles.secondary} aria-pressed={shortlist.includes(activeProfile.id)} onClick={() => save(activeProfile.id)}>
-                {shortlist.includes(activeProfile.id) ? "Remove from shortlist" : "Save to shortlist"}
-              </button>
-              {!activeProfile.sample && activeProfile.portfolio && <a className={styles.secondary} href={activeProfile.portfolio} target="_blank" rel="noreferrer">View portfolio</a>}
-            </div>
-            {storageError && <p className={styles.error} role="alert">The browser couldn’t save your shortlist.</p>}
+            {(!activeProfile.sample || activeProfile.resumeUrl) && (
+              <div className={styles.profileActions}>
+                {!activeProfile.sample && <Link className={styles.primary} href={`/pilot-request/${activeProfile.id}`}>Request an introduction</Link>}
+                {activeProfile.resumeUrl && <a className={styles.secondary} href={activeProfile.resumeUrl} target="_blank" rel="noreferrer">View resume</a>}
+                {!activeProfile.sample && activeProfile.portfolio && <a className={styles.secondary} href={activeProfile.portfolio} target="_blank" rel="noreferrer">View portfolio</a>}
+              </div>
+            )}
           </div>
         )}
       </dialog>

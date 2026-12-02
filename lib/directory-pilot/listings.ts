@@ -19,6 +19,7 @@ export const approvedTalent: TalentProfile[] = [
     "availability": "Available soon",
     "summary": "I help small automation teams bring up ROS 2 workcells, test startup and operator resets, and document handoffs to plant operators.",
     "portrait": "/images/talent/mara-fenwick-example.webp",
+    "resumeUrl": "/documents/talent/mara-fenwick-resume.pdf",
     "sample": true
   }
 ];

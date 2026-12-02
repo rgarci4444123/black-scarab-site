@@ -56,29 +56,37 @@ export function CompanyCard({
   const imageFile = image?.file ?? `${company.slug}.webp`;
   const visibleProcesses = company.processes.slice(0, 3);
   const remainingProcesses = company.processes.length - visibleProcesses.length;
-  const featureLabel = company.sample ? "Fictional example" : company.storyHref && "Member submission";
+  const storyHref = company.storyHref && `${company.storyHref}#article`;
+  const photo = image && (
+    <Image
+      src={image.upload ?? `/images/precision-manufacturing/companies/${imageFile}`}
+      alt={image.alt}
+      fill
+      unoptimized={Boolean(image.upload)}
+      sizes="(min-width: 1350px) 392px, (min-width: 1050px) 30vw, (min-width: 640px) 46vw, 94vw"
+    />
+  );
 
   return (
     <article className={styles.card} aria-labelledby={`company-${company.slug}`}>
-      {image && (
+      {photo && (
         <figure className={styles.cardMedia}>
-          <Image
-            src={image.upload ?? `/images/precision-manufacturing/companies/${imageFile}`}
-            alt={image.alt}
-            fill
-            unoptimized={Boolean(image.upload)}
-            sizes="(min-width: 1350px) 392px, (min-width: 1050px) 30vw, (min-width: 640px) 46vw, 94vw"
-          />
-          {featureLabel && <span className={styles.cardFeature}><span aria-hidden="true">★</span>{featureLabel}</span>}
+          {storyHref ? (
+            <Link className={styles.cardStoryImage} href={storyHref} aria-label={`Read the story: ${company.name}`}>
+              {photo}
+              <span className={styles.cardFeature}><span aria-hidden="true">★</span>Read the story</span>
+            </Link>
+          ) : photo}
         </figure>
       )}
       <div className={styles.cardBody}>
         <p className={styles.location}>
           <span className={styles.pin} aria-hidden="true" />
-          {locationLabel(location)}{!image && featureLabel && ` · ${featureLabel}`}
+          {locationLabel(location)}{company.sample && " · Fictional example"}
         </p>
         <h3 id={`company-${company.slug}`}>{company.name}</h3>
         <p className={styles.cardDescription}>{company.description}</p>
+        {!photo && storyHref && <Link className={styles.cardStoryText} href={storyHref}>Read the story</Link>}
         <div className={styles.tags}>
           {visibleProcesses.map((tag) => <span key={tag}>{tag}</span>)}
           {remainingProcesses > 0 && (
@@ -90,11 +98,7 @@ export function CompanyCard({
         <button type="button" onClick={onOpen} aria-label={`View company: ${company.name}`}>
           View company
         </button>
-        {company.storyHref ? (
-          <Link href={`${company.storyHref}#article`} aria-label={`Read the story: ${company.name}`}>Read the story</Link>
-        ) : (
-          company.preview ? <span>Local preview</span> : company.instantQuote && <span>Online quote</span>
-        )}
+        {company.preview ? <span>Local preview</span> : company.instantQuote && <span>Online quote</span>}
       </div>
     </article>
   );
@@ -217,7 +221,7 @@ export default function ManufacturingDirectory({ companies }: { companies: Compa
   );
 }
 
-export function CompanyProfile({ company }: { company: Company }) {
+export function CompanyProfile({ company, showExampleLabel = true }: { company: Company; showExampleLabel?: boolean }) {
   const showListingSource = !company.sample && company.source !== company.website;
   const showIllustrationCredit = Boolean(company.image && !company.image.source && !company.image.upload);
   const orderSizes = company.prototypeFriendly ? ["Prototypes", ...company.orderSizes] : company.orderSizes;
@@ -235,7 +239,7 @@ export function CompanyProfile({ company }: { company: Company }) {
     <div className={styles.profile}>
       <p className={styles.location}>
         <span className={styles.pin} aria-hidden="true" />
-        {company.locations.map(locationLabel).join(" · ")}{company.sample && " · Fictional example"}
+        {company.locations.map(locationLabel).join(" · ")}{showExampleLabel && company.sample && " · Fictional example"}
       </p>
       <h2 id="manufacturing-company-title">{company.name}</h2>
       <p className={styles.profileDescription}>{company.description}</p>

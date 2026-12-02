@@ -10,6 +10,9 @@ export function CareerHub({ sectionLabel, heading }: { sectionLabel?: string; he
  const schema={'@context':'https://schema.org','@type':'CollectionPage',name:'Physical AI Career Paths',url:`${siteUrl}/career-paths`,description:'Explore robotics career fields, skills and learning routes.',hasPart:publishedFamilies.map(f=>({'@type':'WebPage',name:f.name,url:`${siteUrl}/career-paths/${f.slug}`}))};
  return <div id="main-content" className="career-section hub-main discovery-hub">
   <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema).replace(/</g,'\\u003c')}}/>
+  <nav className="breadcrumbs" aria-label="Career Paths navigation">
+   <Link className="back-link" href="/talent">Back to Talent</Link>
+  </nav>
   <SectionHero section="career-paths" label={sectionLabel} title={heading} description="Explore the careers, skills and learning routes behind robotics."/>
   <section className={styles.feature} aria-labelledby="discovery-assessment-title">
    <div className={styles.artwork}>

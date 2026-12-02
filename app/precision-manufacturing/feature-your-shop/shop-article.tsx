@@ -20,6 +20,7 @@ export default function ShopArticle({ preview }: { preview: ShopPreview }) {
   const { company, founder, answers } = preview;
   const image = company.image;
   const photo = image?.upload || (image?.file && `/images/precision-manufacturing/companies/${image.file}`);
+  const byline = [founder && answers.length > 0 ? `Interview with ${founder}` : "", company.sample ? "Fictional example" : ""].filter(Boolean).join(" · ");
   const { city, state } = company.locations[0];
   const answerById = new Map(answers.map((answer) => [answer.id, answer]));
   const selectAnswers = (ids: string[]) => ids.flatMap((id) => answerById.get(id) ?? []);
@@ -43,12 +44,12 @@ export default function ShopArticle({ preview }: { preview: ShopPreview }) {
 
   return (
     <article className={styles.article} id="article" aria-labelledby="shop-article-title">
-      <p className={styles.eyebrow}>{company.sample ? "Fictional example" : "Featured Shops"}</p>
+      <p className={styles.eyebrow}>Featured Shops</p>
       <h2 id="shop-article-title">Inside {company.name}</h2>
       <p className={styles.articleDeck}>
         A shop in {city}, {stateNames[state] ?? state}, offering {list.format(processes)}.
       </p>
-      {founder && answers.length > 0 && <p className={styles.articleByline}>Interview with {founder}</p>}
+      {byline && <p className={styles.articleByline}>{byline}</p>}
       {image && photo && (
         <figure className={styles.articleHero}>
           <Image src={photo} alt={image.alt} unoptimized={Boolean(image.upload)} fill sizes="(min-width: 1050px) 700px, 94vw" />

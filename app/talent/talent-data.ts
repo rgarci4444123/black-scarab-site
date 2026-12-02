@@ -30,6 +30,7 @@ export type TalentProfile = {
   projects?: string[];
   portrait?: string;
   portfolio?: string;
+  resumeUrl?: string;
   sample?: boolean;
 };
 

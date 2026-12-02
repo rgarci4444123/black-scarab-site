@@ -64,10 +64,13 @@ export function makeReviewEmail(item: PilotItem, email: string, id: string, to: 
         `${title}\nSubmission ID: ${id}\nContact email: ${email}`,
         listingDetails(item),
         item.kind === "Talent" && item.feedback ? `Intake feedback: ${item.feedback}` : "",
+        item.kind === "Talent" && item.resume
+          ? `Resume: ${item.publishResume ? "Publish with the approved profile." : "Confirm permission before publishing."}`
+          : "",
         attachments.length ? `Attachments: ${attachments.map(({ filename }) => filename).join(", ")}` : "",
         item.kind === "Shop"
           ? "To review in Codex, paste this email into the Black Scarab project and ask for a draft listing and story. Attach the photo if one was submitted."
-          : "To review in Codex, paste this email into the Black Scarab project and ask for a draft profile. Attach the profile photo if one was submitted.",
+          : "To review in Codex, paste this email into the Black Scarab project and ask for a draft profile. Include the photo and any resume the applicant agreed to publish.",
       ].filter(Boolean).join("\n\n"),
       attachments: attachments.length ? attachments : undefined,
     };

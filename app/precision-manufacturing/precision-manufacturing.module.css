@@ -244,6 +244,30 @@
   border-bottom: 1px solid var(--line);
 }
 
+.cardStoryImage {
+  position: absolute;
+  inset: 0;
+}
+
+.cardStoryImage:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: -2px;
+}
+
+.cardStoryText {
+  align-self: flex-start;
+  margin-bottom: 12px;
+  color: var(--link);
+  font-size: 0.875rem;
+  font-weight: 670;
+}
+
+.cardStoryImage:hover .cardFeature,
+.cardStoryText:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .cardFeature {
   position: absolute;
   z-index: 1;
@@ -343,7 +367,7 @@
   font-size: 0.8125rem;
 }
 
-.cardFooter :is(button, a) {
+.cardFooter button {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
@@ -352,7 +376,7 @@
   font-weight: 670;
 }
 
-.cardFooter :is(button, a):hover {
+.cardFooter button:hover {
   text-decoration: underline;
   text-underline-offset: 3px;
 }

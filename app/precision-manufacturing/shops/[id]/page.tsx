@@ -27,7 +27,7 @@ export default async function FeaturedShop({ params }: { params: Promise<{ id: s
           </header>
           <div className={styles.previewGrid}>
             <aside>
-              <CompanyProfile company={{ ...preview.company, storyHref: undefined }} />
+              <CompanyProfile company={{ ...preview.company, storyHref: undefined }} showExampleLabel={false} />
             </aside>
             <ShopArticle preview={preview} />
           </div>

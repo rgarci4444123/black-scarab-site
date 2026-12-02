@@ -60,8 +60,7 @@
 }
 
 .primary,
-.secondary,
-.save {
+.secondary {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -80,17 +79,13 @@
   background: #363b37;
 }
 
-.secondary,
-.save {
+.secondary {
   border-color: var(--line);
   background: #fff;
   color: var(--ink);
 }
 
-.secondary:hover,
-.save:hover,
-.secondary[aria-pressed="true"],
-.save[aria-pressed="true"] {
+.secondary:hover {
   background: var(--surface);
 }
 
@@ -142,7 +137,6 @@
   scroll-margin-top: 26px;
 }
 
-.directoryHeader,
 .resultCount,
 .cardMeta,
 .cardFooter {
@@ -153,7 +147,7 @@
   gap: 8px 14px;
 }
 
-.directoryHeader h2,
+.directoryTitle,
 .profile h2 {
   font-size: clamp(1.65rem, 3.1vw, 2.12rem);
   font-weight: 650;
@@ -162,17 +156,12 @@
   overflow-wrap: anywhere;
 }
 
-.directoryHeader p,
 .resultCount,
 .location,
 .joinActions p,
 .empty {
   color: var(--muted);
   font-size: 0.875rem;
-}
-
-.directoryHeader p {
-  margin-top: 5px;
 }
 
 .filters,
@@ -326,11 +315,6 @@
   margin-top: auto;
   padding-top: 11px;
   border-top: 1px solid var(--line);
-}
-
-.save {
-  min-height: 34px;
-  padding: 4px 11px;
 }
 
 .textAction,

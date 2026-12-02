@@ -38,6 +38,7 @@ export async function submitPilot(raw: unknown) {
   if (input.kind === "Talent") {
     item = talentItem(input.profile, id);
     item.resume = resumeData(input.resume);
+    item.publishResume = Boolean(item.resume && input.publishResume === true);
     item.feedback = field(input.feedback, "intake feedback", 600, false) || undefined;
     item.photo = await normalizePhoto(photoData(input.photo, "profile photo"), "profile photo");
   } else if (input.kind === "Shop") {

@@ -73,7 +73,9 @@ export default function TalentProfileForm() {
         photoFile instanceof File && photoFile.name ? preparePhoto(photoFile) : undefined,
         resumeFile instanceof File && resumeFile.name ? prepareResume(resumeFile) : undefined,
       ]);
-      await sendPilotForm("/api/pilot/submit", { id, kind: "Talent", email: read("email"), profile, photo, resume, feedback: read("feedback") });
+      await sendPilotForm("/api/pilot/submit", {
+        id, kind: "Talent", email: read("email"), profile, photo, resume, publishResume: Boolean(resume), feedback: read("feedback"),
+      });
       setSubmitted(true);
     } catch (error) {
       setError(error instanceof Error ? error.message : "Couldn’t submit the profile. Please try again.");
@@ -141,7 +143,7 @@ export default function TalentProfileForm() {
         </label>
         <label className={styles.field}>Resume (optional)
           <input type="file" name="resume" accept="application/pdf,.pdf" />
-          <small>PDF up to 2 MB</small>
+          <small>PDF up to 2 MB. Appears on your public profile after approval.</small>
         </label>
       </div>
       <label className={styles.field}>Anything missing? (optional)

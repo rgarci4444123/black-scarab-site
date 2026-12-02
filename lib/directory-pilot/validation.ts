@@ -7,7 +7,7 @@ import {
 } from "@/app/precision-manufacturing/shop-intake";
 
 export type PilotItem =
-  | { kind: "Talent"; profile: TalentProfile; photo?: string; resume?: string; feedback?: string }
+  | { kind: "Talent"; profile: TalentProfile; photo?: string; resume?: string; publishResume?: boolean; feedback?: string }
   | { kind: "Shop"; preview: ShopPreview }
   | { kind: "Introduction"; name: string; message: string; target: string; title: string };
 
