@@ -1,4 +1,4 @@
 # Virtual events review
 
-Prepared 2026-11-27T23:20:14.845Z. 0 new or materially changed candidates.
+Prepared 2026-12-02T13:01:50.389Z. 0 new or materially changed candidates.
 
