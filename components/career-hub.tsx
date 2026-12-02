@@ -6,11 +6,11 @@ import {SectionHero} from './section-hero';
 import {CareerFamilyCard} from './career-family-card';
 import styles from './career-discovery-feature.module.css';
 
-export function CareerHub(){
+export function CareerHub({ sectionLabel, heading }: { sectionLabel?: string; heading?: string } = {}){
  const schema={'@context':'https://schema.org','@type':'CollectionPage',name:'Physical AI Career Paths',url:`${siteUrl}/career-paths`,description:'Explore robotics career fields, skills and learning routes.',hasPart:publishedFamilies.map(f=>({'@type':'WebPage',name:f.name,url:`${siteUrl}/career-paths/${f.slug}`}))};
  return <div id="main-content" className="career-section hub-main discovery-hub">
   <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema).replace(/</g,'\\u003c')}}/>
-  <SectionHero section="career-paths" description="Explore the careers, skills and learning routes behind robotics."/>
+  <SectionHero section="career-paths" label={sectionLabel} title={heading} description="Explore the careers, skills and learning routes behind robotics."/>
   <section className={styles.feature} aria-labelledby="discovery-assessment-title">
    <div className={styles.artwork}>
     <Image className={styles.image} src="/images/career-paths/career-paths-white-chamber-v01.webp" alt="Editorial interpretation of anonymous helmeted workers calibrating an advanced robotic hand in an infinite white chamber imagined for 2100." fill sizes="(max-width: 760px) 100vw, (max-width: 1600px) 50vw, 760px" />
