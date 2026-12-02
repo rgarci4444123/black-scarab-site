@@ -16,6 +16,7 @@ import WeldingPlanner from "@/components/welding/planner";
 import WeldingCell from "@/components/welding/cell";
 import PalletizerCellDiagram from "@/components/palletizers/cell-diagram";
 import AuthorLinkedIn from "@/components/author-linkedin";
+import YouTubeVideoPlayer from "@/components/youtube-video";
 import EmailSignupCard from "@/components/email-signup-card";
 import ReferralCta from "@/components/referral-cta";
 import { InsightReadTracker } from "@/components/engagement-analytics";
@@ -36,6 +37,7 @@ import {
 } from "@/lib/local-ai-deployment";
 import { authorLinkedInUrl, authorPortraitSrc, siteAuthorByline } from "@/lib/site-author";
 import { getInsightSocialImage } from "@/lib/insight-social-image";
+import { getYouTubeVideoSchema } from "@/lib/youtube-video";
 
 import FccTool from "@/components/fcc-supply-chain/tools";
 
@@ -261,6 +263,10 @@ export default async function CaseStudyPage({ params }: Props) {
       ...(article.tags ?? []),
     ],
     citation: article.sourceLinks?.map((source) => source.url) ?? [],
+    ...(article.video ? {
+      "@id": `${articleUrl}#article`,
+      video: getYouTubeVideoSchema(article.video, articleUrl),
+    } : {}),
   };
 
   if (article.slug === workforceSlug) {
@@ -272,7 +278,7 @@ export default async function CaseStudyPage({ params }: Props) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify([articleSchema, breadcrumbSchema]),
+          __html: JSON.stringify([articleSchema, breadcrumbSchema]).replace(/</g, "\\u003c"),
         }}
       />
 
@@ -402,6 +408,9 @@ export default async function CaseStudyPage({ params }: Props) {
                         {section.paragraphs.map((paragraph, paragraphIndex) => (
                           <Fragment key={getParagraphKey(paragraph, paragraphIndex)}>
                             <p>{renderParagraph(paragraph)}</p>
+                            {index === 0 && paragraphIndex === 0 && article.video ? (
+                              <YouTubeVideoPlayer video={article.video} />
+                            ) : null}
                             {section.editorialVisuals?.filter(visual => visual.afterParagraphIndex === paragraphIndex + 1).map(visual => (
                               <EditorialDataVisual key={visual.kind} kind={visual.kind} />
                             ))}

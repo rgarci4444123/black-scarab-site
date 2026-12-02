@@ -84,6 +84,126 @@
       "upload_date": "2026-11-26T10:51:01.506137-05:00",
       "duration_seconds": 157.066667,
       "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/physical-ai"
+    },
+    "XbCbl8NDeoM": {
+      "youtube_video_id": "XbCbl8NDeoM",
+      "channel_id": "UCYoG0I-DRTh7L643YZeVRyQ",
+      "privacyStatus": "public",
+      "embeddable": true,
+      "title": "Stereo Vision: How Two Cameras Measure Depth",
+      "description": "https://www.blackscarab.ai/resources/physical-ai-glossary/stereo-vision\n\nStereo vision is a computer vision method that estimates depth by comparing images captured from two different viewpoints.\n\nChapters\n00:00 Two views reveal depth\n00:26 Find the same feature twice\n00:49 Connect disparity to distance\n01:13 An example with compatible units\n01:37 When matching becomes difficult\n02:05 Use depth as part of the system\n\nSources\nOpenCV — Depth Map From Stereo Images\nhttps://docs.opencv.org/5.0/py_tutorials/py_calib3d/py_depthmap/py_depthmap.html\nRealSense — The Basics of Stereo Depth Vision\nhttps://www.realsenseai.com/stereo-depth/the-basics-of-stereo-depth-vision/",
+      "thumbnail_url": "https://i.ytimg.com/vi/XbCbl8NDeoM/maxresdefault.jpg",
+      "upload_date": "2026-12-01T07:00:22-08:00",
+      "duration_seconds": 150,
+      "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/stereo-vision"
+    },
+    "WmVECUjeA-g": {
+      "youtube_video_id": "WmVECUjeA-g",
+      "channel_id": "UCYoG0I-DRTh7L643YZeVRyQ",
+      "privacyStatus": "public",
+      "embeddable": true,
+      "title": "Humanoid Robots: Why Use a Humanlike Body?",
+      "description": "https://www.blackscarab.ai/resources/physical-ai-glossary/humanoid-robot\n\nA humanoid robot is a robot designed with a body structure or appearance resembling that of a human.\n\nChapters\n00:00 A body shaped around human spaces\n00:22 Reaching for a box\n00:44 Balance changes with the load\n01:07 Why use a humanlike form?\n01:33 Useful work takes more than one move\n01:58 Evaluate the task and the system\n\nSources\nInternational Federation of Robotics — Humanoid Robot Survey\nhttps://ifr.org/img/worldrobotics/IFR_Questionnaire_on_Humaniods.pdf\nNVIDIA — Isaac Robotics Platform\nhttps://developer.nvidia.com/isaac",
+      "thumbnail_url": "https://i.ytimg.com/vi/WmVECUjeA-g/maxresdefault.jpg",
+      "upload_date": "2026-11-30T12:00:40-08:00",
+      "duration_seconds": 143,
+      "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/humanoid-robot"
+    },
+    "erG4O4lMdXo": {
+      "youtube_video_id": "erG4O4lMdXo",
+      "channel_id": "UCYoG0I-DRTh7L643YZeVRyQ",
+      "privacyStatus": "public",
+      "embeddable": true,
+      "title": "Actuators Explained: What Actually Moves a Robot?",
+      "description": "https://www.blackscarab.ai/resources/physical-ai-glossary/actuator\n\nAn actuator is a device that converts energy into physical movement or force.\n\nChapters\n00:00 Turning energy into movement\n00:21 Rotational and linear motion\n00:45 Electric actuation\n01:12 Liquid pressure and compressed air\n01:40 Lifting a load changes the problem\n02:06 Choose around the physical task\n\nSources\nIEEE Technology Navigator — Actuators\nhttps://technav.ieee.org/topic/actuators/\nFesto — Actuators and Drives\nhttps://www.festo.com/us/en/c/products/actuators-and-drives-id_pim5",
+      "thumbnail_url": "https://i.ytimg.com/vi/erG4O4lMdXo/maxresdefault.jpg",
+      "upload_date": "2026-11-30T07:00:35-08:00",
+      "duration_seconds": 152,
+      "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/actuator"
+    },
+    "4rD3k30CDfU": {
+      "youtube_video_id": "4rD3k30CDfU",
+      "channel_id": "UCYoG0I-DRTh7L643YZeVRyQ",
+      "privacyStatus": "public",
+      "embeddable": true,
+      "title": "What Is a Robot? From Programmed Commands to Physical Work",
+      "description": "https://www.blackscarab.ai/resources/physical-ai-glossary/robot\n\nA robot is a programmed mechanical system capable of performing movement, positioning, or manipulation with some degree of autonomy.\n\nChapters\n00:00 A machine that moves with control\n00:24 From command to physical movement\n00:50 Many bodies, many tasks\n01:18 Different degrees of autonomy\n01:41 Where artificial intelligence fits\n02:08 Evaluate the complete machine\n\nSources\nInternational Federation of Robotics — Robot Definitions and Standardization\nhttps://ifr.org/standardisation",
+      "thumbnail_url": "https://i.ytimg.com/vi/4rD3k30CDfU/maxresdefault.jpg",
+      "upload_date": "2026-11-29T12:00:24-08:00",
+      "duration_seconds": 151,
+      "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/robot"
+    },
+    "TBuTfwouDUw": {
+      "youtube_video_id": "TBuTfwouDUw",
+      "channel_id": "UCYoG0I-DRTh7L643YZeVRyQ",
+      "privacyStatus": "public",
+      "embeddable": true,
+      "title": "Model Predictive Control: Why a Robot Plans Again After Every Move",
+      "description": "https://www.blackscarab.ai/resources/physical-ai-glossary/mpc\n\nModel predictive control, or MPC, is a control method that uses a mathematical model to predict how a system may behave over a future time period and calculate suitable control actions.\n\nChapters\n00:00 Plan the next movement\n00:23 Predict several possible futures\n00:47 Apply constraints to the plan\n01:12 Act once, then plan again\n01:37 The model and the clock matter\n02:00 Match the controller to the task\n\nSources\nMathWorks — What Is Model Predictive Control?\nhttps://www.mathworks.com/help/mpc/gs/what-is-mpc.html",
+      "thumbnail_url": "https://i.ytimg.com/vi/TBuTfwouDUw/maxresdefault.jpg",
+      "upload_date": "2026-11-29T07:00:03-08:00",
+      "duration_seconds": 148,
+      "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/mpc"
+    },
+    "OFb-Gy7HuUI": {
+      "youtube_video_id": "OFb-Gy7HuUI",
+      "channel_id": "UCYoG0I-DRTh7L643YZeVRyQ",
+      "privacyStatus": "public",
+      "embeddable": true,
+      "title": "Quality Inspection: How Factories Decide What Passes",
+      "description": "https://www.blackscarab.ai/resources/physical-ai-glossary/quality-inspection\n\nQuality inspection is the process of examining, measuring, or testing products and processes to determine whether they meet specified requirements.\n\nChapters\n00:00 What does this part need to pass?\n00:21 Measure against a requirement\n00:45 Different checks reveal different problems\n01:14 When a camera makes the decision\n01:38 Two inspection errors\n02:02 Use evidence to improve the process\n\nSources\nAmerican Society for Quality — Quality Assurance vs. Quality Control\nhttps://asq.org/quality-resources/quality-assurance-vs-control",
+      "thumbnail_url": "https://i.ytimg.com/vi/OFb-Gy7HuUI/maxresdefault.jpg",
+      "upload_date": "2026-11-28T12:00:07-08:00",
+      "duration_seconds": 152,
+      "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/quality-inspection"
+    },
+    "6IMoSV9DgEM": {
+      "youtube_video_id": "6IMoSV9DgEM",
+      "channel_id": "UCYoG0I-DRTh7L643YZeVRyQ",
+      "privacyStatus": "public",
+      "embeddable": true,
+      "title": "Industrial Automation: How a Production Line Works",
+      "description": "https://www.blackscarab.ai/resources/physical-ai-glossary/industrial-automation\n\nIndustrial automation is the use of control systems, machines, and software to perform manufacturing or industrial processes with reduced direct human intervention.\n\nChapters\n00:00 A production line has to coordinate\n00:24 Follow the bottle\n00:49 A stopped station changes the line\n01:13 Fixed, programmable, and flexible\n01:41 Robotics and AI are parts of the picture\n02:05 Start with the process\n\nSources\nIBM — What Is Automation?\nhttps://www.ibm.com/think/topics/automation\nInternational Federation of Robotics — Industrial Robots\nhttps://ifr.org/industrial-robots",
+      "thumbnail_url": "https://i.ytimg.com/vi/6IMoSV9DgEM/maxresdefault.jpg",
+      "upload_date": "2026-11-28T07:00:10-08:00",
+      "duration_seconds": 154,
+      "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/industrial-automation"
+    },
+    "W5UwoLtXJkI": {
+      "youtube_video_id": "W5UwoLtXJkI",
+      "channel_id": "UCYoG0I-DRTh7L643YZeVRyQ",
+      "privacyStatus": "public",
+      "embeddable": true,
+      "title": "Ultrasonic Sensors: How Sound Measures Distance",
+      "description": "https://www.blackscarab.ai/resources/physical-ai-glossary/ultrasonic-sensor\n\nAn ultrasonic sensor uses high-frequency sound waves to detect objects or estimate their distance.\n\nChapters\n00:00 Send a pulse, listen for an echo\n00:22 Time the complete journey\n00:44 Work through one example\n01:09 Sound and light are different signals\n01:33 Not every echo comes back cleanly\n01:57 Use the distance appropriately\n\nSources\nMaxBotix: How an ultrasonic sensor works\nhttps://maxbotix.com/blogs/basic-use/mb1240-ultrasonic-sensor-with-arduino-turorial-with-code-examples",
+      "thumbnail_url": "https://i.ytimg.com/vi/W5UwoLtXJkI/maxresdefault.jpg",
+      "upload_date": "2026-11-27T12:00:12-08:00",
+      "duration_seconds": 146,
+      "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/ultrasonic-sensor"
+    },
+    "rq6W08yLrQM": {
+      "youtube_video_id": "rq6W08yLrQM",
+      "channel_id": "UCYoG0I-DRTh7L643YZeVRyQ",
+      "privacyStatus": "public",
+      "embeddable": true,
+      "title": "Machine Vision Explained: How Factories Spot Defects",
+      "description": "https://www.blackscarab.ai/resources/physical-ai-glossary/machine-vision\n\nMachine vision is the use of imaging hardware and software to inspect, measure, identify, or guide processes performed by machines.\n\nChapters\n00:00 Spot the missing component\n00:24 Make the feature visible\n00:48 Turn the image into a result\n01:12 Vision can guide movement\n01:33 Where AI fits\n01:57 Design the whole inspection\n\nSources\nAssociation for Advancing Automation — Machine Vision in Robotic Applications\nhttps://www.automate.org/vision/industry-insights/machine-vision-moves-industrial-collaborative-robot-applications-forward",
+      "thumbnail_url": "https://i.ytimg.com/vi/rq6W08yLrQM/maxresdefault.jpg",
+      "upload_date": "2026-11-27T07:00:07-08:00",
+      "duration_seconds": 144,
+      "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/machine-vision"
+    },
+    "DWP8Cd1IkWk": {
+      "youtube_video_id": "DWP8Cd1IkWk",
+      "channel_id": "UCYoG0I-DRTh7L643YZeVRyQ",
+      "privacyStatus": "public",
+      "embeddable": true,
+      "title": "What Is a Sensor? How Robots Measure the World",
+      "description": "https://www.blackscarab.ai/resources/physical-ai-glossary/sensor\n\nA sensor is a device that detects or measures a physical, chemical, or environmental property and produces a signal representing that information.\n\nChapters\n00:00 From conditions to information\n00:21 Follow one measurement\n00:47 Different questions need different sensors\n01:15 Inside the robot and around it\n01:38 A reading needs context\n02:08 Measure what the task needs\n\nSources\nNIST: Sensor definition\nhttps://csrc.nist.gov/glossary/term/sensor\nNIST — Metrological Traceability and Measurement Quality\nhttps://www.nist.gov/metrology/metrological-traceability",
+      "thumbnail_url": "https://i.ytimg.com/vi/DWP8Cd1IkWk/maxresdefault.jpg",
+      "upload_date": "2026-11-26T12:00:38-08:00",
+      "duration_seconds": 157,
+      "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/sensor"
     }
   }
 }

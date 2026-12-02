@@ -38,6 +38,108 @@ export type NewsUpdate = {
 
 export const newsUpdates: NewsUpdate[] = [
 {
+  "slug": "sereact-fashion-returns-st-gallen",
+  "title": "Sereact’s robots are handling fashion returns in St. Gallen",
+  "summary": "The first stations are processing real BESTSECRET returns at MS Direct’s Swiss facility. The partners plan to expand the operation to 25 stations.",
+  "category": "Deployment",
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "readingTime": "5 min read",
+  "image": "/images/news/sereact-fashion-returns-st-gallen.webp",
+  "imageAlt": "Two pale robotic grippers lift opposite edges of a plum knit sweater against a periwinkle backdrop.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "keyPoints": [
+    "Sereact, MS Direct and BESTSECRET announced live operations on November 30, 2026.",
+    "Each station uses two robot arms and Sereact’s Cortex software. MS Direct connected the stations to its conveyors and warehouse management system.",
+    "Sereact plans to use returns from the live line to train and test software updates before putting them back into service."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Sereact robots are processing merchandise sent back by BESTSECRET customers at a warehouse in St. Gallen, Switzerland. Sereact, logistics operator MS Direct and fashion retailer BESTSECRET announced the start of live operations on November 30, the first phase of a rollout planned to reach 25 stations at the site.",
+        "MS Direct operates the warehouse, BESTSECRET supplies the stream of returns, and Sereact supplies the robotics and the software that controls them. The companies say the stations can receive, assess, fold and sort returned items. That puts the robots inside a process that determines when clothing can go back on sale."
+      ]
+    },
+    {
+      "heading": "A garment comes back in whatever shape the customer left it",
+      "paragraphs": [
+        "When a warehouse fills an order, it can store goods in a known location and present them in a predictable way. A return arrives the way a customer packed it. The same sweater might come back neatly folded in its original bag or rolled into a ball with the label facing inward. The work starts with getting a good look at the item and ends with putting it in the right place for what comes next.",
+        "Two arms give the station more ways to deal with soft goods. Think of refolding a sweater. One gripper could hold the body in place while the other moves a sleeve, then the pair could turn it to expose the other side. Sereact’s broader returns documentation describes repositioning an item to give the inspection system a better view when a fold hides part of the fabric or a label.",
+        "That matters because picking up an item and making a sound decision about its condition are different jobs. A straightforward fold can still leave a mark or tear out of view. The harder task is to expose what needs checking, handle the garment without damaging it, and send it where it belongs according to the retailer’s standards."
+      ]
+    },
+    {
+      "heading": "The handoff back to inventory",
+      "paragraphs": [
+        "MS Direct says it provided dedicated floor space and connected the stations to its conveyors and warehouse management system. The conveyors move items between steps. The software connection ties those steps into the wider returns operation, where an item’s identity and condition determine what happens to it.",
+        "Consider a winter coat in sellable condition. The retailer benefits when that coat becomes available to another customer sooner. If the coat needs a closer look, its route through the warehouse changes. Getting either decision right matters as much as how quickly a gripper moves, since a hurried inspection can send an item to the wrong place and create more work downstream.",
+        "The partners already have experience integrating robots into a warehouse. In January, Packaging Journal reported that MS Direct was using Sereact picking technology at its AutoStore installation in Arbon, Switzerland. That project automated part of outbound order picking. St. Gallen extends the relationship to an inbound job where the condition of each item helps decide where it goes.",
+        "The workload is substantial across the industry. A 2024 European Environment Agency briefing estimated that about one in five garments bought online in Europe is returned. The agency also pointed out that long processing times can reduce what retailers can recover from seasonal clothing. A good return that misses its selling window can come back to inventory just as it needs a markdown."
+      ]
+    },
+    {
+      "heading": "What a difficult return can teach the next station",
+      "paragraphs": [
+        "Sereact says it uses real handling attempts from St. Gallen as starting points for simulation. The company uses NVIDIA’s Isaac Sim to create variations of actions from the line and Cosmos to vary what the robot sees, including packaging, materials and lighting. Sereact then trains revised control software using Isaac Lab and tests it on cases kept out of training before it goes to the stations.",
+        "Imagine a dark sweater folded with its loose edge tucked under. If the station struggles with that presentation, the team can turn the example into a set of related test cases. It can vary how the garment is folded or how the material appears under different lighting and check whether a software change helps across those conditions.",
+        "The scale of the rollout matters here for a second reason. More stations can encounter more varieties of garments, packaging and awkward returns. The payoff comes when something learned from one station improves how others handle related items, including examples they have yet to see. For Sereact, the warehouse is both a place where the robots handle customer merchandise and a source of real cases for improving how they work."
+      ]
+    },
+    {
+      "heading": "What the next phase will test",
+      "paragraphs": [
+        "The partners say the first phase will produce operating data to guide expansion. For MS Direct, an important measure is how many items the line can finish correctly in a shift, including the time people spend clearing exceptions. If difficult items accumulate at the same downstream step, faster handling at the station may do little to shorten the trip back to inventory.",
+        "For BESTSECRET, another measure is elapsed time from arrival to when an item is available to sell again, alongside the accuracy of the condition decisions. Those measures matter across the ordinary mix of easy and difficult returns. As more stations come online, the question is whether the whole line can process more of that mix while keeping the retailer’s quality standard.",
+        "A larger installation will also have to cope with busy days. If extra stations can absorb a surge without sending so many exceptions downstream that they form a new queue, MS Direct can keep items moving when arrivals are heaviest. That is where a bigger installation could make a difference that the speed of a single station cannot show."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "MS Direct’s November 30 announcement and warehouse integration details",
+      "url": "https://www.ms-direct.com/press/dual-arm-retouren-launch-ms-direct-sereact-bestsecret/"
+    },
+    {
+      "label": "Sereact’s November 30 announcement and description of the training process",
+      "url": "https://sereact.ai/posts/ms-direct-and-bestsecret-start-live-operations"
+    },
+    {
+      "label": "Sereact’s technical explanation of returns handling",
+      "url": "https://sereact.ai/posts/returns-handling"
+    },
+    {
+      "label": "Packaging Journal’s earlier reporting on order picking at MS Direct’s Arbon site",
+      "url": "https://packaging-journal.de/en/sereact-ki-based-pick-robotics/"
+    },
+    {
+      "label": "European Environment Agency research on clothing returns and resale in Europe",
+      "url": "https://www.eea.europa.eu/en/analysis/publications/the-destruction-of-returned-and-unsold-textiles-in-europes-circular-economy"
+    }
+  ],
+  "taxonomy": {
+    "primaryIndustry": "warehousing-logistics",
+    "relevantIndustries": [
+      "retail"
+    ],
+    "technologies": [
+      "industrial-robotics",
+      "manipulation",
+      "robot-software",
+      "simulation"
+    ],
+    "applications": [
+      "material-handling",
+      "quality-control"
+    ]
+  },
+  "publishedDate": "2026-12-01",
+  "publishedAt": "2026-12-01T15:01:13-05:00",
+  "publishedLabel": "December 1, 2026"
+},
+{
   "slug": "eacon-xcmg-cabless-mining-truck",
   "title": "EACON and XCMG plan a mining truck built without a cab",
   "summary": "The partners will develop a cabless electric haul truck together. EACON says its autonomous driving system already runs on more than 400 XCMG trucks at Chinese open pit mines.",
