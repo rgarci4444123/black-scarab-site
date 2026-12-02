@@ -244,6 +244,22 @@
   border-bottom: 1px solid var(--line);
 }
 
+.cardFeature {
+  position: absolute;
+  z-index: 1;
+  inset: 12px auto auto 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 8px;
+  border-radius: 5px;
+  background: #fffffff0;
+  color: #273b33;
+  font-size: 0.75rem;
+  font-weight: 650;
+  line-height: 1.35;
+}
+
 .cardBody {
   display: flex;
   flex: 1;
@@ -327,14 +343,16 @@
   font-size: 0.8125rem;
 }
 
-.cardFooter button {
+.cardFooter :is(button, a) {
+  display: inline-flex;
+  align-items: center;
   min-height: 44px;
   color: var(--link);
   font-size: 0.875rem;
   font-weight: 670;
 }
 
-.cardFooter button:hover {
+.cardFooter :is(button, a):hover {
   text-decoration: underline;
   text-underline-offset: 3px;
 }

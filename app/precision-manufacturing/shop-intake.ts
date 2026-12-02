@@ -22,6 +22,7 @@ export type Company = {
   orderingSource?: string;
   image?: { alt: string; file?: string; source?: string; upload?: string };
   preview?: boolean;
+  sample?: boolean;
   storyHref?: string;
 };
 

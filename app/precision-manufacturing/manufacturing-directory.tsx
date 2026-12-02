@@ -56,6 +56,7 @@ export function CompanyCard({
   const imageFile = image?.file ?? `${company.slug}.webp`;
   const visibleProcesses = company.processes.slice(0, 3);
   const remainingProcesses = company.processes.length - visibleProcesses.length;
+  const featureLabel = company.sample ? "Fictional example" : company.storyHref && "Member submission";
 
   return (
     <article className={styles.card} aria-labelledby={`company-${company.slug}`}>
@@ -68,12 +69,13 @@ export function CompanyCard({
             unoptimized={Boolean(image.upload)}
             sizes="(min-width: 1350px) 392px, (min-width: 1050px) 30vw, (min-width: 640px) 46vw, 94vw"
           />
+          {featureLabel && <span className={styles.cardFeature}><span aria-hidden="true">★</span>{featureLabel}</span>}
         </figure>
       )}
       <div className={styles.cardBody}>
         <p className={styles.location}>
           <span className={styles.pin} aria-hidden="true" />
-          {locationLabel(location)}
+          {locationLabel(location)}{!image && featureLabel && ` · ${featureLabel}`}
         </p>
         <h3 id={`company-${company.slug}`}>{company.name}</h3>
         <p className={styles.cardDescription}>{company.description}</p>
@@ -88,7 +90,11 @@ export function CompanyCard({
         <button type="button" onClick={onOpen} aria-label={`View company: ${company.name}`}>
           View company
         </button>
-        {company.preview ? <span>Local preview</span> : company.instantQuote && <span>Online quote</span>}
+        {company.storyHref ? (
+          <Link href={`${company.storyHref}#article`} aria-label={`Read the story: ${company.name}`}>Read the story</Link>
+        ) : (
+          company.preview ? <span>Local preview</span> : company.instantQuote && <span>Online quote</span>
+        )}
       </div>
     </article>
   );
@@ -212,7 +218,7 @@ export default function ManufacturingDirectory({ companies }: { companies: Compa
 }
 
 export function CompanyProfile({ company }: { company: Company }) {
-  const showListingSource = company.source !== company.website;
+  const showListingSource = !company.sample && company.source !== company.website;
   const showIllustrationCredit = Boolean(company.image && !company.image.source && !company.image.upload);
   const orderSizes = company.prototypeFriendly ? ["Prototypes", ...company.orderSizes] : company.orderSizes;
   const sections = [
@@ -229,13 +235,13 @@ export function CompanyProfile({ company }: { company: Company }) {
     <div className={styles.profile}>
       <p className={styles.location}>
         <span className={styles.pin} aria-hidden="true" />
-        {company.locations.map(locationLabel).join(" · ")}
+        {company.locations.map(locationLabel).join(" · ")}{company.sample && " · Fictional example"}
       </p>
       <h2 id="manufacturing-company-title">{company.name}</h2>
       <p className={styles.profileDescription}>{company.description}</p>
-      <a className={styles.website} href={company.website} target="_blank" rel="noreferrer">
+      {!company.sample && company.website && <a className={styles.website} href={company.website} target="_blank" rel="noreferrer">
         Visit company website
-      </a>
+      </a>}
       <section className={styles.profileSection}>
         <h3>Ordering and specifications</h3>
         <dl>
@@ -246,7 +252,7 @@ export function CompanyProfile({ company }: { company: Company }) {
             </div>
           ))}
         </dl>
-        {company.orderingSource && (
+        {!company.sample && company.orderingSource && (
           <div className={styles.sources}>
             <a href={company.orderingSource} target="_blank" rel="noreferrer">{(company.preview || company.storyHref) ? "Request a quote" : "Supplier ordering guide"}</a>
           </div>

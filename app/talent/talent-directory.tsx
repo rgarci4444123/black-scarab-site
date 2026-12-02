@@ -7,6 +7,8 @@ import { availabilityOptions, specialties, type TalentProfile } from "./talent-d
 import { toggleShortlist, useLocalTalent } from "./talent-store";
 import styles from "./talent.module.css";
 
+const exampleLabel = " · Fictional example";
+
 function Portrait({ profile }: { profile: TalentProfile }) {
   return (
     <div className={styles.portrait}>
@@ -47,7 +49,7 @@ function ProfileCard({ profile, saved, onOpen, onSave }: {
         </div>
       </div>
       <div className={styles.cardMeta}>
-        <p className={styles.location}>{profile.location} · {profile.workMode}</p>
+        <p className={styles.location}>{profile.location} · {profile.workMode}{profile.sample && exampleLabel}</p>
         <Availability value={profile.availability} />
       </div>
       <p className={styles.summary}>{profile.summary}</p>
@@ -109,7 +111,6 @@ export default function TalentDirectory({ profiles, sampleProfiles }: { profiles
       <div className={styles.directoryHeader}>
         <div>
           <h2 id="freelancers-title">Browse freelancers</h2>
-          {sampleProfiles.length > 0 && <p>Includes fictional sample profiles.</p>}
         </div>
         <button type="button" className={styles.secondary} aria-pressed={savedOnly} onClick={() => setSavedOnly((value) => !value)}>
           Shortlist ({shortlist.length})
@@ -157,7 +158,7 @@ export default function TalentDirectory({ profiles, sampleProfiles }: { profiles
                 <p className={styles.role}>{activeProfile.headline}</p>
               </div>
             </div>
-            <p className={styles.location}>{activeProfile.location} · {activeProfile.workMode}</p>
+            <p className={styles.location}>{activeProfile.location} · {activeProfile.workMode}{activeProfile.sample && exampleLabel}</p>
             <Availability value={activeProfile.availability} />
             <p className={styles.profileSummary}>{activeProfile.summary}</p>
             <p className={styles.location}>{[activeProfile.specialty, activeProfile.secondarySpecialty].filter(Boolean).join(" · ")}</p>
@@ -173,10 +174,9 @@ export default function TalentDirectory({ profiles, sampleProfiles }: { profiles
               <button type="button" className={styles.secondary} aria-pressed={shortlist.includes(activeProfile.id)} onClick={() => save(activeProfile.id)}>
                 {shortlist.includes(activeProfile.id) ? "Remove from shortlist" : "Save to shortlist"}
               </button>
-              {activeProfile.portfolio && <a className={styles.secondary} href={activeProfile.portfolio} target="_blank" rel="noreferrer">View portfolio</a>}
+              {!activeProfile.sample && activeProfile.portfolio && <a className={styles.secondary} href={activeProfile.portfolio} target="_blank" rel="noreferrer">View portfolio</a>}
             </div>
             {storageError && <p className={styles.error} role="alert">The browser couldn’t save your shortlist.</p>}
-            {activeProfile.sample && <p className={styles.location}>Fictional sample profile</p>}
           </div>
         )}
       </dialog>

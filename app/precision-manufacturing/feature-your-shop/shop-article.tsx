@@ -43,7 +43,7 @@ export default function ShopArticle({ preview }: { preview: ShopPreview }) {
 
   return (
     <article className={styles.article} id="article" aria-labelledby="shop-article-title">
-      <p className={styles.eyebrow}>Featured Shops</p>
+      <p className={styles.eyebrow}>{company.sample ? "Fictional example" : "Featured Shops"}</p>
       <h2 id="shop-article-title">Inside {company.name}</h2>
       <p className={styles.articleDeck}>
         A shop in {city}, {stateNames[state] ?? state}, offering {list.format(processes)}.
@@ -86,9 +86,9 @@ export default function ShopArticle({ preview }: { preview: ShopPreview }) {
           <InterviewAnswers answers={customers} />
           {files && <p>Accepted files include {files}.</p>}
           {company.leadTimeBucket && <p>The shop reports a lead time of {company.leadTimeBucket}.</p>}
-          <p>{company.quoteMethod}</p>
+          {!company.sample && <p>{company.quoteMethod}</p>}
         </section>
-        <p className={styles.articleCredit}>Information provided by the shop.</p>
+        {!company.sample && <p className={styles.articleCredit}>Information provided by the shop.</p>}
       </div>
     </article>
   );
