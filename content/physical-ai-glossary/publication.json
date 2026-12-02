@@ -19073,7 +19073,7 @@
         }
       },
       "publishedAt": "2026-11-13T18:29:33.182Z",
-      "modifiedAt": null,
+      "modifiedAt": "2026-12-02T14:07:24.868Z",
       "relatedLinks": [
         {
           "label": "Depalletizing",
@@ -19099,7 +19099,8 @@
           "label": "System Integration",
           "targetId": null
         }
-      ]
+      ],
+      "youtube_video_id": "sPz397Ki_E0"
     },
     "BSG-270": {
       "status": "published",

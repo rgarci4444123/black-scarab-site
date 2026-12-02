@@ -204,6 +204,18 @@
       "upload_date": "2026-11-26T12:00:38-08:00",
       "duration_seconds": 157,
       "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/sensor"
+    },
+    "sPz397Ki_E0": {
+      "youtube_video_id": "sPz397Ki_E0",
+      "channel_id": "UCYoG0I-DRTh7L643YZeVRyQ",
+      "privacyStatus": "public",
+      "embeddable": true,
+      "title": "Robotic Palletizing: How Boxes Become a Stable Load",
+      "description": "https://www.blackscarab.ai/resources/physical-ai-glossary/palletizing\n\nPalletizing is the process of arranging and stacking products onto pallets for storage, handling, or transportation.\n\nChapters\n00:00 From individual cartons to a load\n00:22 Pick, transfer, and place\n00:42 Coordinate the whole installation\n01:08 Different boxes change the plan\n01:33 Find the real throughput limit\n01:57 Build and remove organized loads\n\nSources\nFANUC America — Robotic Palletizing and Depalletizing\nhttps://www.fanucamerica.com/applications/palletizing",
+      "thumbnail_url": "https://i.ytimg.com/vi/sPz397Ki_E0/maxresdefault.jpg",
+      "upload_date": "2026-12-01T12:00:32-08:00",
+      "duration_seconds": 144,
+      "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/palletizing"
     }
   }
 }
