@@ -1,0 +1,762 @@
+{
+  "date": "2026-12-01",
+  "updatedAt": "2026-12-02T12:29:27.902200+00:00",
+  "status": "verified-update-ready-for-automatic-push",
+  "latestCompletedDate": "2026-12-01",
+  "pendingDates": [],
+  "methodologyVersion": "1.0",
+  "baseDate": "2026-10-01",
+  "priceDateConvention": "Exchange-local trading dates; UTC retrieval timestamps",
+  "metrics": {
+    "date": "2026-12-01",
+    "baseDate": "2026-10-01",
+    "previousDate": "2026-11-30",
+    "level": 893.3077533997109,
+    "previousLevel": 876.8801690316637,
+    "dailyReturn": 0.0187341269060608,
+    "sinceLaunch": -0.10669224660028909,
+    "benchmarks": {
+      "S&P 500": {
+        "close": 7404.2,
+        "rebased": 965.7925115274998,
+        "dailyReturn": 0.008096962039448652,
+        "sinceLaunch": -0.034207488472500325
+      },
+      "Nasdaq Composite": {
+        "close": 24800.0469,
+        "rebased": 922.909349220374,
+        "dailyReturn": 0.013106629638778955,
+        "sinceLaunch": -0.07709065077962607
+      }
+    },
+    "excessReturns": {
+      "S&P 500": {
+        "daily": 0.010637164866612148,
+        "sinceLaunch": -0.07248475812778876
+      },
+      "Nasdaq Composite": {
+        "daily": 0.005627497267281845,
+        "sinceLaunch": -0.029601595820663018
+      }
+    },
+    "constituents": [
+      {
+        "ticker": "6954",
+        "baseClose": 6127,
+        "previousClose": 5481,
+        "close": 5529,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.06801119632836557,
+        "dailyReturn": 0.008757525998905225,
+        "contribution": 0.000595609820062309,
+        "weight": 0.06734515349631968,
+        "sinceLaunch": -0.09760078341765954,
+        "company": "FANUC",
+        "sourceDate": "2026-12-01",
+        "carriedForward": false
+      },
+      {
+        "ticker": "6506",
+        "baseClose": 4779,
+        "previousClose": 3564,
+        "close": 3641,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.05669818508861558,
+        "dailyReturn": 0.021604938271605034,
+        "contribution": 0.0012249607889515766,
+        "weight": 0.05685796160916119,
+        "sinceLaunch": -0.23812513078049802,
+        "company": "Yaskawa Electric",
+        "sourceDate": "2026-12-01",
+        "carriedForward": false
+      },
+      {
+        "ticker": "002747",
+        "baseClose": 28.22,
+        "previousClose": 30.36,
+        "close": 29.77,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.08179245623520695,
+        "dailyReturn": -0.019433465085639035,
+        "contribution": -0.0015895108425155531,
+        "weight": 0.07872804422118575,
+        "sinceLaunch": 0.05492558469170805,
+        "company": "Estun Automation",
+        "sourceDate": "2026-12-01",
+        "carriedForward": false
+      },
+      {
+        "ticker": "TER",
+        "baseClose": 415.79,
+        "previousClose": 236.6,
+        "close": 248.67,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.043262258970657184,
+        "dailyReturn": 0.05101437024513955,
+        "contribution": 0.0022069968967702155,
+        "weight": 0.04463309382352732,
+        "sinceLaunch": -0.4019336684383944,
+        "company": "Teradyne",
+        "sourceDate": "2026-12-01",
+        "carriedForward": false
+      },
+      {
+        "ticker": "6268",
+        "baseClose": 4975,
+        "previousClose": 3540,
+        "close": 3594,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.05409768358889104,
+        "dailyReturn": 0.015254237288135686,
+        "contribution": 0.0008252189022034277,
+        "weight": 0.05391289153912776,
+        "sinceLaunch": -0.2775879396984925,
+        "company": "Nabtesco",
+        "sourceDate": "2026-12-01",
+        "carriedForward": false
+      },
+      {
+        "ticker": "300124",
+        "baseClose": 51.9,
+        "previousClose": 56.4,
+        "close": 55.4,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.08261905793522384,
+        "dailyReturn": -0.01773049645390068,
+        "contribution": -0.001464876913745101,
+        "weight": 0.07966178699436277,
+        "sinceLaunch": 0.06743737957610785,
+        "company": "Inovance",
+        "sourceDate": "2026-12-01",
+        "carriedForward": false
+      },
+      {
+        "ticker": "6861",
+        "baseClose": 81200,
+        "previousClose": 15130,
+        "close": 15165,
+        "cumulativeSplitFactor": 5,
+        "previousWeight": 0.07083067745613308,
+        "dailyReturn": 0.0023132848645075477,
+        "contribution": 0.00016385153410208863,
+        "weight": 0.06968896703779683,
+        "sinceLaunch": -0.06619458128078815,
+        "company": "Keyence",
+        "sourceDate": "2026-12-01",
+        "carriedForward": false
+      },
+      {
+        "ticker": "CGNX",
+        "baseClose": 62.22,
+        "previousClose": 49.83,
+        "close": 52.3,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.06088767248728016,
+        "dailyReturn": 0.04956853301224151,
+        "contribution": 0.0030181126037242957,
+        "weight": 0.06273058239944221,
+        "sinceLaunch": -0.15943426550948248,
+        "company": "Cognex",
+        "sourceDate": "2026-12-01",
+        "carriedForward": false
+      },
+      {
+        "ticker": "OUST",
+        "baseClose": 40.87,
+        "previousClose": 29.54,
+        "close": 33.04,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.05495084128364023,
+        "dailyReturn": 0.11848341232227488,
+        "contribution": 0.00651076318526543,
+        "weight": 0.06033134931443515,
+        "sinceLaunch": -0.1915830682652312,
+        "company": "Ouster",
+        "sourceDate": "2026-12-01",
+        "carriedForward": false
+      },
+      {
+        "ticker": "HSAI",
+        "baseClose": 15.93,
+        "previousClose": 13.64,
+        "close": 13.67,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.06509791621285492,
+        "dailyReturn": 0.0021994134897360684,
+        "contribution": 0.00014317723507226144,
+        "weight": 0.06404133495170833,
+        "sinceLaunch": -0.14187068424356564,
+        "company": "Hesai",
+        "sourceDate": "2026-12-01",
+        "carriedForward": false
+      },
+      {
+        "ticker": "ROK",
+        "baseClose": 442.45,
+        "previousClose": 395.68,
+        "close": 407.74,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.06799052459322272,
+        "dailyReturn": 0.030479175090982524,
+        "contribution": 0.0020722951036045885,
+        "weight": 0.06877439151823755,
+        "sinceLaunch": -0.07844954232116619,
+        "company": "Rockwell Automation",
+        "sourceDate": "2026-12-01",
+        "carriedForward": false
+      },
+      {
+        "ticker": "SIE",
+        "baseClose": 271.9,
+        "previousClose": 252.9,
+        "close": 258.55,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.07071444126565098,
+        "dailyReturn": 0.022340846184262686,
+        "contribution": 0.0015798204553219865,
+        "weight": 0.0709647981858954,
+        "sinceLaunch": -0.049098933431408476,
+        "company": "Siemens",
+        "sourceDate": "2026-12-01",
+        "carriedForward": false
+      },
+      {
+        "ticker": "NXPI",
+        "baseClose": 239.19,
+        "previousClose": 257.75,
+        "close": 270.27,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.0819264520777367,
+        "dailyReturn": 0.04857419980601341,
+        "contribution": 0.003979511852621765,
+        "weight": 0.08432618645186513,
+        "sinceLaunch": 0.12993854258121162,
+        "company": "NXP Semiconductors",
+        "sourceDate": "2026-12-01",
+        "carriedForward": false
+      },
+      {
+        "ticker": "6383",
+        "baseClose": 5832,
+        "previousClose": 4432,
+        "close": 4509,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.057776433402122726,
+        "dailyReturn": 0.017373646209386306,
+        "contribution": 0.0010037873131686498,
+        "weight": 0.05769927517183451,
+        "sinceLaunch": -0.22685185185185186,
+        "company": "Daifuku",
+        "sourceDate": "2026-12-01",
+        "carriedForward": false
+      },
+      {
+        "ticker": "HEXA B",
+        "baseClose": 99.02,
+        "previousClose": 108.55,
+        "close": 106.55,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.08334420307439819,
+        "dailyReturn": -0.018424689083371693,
+        "contribution": -0.0015355910285471776,
+        "weight": 0.0803041832851004,
+        "sinceLaunch": 0.07604524338517482,
+        "company": "Hexagon",
+        "sourceDate": "2026-12-01",
+        "carriedForward": false
+      }
+    ],
+    "weightTotal": 0.9999999999999999,
+    "contributionTotal": 0.01873412690606076,
+    "reconciliationDifference": -3.8163916471489756e-17,
+    "receiptPath": "data/bspi15/raw/marketstack/2026-12-02T12-25-57-987Z",
+    "auditStatus": "passed",
+    "marketHolidays": [],
+    "carriedForward": [],
+    "approvedProviderMicExceptions": [
+      {
+        "date": "2026-12-01",
+        "ticker": "OUST",
+        "sourceSymbol": "OUST",
+        "sourceName": "Ouster Inc - Class A",
+        "sourceCurrency": "USD",
+        "expectedMic": "XNAS",
+        "receivedMic": "XNYS",
+        "sourceApi": "v2",
+        "exceptionId": "ouster-marketstack-legacy-nyse-tag",
+        "approvalRecord": "data/bspi15/provider-mic-exceptions.json",
+        "status": "approved-provider-MIC-exception"
+      }
+    ],
+    "approvedPriceCorrections": [],
+    "corporateActions": {
+      "providerDividends": 0,
+      "providerSplitFlags": 0,
+      "effectiveSplits": [],
+      "upcomingEvents": [
+        {
+          "ticker": "CGNX",
+          "type": "cash-dividend",
+          "amountPerShare": 0.09,
+          "currency": "USD",
+          "announcementDate": "2026-11-04",
+          "recordDate": "2026-11-19",
+          "paymentDate": "2026-12-03",
+          "exchangeExDate": null,
+          "currentDateImpact": "none",
+          "treatment": "Cash dividends excluded from the price-return index.",
+          "source": "https://www.prnewswire.com/news-releases/cognex-reports-third-quarter-2026-results-302929644.html"
+        },
+        {
+          "ticker": "TER",
+          "type": "cash-dividend",
+          "amountPerShare": 0.13,
+          "currency": "USD",
+          "announcementDate": "2026-11-09",
+          "recordDate": "2026-11-23",
+          "paymentDate": "2026-12-16",
+          "exchangeExDate": null,
+          "currentDateImpact": "none",
+          "treatment": "Cash dividends excluded from the price-return index.",
+          "source": "https://investors.teradyne.com/news-events/press-releases/detail/457/teradyne-declares-quarterly-cash-dividend"
+        },
+        {
+          "ticker": "SIE",
+          "type": "planned-spin-off",
+          "announcementDate": "2026-11-12",
+          "plannedPeriod": "fiscal 2027",
+          "distributionRatio": "one Siemens Healthineers share per two Siemens shares",
+          "stakeToBeTransferredPercent": 34.1,
+          "exchangeExDate": null,
+          "currentDateImpact": "none",
+          "status": "future-spin-off-awaiting-effective-date-and-methodology-treatment",
+          "treatment": "No November 12 index adjustment. Verify approvals, ex-date and methodology continuity before the distribution takes effect.",
+          "source": "https://press.siemens.com/global/en/pressrelease/outstanding-fiscal-2026-performance-industrial-ai-drive-future-growth"
+        },
+        {
+          "ticker": "SIE",
+          "type": "proposed-cash-dividend",
+          "amountPerShare": 5.5,
+          "currency": "EUR",
+          "announcementDate": "2026-11-12",
+          "exchangeExDate": null,
+          "currentDateImpact": "none",
+          "treatment": "Proposed for shareholder approval. Cash dividends excluded from the price-return index.",
+          "source": "https://press.siemens.com/global/en/pressrelease/outstanding-fiscal-2026-performance-industrial-ai-drive-future-growth"
+        }
+      ],
+      "review": "Reviewed split records and exact price corrections applied. Raw provider receipts retained; cash dividends excluded."
+    },
+    "topPositive": [
+      {
+        "ticker": "OUST",
+        "baseClose": 40.87,
+        "previousClose": 29.54,
+        "close": 33.04,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.05495084128364023,
+        "dailyReturn": 0.11848341232227488,
+        "contribution": 0.00651076318526543,
+        "weight": 0.06033134931443515,
+        "sinceLaunch": -0.1915830682652312,
+        "company": "Ouster",
+        "sourceDate": "2026-12-01",
+        "carriedForward": false
+      },
+      {
+        "ticker": "NXPI",
+        "baseClose": 239.19,
+        "previousClose": 257.75,
+        "close": 270.27,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.0819264520777367,
+        "dailyReturn": 0.04857419980601341,
+        "contribution": 0.003979511852621765,
+        "weight": 0.08432618645186513,
+        "sinceLaunch": 0.12993854258121162,
+        "company": "NXP Semiconductors",
+        "sourceDate": "2026-12-01",
+        "carriedForward": false
+      },
+      {
+        "ticker": "CGNX",
+        "baseClose": 62.22,
+        "previousClose": 49.83,
+        "close": 52.3,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.06088767248728016,
+        "dailyReturn": 0.04956853301224151,
+        "contribution": 0.0030181126037242957,
+        "weight": 0.06273058239944221,
+        "sinceLaunch": -0.15943426550948248,
+        "company": "Cognex",
+        "sourceDate": "2026-12-01",
+        "carriedForward": false
+      }
+    ],
+    "topNegative": [
+      {
+        "ticker": "002747",
+        "baseClose": 28.22,
+        "previousClose": 30.36,
+        "close": 29.77,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.08179245623520695,
+        "dailyReturn": -0.019433465085639035,
+        "contribution": -0.0015895108425155531,
+        "weight": 0.07872804422118575,
+        "sinceLaunch": 0.05492558469170805,
+        "company": "Estun Automation",
+        "sourceDate": "2026-12-01",
+        "carriedForward": false
+      },
+      {
+        "ticker": "HEXA B",
+        "baseClose": 99.02,
+        "previousClose": 108.55,
+        "close": 106.55,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.08334420307439819,
+        "dailyReturn": -0.018424689083371693,
+        "contribution": -0.0015355910285471776,
+        "weight": 0.0803041832851004,
+        "sinceLaunch": 0.07604524338517482,
+        "company": "Hexagon",
+        "sourceDate": "2026-12-01",
+        "carriedForward": false
+      },
+      {
+        "ticker": "300124",
+        "baseClose": 51.9,
+        "previousClose": 56.4,
+        "close": 55.4,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.08261905793522384,
+        "dailyReturn": -0.01773049645390068,
+        "contribution": -0.001464876913745101,
+        "weight": 0.07966178699436277,
+        "sinceLaunch": 0.06743737957610785,
+        "company": "Inovance",
+        "sourceDate": "2026-12-01",
+        "carriedForward": false
+      }
+    ],
+    "calendarNotes": "All 17 requested-date observations received. All tracked exchanges had December 1 trading sessions; no carry-forward prices."
+  },
+  "audit": {
+    "status": "passed",
+    "period": {
+      "from": "2026-10-01",
+      "through": "2026-12-01",
+      "sourceFrom": "2026-09-17"
+    },
+    "fetchedAt": "2026-12-02T12:25:57.987Z",
+    "counts": {
+      "instruments": 17,
+      "sourceObservations": 866,
+      "comparedObservations": 698,
+      "matches": 698,
+      "mismatches": 0,
+      "identityErrors": 0,
+      "approvedProviderMicObservations": 53,
+      "missingSourceObservations": 0,
+      "verifiedClosureObservations": 33,
+      "requiredDateObservations": 17,
+      "missingRequiredObservations": 0,
+      "invalidObservations": 0,
+      "duplicateObservations": 0,
+      "paginationErrors": 0,
+      "priceValidationErrors": 0,
+      "corporateActionErrors": 0,
+      "approvedPriceCorrections": 1
+    },
+    "receiptPath": "data/bspi15/raw/marketstack/2026-12-02T12-25-57-987Z",
+    "rawReceipts": [
+      "data/bspi15/raw/marketstack/2026-12-02T12-25-57-987Z/constituents-v2.json",
+      "data/bspi15/raw/marketstack/2026-12-02T12-25-57-987Z/benchmarks-v1.json"
+    ],
+    "unresolvedIssues": [],
+    "coverage": {
+      "required": 17,
+      "received": 17,
+      "holidayCarries": 0
+    },
+    "approvedProviderMicExceptions": [
+      {
+        "date": "2026-12-01",
+        "ticker": "OUST",
+        "sourceSymbol": "OUST",
+        "sourceName": "Ouster Inc - Class A",
+        "sourceCurrency": "USD",
+        "expectedMic": "XNAS",
+        "receivedMic": "XNYS",
+        "sourceApi": "v2",
+        "exceptionId": "ouster-marketstack-legacy-nyse-tag",
+        "approvalRecord": "data/bspi15/provider-mic-exceptions.json",
+        "status": "approved-provider-MIC-exception"
+      }
+    ],
+    "historicalApprovedPriceCorrections": [
+      {
+        "date": "2026-11-18",
+        "ticker": "6861",
+        "company": "Keyence",
+        "sourceSymbol": "6861.T",
+        "sourceName": "Keyence Corporation",
+        "sourceCurrency": "JPY",
+        "mic": "XJPX",
+        "expectedMic": "XJPX",
+        "currency": "JPY",
+        "type": "Constituent",
+        "close": 14722,
+        "adjustedClose": 14722,
+        "dividend": 0,
+        "splitFactor": 1,
+        "sourceApi": "v2",
+        "validatedClose": 73610,
+        "priceCorrectionId": "keyence-2026-11-18-unadjusted-close",
+        "correction": {
+          "id": "keyence-2026-11-18-unadjusted-close",
+          "ticker": "6861",
+          "date": "2026-11-18",
+          "sourceSymbol": "6861.T",
+          "sourceName": "Keyence Corporation",
+          "mic": "XJPX",
+          "currency": "JPY",
+          "sourceApi": "v2",
+          "providerClose": 14722,
+          "providerAdjustedClose": 14722,
+          "providerSplitFactor": 1,
+          "correctedClose": 73610,
+          "sourceUrl": "https://www.jpx.co.jp/automation/markets/statistics-equities/daily/files/202611/stq_20261118.pdf",
+          "sourcePage": 26,
+          "secondarySourceUrl": "https://finance.yahoo.co.jp/quote/6861.T/history",
+          "receipt": "data/bspi15/raw/corporate-actions/2026-11-19-keyence-validation/jpx-daily-20261118.pdf",
+          "receiptSha256": "35cf420073172f819b559a94623aa68d550be56aea1a686a93ce6b33ea912d12",
+          "reason": "Marketstack returns the split-scaled close in its raw field one session before the split. Official JPX report and Yahoo distinguish the actual JPY 73,610 close from the JPY 14,722 adjusted close.",
+          "approvedAt": "2026-11-20T14:21:55.461860+00:00",
+          "authorization": {
+            "date": "2026-11-20",
+            "by": "Rodolfo Garcia Calderoni",
+            "record": "User approved the recommended Keyence November 18 verified price exception, 5-for-1 split handling, pending-date catch-up and recurring automation in this chat.",
+            "quote": "correct lets update that and set it up so that it becomes smooth automation moving forward"
+          }
+        }
+      }
+    ]
+  },
+  "checks": {
+    "priorCanonical": "43 rows preserved byte-for-byte; exactly December 1 appended",
+    "priorLedgerAndWebsite": "all 43 previous dates deep-equality preserved",
+    "weights": "15 constituents sum to 1",
+    "contributionsAndBothIndexCalculations": "reconciled",
+    "workbook": {
+      "workbook": "/Users/rodolfogarcia/Desktop/black-scarab-site/outputs/bspi15-daily-review.xlsx",
+      "dates": 44,
+      "firstDate": "2026-10-01",
+      "lastDate": "2026-12-01",
+      "prices": 748,
+      "contributionRows": 660,
+      "sheets": [
+        "Summary",
+        "Prices",
+        "Returns and Contributions",
+        "Source Audit",
+        "Corporate Actions"
+      ],
+      "formulaRecalculation": "passed",
+      "websiteReconciliation": "passed",
+      "inputChangeAndAuditFailure": "passed",
+      "historicalInputs": "preserved",
+      "savedWorkbookRecalculation": "passed",
+      "priorReviewedLedger": "43 entries deep-equality preserved",
+      "formulaErrors": 0,
+      "splitContinuity": "November 12 latest-basis price 15006 and November 18 correction / November 19 split verified",
+      "cashDividendReview": "prior reviewed flags retained and excluded from price returns"
+    },
+    "tests": {
+      "passed": 21,
+      "failed": 0
+    },
+    "typecheck": "passed",
+    "productionBuild": "passed; 196 article previews",
+    "bspi15Lint": "passed",
+    "repositoryLint": {
+      "errors": 40,
+      "warnings": 5093,
+      "bspi15Errors": 0,
+      "result": "known unrelated saved-output errors",
+      "evidence": "outputs/bspi15-work/2026-12-01/lint-review.json"
+    },
+    "desktopAndMobile": [
+      {
+        "viewport": "desktop",
+        "date": "2026-12-01",
+        "levels": "verified",
+        "weights": 15,
+        "holdings": "verified",
+        "targetAllocation": "unchanged",
+        "horizontalOverflow": false,
+        "pageErrors": [],
+        "tradingObservations": 44,
+        "actualCloseHover": "44 dates verified",
+        "seriesToggle": "verified"
+      },
+      {
+        "viewport": "mobile",
+        "date": "2026-12-01",
+        "levels": "verified",
+        "weights": 15,
+        "holdings": "verified",
+        "targetAllocation": "unchanged",
+        "horizontalOverflow": false,
+        "pageErrors": [],
+        "tradingObservations": 44,
+        "actualCloseHover": "44 dates verified",
+        "seriesToggle": "verified"
+      }
+    ],
+    "responsiveWidths": [
+      {
+        "width": 320,
+        "status": "passed",
+        "visibleAxisDates": [
+          "Oct 1",
+          "Oct 16",
+          "Nov 2",
+          "Dec 1"
+        ]
+      },
+      {
+        "width": 360,
+        "status": "passed",
+        "visibleAxisDates": [
+          "Oct 1",
+          "Oct 16",
+          "Nov 2",
+          "Dec 1"
+        ]
+      },
+      {
+        "width": 390,
+        "status": "passed",
+        "visibleAxisDates": [
+          "Oct 1",
+          "Oct 16",
+          "Nov 2",
+          "Dec 1"
+        ]
+      },
+      {
+        "width": 540,
+        "status": "passed",
+        "visibleAxisDates": [
+          "Oct 1",
+          "Oct 12",
+          "Oct 21",
+          "Oct 30",
+          "Nov 10",
+          "Nov 19",
+          "Dec 1"
+        ]
+      },
+      {
+        "width": 560,
+        "status": "passed",
+        "visibleAxisDates": [
+          "Oct 1",
+          "Oct 12",
+          "Oct 21",
+          "Oct 30",
+          "Nov 10",
+          "Nov 19",
+          "Dec 1"
+        ]
+      },
+      {
+        "width": 768,
+        "status": "passed",
+        "visibleAxisDates": [
+          "Oct 1",
+          "Oct 8",
+          "Oct 15",
+          "Oct 22",
+          "Oct 29",
+          "Nov 5",
+          "Nov 12",
+          "Nov 19",
+          "Dec 1"
+        ]
+      },
+      {
+        "width": 1024,
+        "status": "passed",
+        "visibleAxisDates": [
+          "Oct 1",
+          "Oct 7",
+          "Oct 13",
+          "Oct 19",
+          "Oct 23",
+          "Oct 29",
+          "Nov 4",
+          "Nov 10",
+          "Nov 16",
+          "Nov 20",
+          "Dec 1"
+        ]
+      },
+      {
+        "width": 1440,
+        "status": "passed",
+        "visibleAxisDates": [
+          "Oct 1",
+          "Oct 6",
+          "Oct 9",
+          "Oct 14",
+          "Oct 19",
+          "Oct 22",
+          "Oct 27",
+          "Oct 30",
+          "Nov 4",
+          "Nov 9",
+          "Nov 12",
+          "Nov 17",
+          "Nov 20",
+          "Nov 25",
+          "Dec 1"
+        ]
+      }
+    ],
+    "holdingsCsv": "15 rows; December 1 date and weights verified; OUST Nasdaq retained",
+    "targetAllocation": "unchanged",
+    "calendarReview": "outputs/bspi15-work/2026-12-01/exchange-calendar-review.json",
+    "splitContinuity": "verified; November 12 and split/correction comparisons retained"
+  },
+  "changedFiles": [
+    "data/bspi15/daily-closes.csv",
+    "data/bspi15/marketstack-audit-latest.json",
+    "data/bspi15/marketstack-observations.csv",
+    "data/bspi15/review-history.json",
+    "public/data/bspi15-performance.json",
+    "outputs/bspi15-daily-review.xlsx",
+    "outputs/bspi15-daily-metrics-2026-12-01.json",
+    "outputs/bspi15-work/2026-12-01/audit.json",
+    "outputs/bspi15-push-2026-12-01.json",
+    "data/bspi15/raw/marketstack/2026-12-02T12-25-57-987Z/constituents-v2.json",
+    "data/bspi15/raw/marketstack/2026-12-02T12-25-57-987Z/benchmarks-v1.json",
+    "outputs/bspi15-daily-status-2026-12-01.json",
+    "outputs/bspi15-work/2026-12-01/workbook-checks.json",
+    "outputs/bspi15-work/2026-12-01/website-qa.json",
+    "outputs/bspi15-work/2026-12-01/responsive-label-qa.json",
+    "outputs/bspi15-work/2026-12-01/exchange-calendar-review.json",
+    "outputs/bspi15-work/2026-12-01/lint-review.json"
+  ],
+  "workbook": "outputs/bspi15-daily-review.xlsx",
+  "preview": "http://127.0.0.1:51868/indices/physical-ai-adoption-15#performance",
+  "publication": {
+    "standingAuthorization": "October 20, 2026",
+    "validatedParent": "908ba425a062b14a8ad6bff5ce543aa7dbdc34fa",
+    "pushed": false,
+    "publicationRecord": "outputs/bspi15-push-2026-12-02.json"
+  }
+}
