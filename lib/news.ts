@@ -38,6 +38,103 @@ export type NewsUpdate = {
 
 export const newsUpdates: NewsUpdate[] = [
 {
+  "taxonomy": {
+    "primaryIndustry": "manufacturing",
+    "relevantIndustries": [],
+    "technologies": [
+      "industrial-robotics",
+      "simulation",
+      "manipulation"
+    ],
+    "applications": [
+      "material-handling",
+      "inspection"
+    ]
+  },
+  "slug": "sunrise-robotics-funding",
+  "title": "Sunrise Robotics raises $40 million for flexible factory automation",
+  "summary": "Atomico led a financing package combining equity and debt. The Ljubljana company plans to add more robotic cells at existing customers and expand beyond electronics.",
+  "category": "Capital",
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "readingTime": "5 min read",
+  "image": "/images/news/sunrise-robotics-funding.png",
+  "imageAlt": "Ceramic model of two robot arms above three interchangeable circuit board fixtures in one factory cell.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "keyPoints": [
+    "Sunrise uses a standard cell with two robot arms and prepares it for each workstation in simulation.",
+    "Its first applications include electronics testing, separating assembled circuit boards and precision handling.",
+    "Heliad says Sunrise has had cells in customer production for 18 months and that one cell processes more than 1,000 parts a day."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Sunrise Robotics announced $40 million in Series A financing on December 1 to put more of its robotic cells on factory floors. Atomico led the package, which combines equity and debt. Returning backers include Plural, Seedcamp and Tapestry. Speedinvest, InMotion Ventures, Balnord, Faber and Heliad also participated, alongside angel investors including Thomas Wolf and Markus Villig.",
+        "The Ljubljana company wants to turn some of its first factory installations into fleets. It says customers are already moving from one cell to several at the same site, and it plans to use the financing to expand those deployments, enter new markets and grow its engineering, deployment and commercial teams in Europe."
+      ]
+    },
+    {
+      "heading": "The cost of changing the job",
+      "paragraphs": [
+        "Electronics production makes the problem easy to see. A station may have to load a board into a tester, remove it and put it in a tray. The next version of that board may have a different shape, a different fixture or a different test sequence. When a factory makes many variants in short runs, the work of altering an automated station comes up more often and gets spread over fewer parts.",
+        "Sunrise started with tasks like testing and separating assembled circuit boards from the panels in which they were made. These jobs are repetitive enough to automate and precise enough that small variations can matter. A cell that can use an existing station across several product runs has a larger pool of work to justify the installation.",
+        "Sunrise ships a common platform with two ABB collaborative arms, cameras and onboard computing, according to its technical specifications. Its product materials say applications are configured through software and gripper setup. That combination matters. A software change can give the arms a new sequence, while the gripper and fixture still need to suit the physical part."
+      ]
+    },
+    {
+      "heading": "What gets done before the cell ships",
+      "paragraphs": [
+        "Sunrise builds a virtual replica of the workstation and prepares the robot there before it arrives at the factory. The purpose is to get through some of the work of teaching the cell where parts, fixtures and machines are before commissioning on the real line.",
+        "The factory still has to confirm that the station works with actual parts and production equipment. In electronics testing, for example, a robot can place a board correctly while the tester itself determines how quickly the station can finish. Repeatable gripping and a reliable handoff can matter as much as the speed of the arms.",
+        "Heliad says the cells can plan their own movements and retry some failed actions before calling an operator. Sunrise lists onboard processing, and Heliad says a cell can keep working when its internet connection is poor or unavailable. Remote service and software updates give the team a separate way to support the fleet once it is installed."
+      ]
+    },
+    {
+      "heading": "A second cell is a different kind of milestone",
+      "paragraphs": [
+        "Heliad says Sunrise has had cells in customer production for 18 months. It describes a single unit processing more than 1,000 parts a day. That is a useful example of one station carrying production work. The rate at another station will depend on the parts, the process and the machines the robot serves.",
+        "Forbes Slovenija reported another example from Atomico. An adjustment to a software parameter raised one cell’s rate from 72 to 90 parts an hour. The example illustrates what the company is trying to make routine. If the equipment is already in place, a gain can come from changing how the cell runs. A different change, such as a board that needs a new fixture, may still require work on the floor.",
+        "Adding a second cell at the same factory tests how much of that work can be reused. Engineers may already understand the way the site presents parts and handles exceptions. Installing at a different factory adds a new set of machines, interfaces and quality requirements. Work underway in machine building and automotive will test how much Sunrise can carry from electronics into another production environment."
+      ]
+    },
+    {
+      "heading": "What to watch as the fleet grows",
+      "paragraphs": [
+        "One useful signal will be how often customers put the same cell to work on a second process. Another will be how much time passes between bringing a cell onto the floor and accepting its output in production. Those measures would show where the common design saves effort and where factory integration still sets the pace.",
+        "The funding gives Sunrise room to build out the teams that handle that work. Selling several cells to one customer is the first opportunity to spread the cost of learning a factory. Repeating that at the next site is what would make flexible automation a scalable business."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Heliad financing announcement",
+      "url": "https://www.heliad.com/highlights/sunrise-robotics-raises-40-million-series-a-led-by-atomico-to-put-intelligent-robots-to-work-on-factory-floors-across-europe"
+    },
+    {
+      "label": "Sunrise Robotics product overview",
+      "url": "https://sunriserobotics.co/product"
+    },
+    {
+      "label": "Sunrise Robotics cell specifications",
+      "url": "https://sunriserobotics.co/tech-specifications"
+    },
+    {
+      "label": "Forbes Slovenija reporting on the round and factory examples",
+      "url": "https://forbes.n1info.si/posel/ljubljanski-start-up-ki-z-roboti-resuje-izzive-evropskih-tovarn-zbral-40-milijonov-dolarjev/"
+    },
+    {
+      "label": "Sifted reporting on the Series A",
+      "url": "https://sifted.eu/articles/atomico-thomas-wolf-sunrise-robotics"
+    }
+  ],
+  "publishedAt": "2026-12-02T19:13:17-05:00",
+  "publishedDate": "2026-12-02",
+  "publishedLabel": "December 2, 2026"
+},
+{
   "slug": "sereact-fashion-returns-st-gallen",
   "title": "Sereact’s robots are handling fashion returns in St. Gallen",
   "summary": "The first stations are processing real BESTSECRET returns at MS Direct’s Swiss facility. The partners plan to expand the operation to 25 stations.",
