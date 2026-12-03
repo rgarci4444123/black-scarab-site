@@ -39,6 +39,99 @@ export type NewsUpdate = {
 export const newsUpdates: NewsUpdate[] = [
 {
   "taxonomy": {
+    "primaryIndustry": "cross-industry",
+    "relevantIndustries": [],
+    "technologies": [
+      "robotics",
+      "quadruped-robotics",
+      "actuators",
+      "simulation",
+      "robot-training-data"
+    ],
+    "applications": []
+  },
+  "slug": "china-robot-export-licensing",
+  "title": "China will require export licenses for certain legged robots and related technology",
+  "summary": "The December 29 rules cover some legged machines and integrated joints, as well as specified software and technology. Those categories have different tests for what requires a license.",
+  "category": "Policy",
+  "publishedDate": "2026-12-03",
+  "publishedAt": "2026-12-03T07:00:00-05:00",
+  "publishedLabel": "December 3, 2026",
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "image": "/images/news/china-robot-export-licensing.png",
+  "imageAlt": "A four legged inspection robot and a cylindrical joint on a pallet beside a jade glass gate with a narrow red light.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "readingTime": "5 min read",
+  "keyPoints": [
+    "China published final controls on November 30. The rules take effect on December 29.",
+    "Finished robots and integrated joints have their own criteria. Separate entries cover listed software and technology specially designed for legged robots.",
+    "Chinese exporters must apply for a license for covered items. Customs can hold a shipment while it checks a declaration."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "China has published final export licensing rules for certain legged robots, integrated joints and related software and technology. The Ministry of Commerce and General Administration of Customs issued Announcement No. 63 on November 30 with State Council approval. It takes effect December 29, when China will also update its list of controlled dual use items.",
+        "The Ministry of Commerce said the measure addresses items with civilian and military uses and is intended to protect national security and fulfill nonproliferation obligations. Reuters and the Associated Press separately reported the decision and its December start date.",
+        "The commercial effect begins with a change in what an exporter has to classify. A single robotics project can involve a machine, spare assemblies and technical material. The notice gives those pieces separate treatment, so the license question can have a different answer for each."
+      ]
+    },
+    {
+      "heading": "How the rule treats a finished machine",
+      "paragraphs": [
+        "The notice defines a legged robot by how it moves. It then sets separate hardware entries for footed robots and machines that combine wheels and legs. Either type can be covered by meeting one of the conditions in its entry. The criteria concern factors such as equipment weight, operating conditions, communications and mobility.",
+        "The notice also considers how a machine can be configured. It includes legged machines that can be joined or separated into a form covered by the hardware rules. A machine with one or two feet falls outside that hardware entry if it cannot be joined into a covered configuration. That makes the machine’s design and intended configuration relevant to the classification.",
+        "Integrated joints have a narrower hardware entry. It applies to joints specially designed for a covered robot that also meet both torque conditions in the notice. The term describes a drive module with its own function, made from elements such as a motor, gearbox, encoder and drive. The relationship between the joint and the machine it was designed for is part of the test."
+      ]
+    },
+    {
+      "heading": "Where the software and technology rules reach",
+      "paragraphs": [
+        "The software entry covers certain programs specially designed for any type of legged robot. It lists robot operating systems, virtual simulation systems, platforms that coordinate computing across the cloud and devices, and systems for collecting data and training models.",
+        "A separate entry lists specified technical knowledge in areas such as sensing, manipulation, control and navigation. The notice includes a narrow exclusion for basic research in motion and task control within that technology entry. The design criteria for finished machines do not determine the classification of software or technology.",
+        "That distinction matters when a robotics company provides more than a machine. An overseas deployment may use software to simulate tasks before commissioning. It may also involve transferring engineering material for installation or support. The relevant question under the notice is what the exporter is providing and whether that item falls within its own entry."
+      ]
+    },
+    {
+      "heading": "What customs can ask about",
+      "paragraphs": [
+        "For a covered export, the exporter applies for a license through China’s commerce authority. The customs declaration must identify the shipment as a dual use item and give its control code. The notice also requires details in the declaration for goods outside scope whose characteristics are close to the criteria.",
+        "Customs can raise questions about whether the declaration is complete, accurate and truthful. The goods stay on hold while those questions are resolved. That makes the declaration relevant to the timing of a shipment even when the exporter believes the item is outside the licensing requirement.",
+        "For a distributor, delays could show up at different points in the supply chain. The machine may be the first order, while a spare joint or software package is supplied separately. A contract can treat those items as part of one sale even though the rule asks different classification questions about them."
+      ]
+    },
+    {
+      "heading": "What to watch after December 29",
+      "paragraphs": [
+        "The first useful evidence will come from how suppliers describe the rules for particular products and support packages. Catalogues, quotations and distributor terms can show where the paperwork affects ordinary deliveries. Customs releases will then reveal how the requirement operates in practice.",
+        "The distinction between a final rule and an effective one matters here. November 30 gave suppliers the text they can use to prepare. December 29 is when the new licensing and customs requirements begin."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "China Ministry of Commerce and General Administration of Customs, Announcement No. 63",
+      "url": "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_3dac0e436e0540468103d3b43ce2c6c6.html"
+    },
+    {
+      "label": "China Ministry of Commerce, spokesperson’s explanation of the controls",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html"
+    },
+    {
+      "label": "Associated Press, scope and international trade context",
+      "url": "https://apnews.com/article/china-robots-military-us-export-5c50feae62b29f1343907cf921716242"
+    },
+    {
+      "label": "Reuters via MarketScreener, reporting on the announcement",
+      "url": "https://www.marketscreener.com/news/china-imposes-export-controls-on-certain-robots-and-related-technology-ce7851dedf8df624"
+    }
+  ]
+},
+{
+  "taxonomy": {
     "primaryIndustry": "hospitality-services",
     "relevantIndustries": [],
     "technologies": [
