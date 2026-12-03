@@ -39,6 +39,90 @@ export type NewsUpdate = {
 export const newsUpdates: NewsUpdate[] = [
 {
   "taxonomy": {
+    "primaryIndustry": "hospitality-services",
+    "relevantIndustries": [],
+    "technologies": [
+      "autonomous-mobile-robots",
+      "edge-ai",
+      "computer-vision"
+    ],
+    "applications": []
+  },
+  "slug": "serve-carson-field-trial",
+  "title": "Serve tests faster robot perception at a California stadium",
+  "summary": "In a field trial in Carson, Serve Robotics reported that the same visual model returned results in 276 milliseconds on a mobile network and 502 milliseconds in a cloud data center.",
+  "category": "Deployment",
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "readingTime": "5 min read",
+  "image": "/images/news/serve-carson-field-trial.png",
+  "imageAlt": "Overhead illustration of two fans meeting a small delivery robot on a sunlit stadium walkway.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "keyPoints": [
+    "Serve Robotics, T-Mobile, NVIDIA and Nokia tested conversational robots at Dignity Health Sports Park.",
+    "Serve reported a 226 millisecond difference in visual perception with the same model and GPU, and said accuracy was the same.",
+    "The fan interactions used a lighter model that returned results in 158 milliseconds in the trial benchmark."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Serve Robotics disclosed on December 1 that it had tested conversational robots at Dignity Health Sports Park in Carson, California. The machines greeted fans and played sports trivia. Serve ran parts of the interaction using computing on T-Mobile’s network in a trial with Nokia and NVIDIA.",
+        "Serve ran the same visual model on the same type of graphics processor in two settings. The configuration on T-Mobile’s network returned visual perception results in 276 milliseconds. The one in a cloud data center took 502 milliseconds, according to Serve."
+      ]
+    },
+    {
+      "heading": "Where the model runs",
+      "paragraphs": [
+        "A robot can process an image on its own computer or send it over a network for another machine to interpret. The latter lets an operator use a larger model without fitting all the computing hardware inside every robot. It also introduces a trip for the data. An image has to get to the processor, and the result has to get back in time to be useful.",
+        "The Carson setup puts computing closer to the machines through the radio access network, the part of a mobile network that connects wireless devices to the rest of the system. Nokia says its radio software and some AI applications can run on common NVIDIA computing infrastructure. T-Mobile’s commercial network supplied the connectivity at the venue.",
+        "Holding the model and GPU constant makes the comparison easier to read. In both locations, Serve used Cosmos 3 Nano. The reported gap of 226 milliseconds is about 45 percent of the cloud time, with the same accuracy according to Serve. That difference covers the entire measured step, including moving data and processing it."
+      ]
+    },
+    {
+      "heading": "The fans were using another model",
+      "paragraphs": [
+        "Serve used Cosmos 3 Edge, a lighter model, for the actual fan interactions. It says this model returned results in 158 milliseconds in the benchmark while using a fraction of one GPU. That figure tells us how a second configuration performed. The 276 and 502 millisecond results are the comparison that holds the model and graphics processor constant.",
+        "Timing one stage also leaves some distance between the benchmark and the conversation. A machine can see a person, interpret a question, decide how to reply and play back the answer. A faster result from the visual model can help the interaction feel more responsive. How quickly a fan hears a reply depends on the full sequence.",
+        "Navigation poses a separate problem. Serve already uses onboard perception to drive its delivery robots through public spaces. The Carson measurements address one timed perception workload. For anything that depends on a reliably quick response, the practical question is what happens when a connection stalls or when a crowded venue creates more traffic than usual."
+      ]
+    },
+    {
+      "heading": "Can the network serve more than radios?",
+      "paragraphs": [
+        "Nokia described a second application at the same venue. A separate pilot used Vaidio to analyze parking camera feeds for tasks such as counting vehicles and tracking occupancy. A connected camera and a mobile robot have different needs, which makes the venue a useful place to test whether the same infrastructure can accommodate more than one kind of workload.",
+        "Shared computing could spread the cost across several applications. It also gives the operator a scheduling problem. A typical response speed on one device says little about the delays users get when many devices ask for the same resources at once. Analysts interviewed by Fierce Network pointed to the economics and the management of third party workloads as questions for the network operator.",
+        "Serve had separately announced on November 30 that it was bringing Serve Link connectivity technology to developers building on NVIDIA DRIVE. The stadium trial offers a different kind of evidence. It puts a measured workload in a named venue and shows the size of one latency improvement outside the lab.",
+        "The next useful comparison would use the same model through a busy event and report the slow responses as well as the typical ones. That would show how the approach behaves when the venue and the network are both under load, which is when the promise of a more natural conversation is hardest to keep."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Serve Robotics field trial release and benchmark results",
+      "url": "https://serverobotics.gcs-web.com/news-releases/news-release-details/serve-robotics-nvidia-t-mobile-and-nokia-demonstrate-real-time"
+    },
+    {
+      "label": "Nokia’s account of the shared network infrastructure and venue pilots",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412670/0/en/nokia-and-nvidia-validate-ai-ran-for-real-world-physical-ai-applications-with-t-mobile.html"
+    },
+    {
+      "label": "Fierce Network reporting and analyst interviews",
+      "url": "https://www.fierce-network.com/wireless/nokia-nvidia-bring-ai-ran-t-mobile-la-sports-park"
+    },
+    {
+      "label": "Serve Robotics’ separate November 30 developer announcement",
+      "url": "https://investors.serverobotics.com/node/10086/pdf"
+    }
+  ],
+  "publishedAt": "2026-12-02T19:16:56-05:00",
+  "publishedDate": "2026-12-02",
+  "publishedLabel": "December 2, 2026"
+},
+{
+  "taxonomy": {
     "primaryIndustry": "warehousing-logistics",
     "relevantIndustries": [],
     "technologies": [
