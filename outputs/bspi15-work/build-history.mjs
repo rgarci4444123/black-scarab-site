@@ -169,18 +169,18 @@ for(let d=0;d<N;d++) {
     c.getRange(`A${cr}:C${cr}`).values=[[excelDate(day.date),i.Company,i.Ticker]];
     if(i.Ticker==='002747') c.getRange(`C${cr}`).setNumberFormat('000000');
     formula(c,`D${cr}`,reset?'=1/15':`=G${cr-15}`);
-    if(d) {formula(c,`E${cr}`,`='Prices'!M${pr}/'Prices'!M${pr-17}-1`);formula(c,`F${cr}`,`=D${cr}*E${cr}`);}
-    formula(c,`G${cr}`,d?`=D${cr}*(1+E${cr})/(1+SUM($F$${retStart}:$F$${retEnd}))`:'=1/15');
-    formula(c,`H${cr}`,`='Prices'!M${pr}/'Prices'!N${pr}-1`);
+    if(d) {formula(c,`E${cr}`,`=IFERROR('Prices'!M${pr}/'Prices'!M${pr-17}-1,"n.a.")`);formula(c,`F${cr}`,`=D${cr}*E${cr}`);}
+    formula(c,`G${cr}`,d?`=IFERROR(D${cr}*(1+E${cr})/(1+SUM($F$${retStart}:$F$${retEnd})),"n.a.")`:'=1/15');
+    formula(c,`H${cr}`,`=IFERROR('Prices'!M${pr}/'Prices'!N${pr}-1,"n.a.")`);
   }
   put(s,`A${sr}`,excelDate(day.date));
   formula(s,`B${sr}`,d?`=B${sr-1}*(1+SUM('Returns and Contributions'!F${retStart}:F${retEnd}))`:'=1000');
-  if(d) formula(s,`C${sr}`,`=B${sr}/B${sr-1}-1`);
-  formula(s,`D${sr}`,`=B${sr}/$B$6-1`);
+  if(d) formula(s,`C${sr}`,`=IFERROR(B${sr}/B${sr-1}-1,"n.a.")`);
+  formula(s,`D${sr}`,`=IFERROR(B${sr}/$B$6-1,"n.a.")`);
   for(const [offset,level,daily,since] of [[15,'E','F','G'],[16,'H','I','J']]) {
     const pr=priceStart+offset;
     formula(s,`${level}${sr}`,`=1000*'Prices'!H${pr}/'Prices'!I${pr}`);
-    if(d) formula(s,`${daily}${sr}`,`=${level}${sr}/${level}${sr-1}-1`);
+    if(d) formula(s,`${daily}${sr}`,`=IFERROR(${level}${sr}/${level}${sr-1}-1,"n.a.")`);
     formula(s,`${since}${sr}`,`=${level}${sr}/1000-1`);
   }
   if(d) {

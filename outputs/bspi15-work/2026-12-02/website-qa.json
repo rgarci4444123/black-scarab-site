@@ -1,0 +1,28 @@
+[
+  {
+    "viewport": "desktop",
+    "date": "2026-12-02",
+    "levels": "verified",
+    "weights": 15,
+    "holdings": "verified",
+    "targetAllocation": "unchanged",
+    "horizontalOverflow": false,
+    "pageErrors": [],
+    "tradingObservations": 45,
+    "actualCloseHover": "45 dates verified",
+    "seriesToggle": "verified"
+  },
+  {
+    "viewport": "mobile",
+    "date": "2026-12-02",
+    "levels": "verified",
+    "weights": 15,
+    "holdings": "verified",
+    "targetAllocation": "unchanged",
+    "horizontalOverflow": false,
+    "pageErrors": [],
+    "tradingObservations": 45,
+    "actualCloseHover": "45 dates verified",
+    "seriesToggle": "verified"
+  }
+]

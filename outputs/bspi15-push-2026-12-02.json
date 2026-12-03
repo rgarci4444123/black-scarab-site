@@ -1,0 +1,70 @@
+{
+  "status": "pushed-and-verified",
+  "pushedAt": "2026-12-02T12:29:55.625289+00:00",
+  "priceDates": [
+    "2026-12-01"
+  ],
+  "latestCompletedDate": "2026-12-01",
+  "branch": "main",
+  "remote": "origin",
+  "commit": "04faa53ca35ad0c1c83433c83dad48a43abbaad7",
+  "verifiedRemoteMain": "04faa53ca35ad0c1c83433c83dad48a43abbaad7",
+  "validatedParent": "908ba425a062b14a8ad6bff5ce543aa7dbdc34fa",
+  "commitUrl": "https://github.com/rgarci4444123/black-scarab-site/commit/04faa53ca35ad0c1c83433c83dad48a43abbaad7",
+  "files": [
+    "data/bspi15/daily-closes.csv",
+    "data/bspi15/marketstack-audit-latest.json",
+    "data/bspi15/marketstack-observations.csv",
+    "data/bspi15/review-history.json",
+    "public/data/bspi15-performance.json",
+    "outputs/bspi15-daily-review.xlsx",
+    "outputs/bspi15-daily-metrics-2026-12-01.json",
+    "outputs/bspi15-work/2026-12-01/audit.json",
+    "outputs/bspi15-push-2026-12-01.json",
+    "data/bspi15/raw/marketstack/2026-12-02T12-25-57-987Z/constituents-v2.json",
+    "data/bspi15/raw/marketstack/2026-12-02T12-25-57-987Z/benchmarks-v1.json",
+    "outputs/bspi15-daily-status-2026-12-01.json",
+    "outputs/bspi15-work/2026-12-01/workbook-checks.json",
+    "outputs/bspi15-work/2026-12-01/website-qa.json",
+    "outputs/bspi15-work/2026-12-01/responsive-label-qa.json",
+    "outputs/bspi15-work/2026-12-01/exchange-calendar-review.json",
+    "outputs/bspi15-work/2026-12-01/lint-review.json"
+  ],
+  "standingPushAuthorization": "Rodolfo October 20, 2026",
+  "dailyStatus": "outputs/bspi15-daily-status-2026-12-01.json",
+  "workbook": "outputs/bspi15-daily-review.xlsx",
+  "localPreview": "http://127.0.0.1:51868/indices/physical-ai-adoption-15#performance",
+  "previewDirectory": "/private/tmp/bspi15-20261201-5so57pay/validation",
+  "previewSession": 37234,
+  "checks": {
+    "strictAudit": "698/698 history and 17/17 requested-date observations passed; no unresolved issues",
+    "priorCanonicalRowsPreserved": 43,
+    "priorWebsiteAndLedgerEntriesPreserved": 43,
+    "reviewedDates": 44,
+    "regressionsPassed": 21,
+    "workbookFormulaErrors": 0,
+    "independentCalculationsWeightsContributions": "passed",
+    "typecheck": "passed",
+    "bspi15Lint": "passed",
+    "productionBuild": "passed; 196 article previews",
+    "desktopMobileHoldings": "passed",
+    "responsiveSizesPassed": 8,
+    "repositoryLintErrors": 40,
+    "repositoryLintWarnings": 5093,
+    "repositoryLintErrorsAllUnrelated": true
+  },
+  "temporaryGitObjectReuse": "Read existing root objects through a temporary alternate; new commit and blobs written only to isolated bare repository. Root fetch verified before cleanup.",
+  "sharedCheckoutPreserved": true,
+  "postPushTemporaryCleanup": {
+    "completedAt": "2026-12-02T12:30:17.956055+00:00",
+    "priorValidationDirectory": "/private/tmp/bspi15-20261130-erm_afxe/validation",
+    "obsoleteValidationCopyRemoved": true,
+    "stoppedObsoletePreviewPids": [
+      1675
+    ],
+    "temporaryGitIndexAndPrivateObjectsRemoved": true,
+    "latestPreviewRetained": "/private/tmp/bspi15-20261201-5so57pay/validation",
+    "freeSpaceGiB": 3.91,
+    "reclaimedGiB": 1.37
+  }
+}
