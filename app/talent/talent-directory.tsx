@@ -6,8 +6,6 @@ import { useEffect, useRef, useState } from "react";
 import { availabilityOptions, specialties, type TalentProfile } from "./talent-data";
 import styles from "./talent.module.css";
 
-const exampleLabel = " · Fictional example";
-
 function Portrait({ profile }: { profile: TalentProfile }) {
   return (
     <div className={styles.portrait}>
@@ -43,7 +41,10 @@ function ProfileCard({ profile, onOpen }: { profile: TalentProfile; onOpen: () =
         </div>
       </div>
       <div className={styles.cardMeta}>
-        <p className={styles.location}>{profile.location} · {profile.workMode}{profile.sample && exampleLabel}</p>
+        <p className={styles.location}>
+          {profile.location} · {profile.workMode}
+          {profile.sample && <> · <strong className={styles.exampleLabel}>Fictional example</strong></>}
+        </p>
         <Availability value={profile.availability} />
       </div>
       <p className={styles.summary}>{profile.summary}</p>
@@ -133,7 +134,10 @@ export default function TalentDirectory({ profiles }: { profiles: TalentProfile[
                 <p className={styles.role}>{activeProfile.headline}</p>
               </div>
             </div>
-            <p className={styles.location}>{activeProfile.location} · {activeProfile.workMode}{activeProfile.sample && exampleLabel}</p>
+            <p className={styles.location}>
+              {activeProfile.location} · {activeProfile.workMode}
+              {activeProfile.sample && <> · <strong className={styles.exampleLabel}>Fictional example</strong></>}
+            </p>
             <Availability value={activeProfile.availability} />
             <p className={styles.profileSummary}>{activeProfile.summary}</p>
             <p className={styles.location}>{[activeProfile.specialty, activeProfile.secondarySpecialty].filter(Boolean).join(" · ")}</p>
