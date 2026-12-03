@@ -39,6 +39,95 @@ export type NewsUpdate = {
 export const newsUpdates: NewsUpdate[] = [
 {
   "taxonomy": {
+    "primaryIndustry": "warehousing-logistics",
+    "relevantIndustries": [],
+    "technologies": [
+      "humanoid-robotics",
+      "manipulation",
+      "teleoperation"
+    ],
+    "applications": [
+      "material-handling"
+    ]
+  },
+  "slug": "mitsubishi-estate-humanoid-handling",
+  "title": "Mitsubishi Estate tests humanoids for cargo handling",
+  "summary": "The Japanese property developer is starting with carts and small objects in its Tokyo headquarters as it prepares to test robots at logistics facilities.",
+  "category": "Machines",
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "readingTime": "5 min read",
+  "image": "/images/news/mitsubishi-estate-humanoid-handling.png",
+  "imageAlt": "Painted scene of a walking robot pushing a cart near an office threshold, with a wheeled robot behind it.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "keyPoints": [
+    "Mitsubishi Estate and Tokyo Marunouchi Innovation Platform began initial tests on November 16 and disclosed them on December 2.",
+    "The program uses two AGIBOT machines, the walking A3 Ultra and the wheeled G2, to study basic tasks and safety around people.",
+    "The partners plan tests at group logistics facilities and want to compare humanoids with dedicated automation and human workflows."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Mitsubishi Estate and Tokyo Marunouchi Innovation Platform disclosed on December 2 that they had begun testing humanoids for basic tasks that could eventually support cargo handling. The program started on November 16 in places including the developer’s Tokyo headquarters. It is scheduled to run through late February 2027.",
+        "The immediate work is small in scale. The partners are studying motions such as pushing a cart, picking up an item from a table, handing it to a person and moving through shared space. At a demonstration opened to reporters, TV Asahi reported that robots were remotely operated to push a cart and arrange objects. Those motions give the program a starting point for studying how a machine can approach an ordinary piece of equipment and handle it around people.",
+        "Mitsubishi Estate is organizing the trial and providing sites, with the innovation platform helping run it. INSOL-HIGH manages the project and designs tasks. Fuyo General Lease sources and lends the robots. The real estate company brings the buildings in which any later workflow will have to function."
+      ]
+    },
+    {
+      "heading": "Where the truck journey meets the building",
+      "paragraphs": [
+        "Mitsubishi Estate has been testing autonomous truck movement inside logistics properties since July 2025. In a separate project announced in July 2026, it described testing functions such as authorizing vehicles at entry and exit, guiding them inside the property and checking whether bays and parking spaces are occupied.",
+        "Those are building operations. The freight still has to move after the vehicle reaches a bay. Someone or something has to get it off the truck, move it to the next staging area and make the loading space available again. If those steps take as long as before, some of the efficiency gained on the road can disappear in the wait at the dock.",
+        "The developer outlined a broader logistics network on December 2 with Tokyo Ryutsu Center. The plan links major hubs designed to receive autonomous trucks with regional facilities and urban distribution sites. That makes the handoff a property design question, too. Layout, vehicle circulation and the equipment around each loading bay affect whether a robot can fit into a workflow and where that workflow still needs people."
+      ]
+    },
+    {
+      "heading": "What two machines can teach the team",
+      "paragraphs": [
+        "The trial uses two designs. The AGIBOT A3 Ultra walks on two legs. The G2 has a wheeled base. In the trial specifications, Mitsubishi Estate lists a rated load of one kilogram per arm for the A3 Ultra and five kilograms for the G2. The loads and movements that work reliably will depend on the task and the way it is set up.",
+        "A wheeled machine can make sense on a level route where the main work happens at a cart or table. Legs could have a role where thresholds or the layout make that route harder to reach. The question is whether the ability makes enough difference to justify its use. A camera can identify the right item, for instance, while getting a stable grip and moving it safely depend on the arm, the object and the space around them.",
+        "The choice also goes beyond the two AGIBOT models. Mitsubishi Estate lists people, dedicated robots and autonomous mobile equipment as parts of a possible workflow. A mobile robot may already be well suited to a predictable run between staging points. A humanoid might help with a cart designed for a person or with a handoff that varies from one load to the next."
+      ]
+    },
+    {
+      "heading": "The next setting changes the test",
+      "paragraphs": [
+        "Mitsubishi Estate names sites in its LogiCross portfolio and Tokyo Ryutsu Center as places where it plans to run logistics tests. A working facility adds constraints that are difficult to reproduce in an office. Space may be shared with moving equipment, the order of loads may change and delays can tie up a bay someone else needs.",
+        "The developer says the later phase will compare safety, quality, processing time, staffing and economics. One result to look for is a recurring freight task where the machine works through the exceptions that occur over a shift. That is where the developer can see whether the robot saves time across the whole handoff or simply moves the wait to another part of the building."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Mitsubishi Estate and Tokyo Marunouchi Innovation Platform trial announcement",
+      "url": "https://www.mec.co.jp/news/detail/2026/12/02_mec261202_humanoidrobot"
+    },
+    {
+      "label": "Mitsubishi Estate and Tokyo Ryutsu Center logistics network plan",
+      "url": "https://www.mec.co.jp/news/detail/2026/12/02_mec261202_bnwdvision"
+    },
+    {
+      "label": "Mitsubishi Estate’s July autonomous truck guidance project",
+      "url": "https://www.mec.co.jp/news/detail/2026/07/13_mec260713_autonomous-truck-investigation"
+    },
+    {
+      "label": "TV Asahi coverage of the December 2 demonstration",
+      "url": "https://news.tv-asahi.co.jp/news_economy/articles/000552174.html"
+    },
+    {
+      "label": "Tokyo real estate trade association coverage from the demonstration",
+      "url": "https://www.tokyo-takken.or.jp/re-port/83522"
+    }
+  ],
+  "publishedAt": "2026-12-02T19:14:41-05:00",
+  "publishedDate": "2026-12-02",
+  "publishedLabel": "December 2, 2026"
+},
+{
+  "taxonomy": {
     "primaryIndustry": "manufacturing",
     "relevantIndustries": [],
     "technologies": [
