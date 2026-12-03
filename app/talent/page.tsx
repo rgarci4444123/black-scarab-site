@@ -26,10 +26,6 @@ export default function TalentPage() {
               <p className={styles.eyebrow}>Talent Network</p>
               <h1 id="talent-title">Find talent for physical AI<span>.</span></h1>
               <p className={styles.deck}>Independent engineers and specialists for robotics, edge AI, and deployment.</p>
-              <p className={styles.audience}>
-                Black Scarab covers robotics and industrial automation for founders, engineers, and operations teams.
-                The site averaged about 260 visitors a day over the 30 days ending December 3, 2026.
-              </p>
               <div className={styles.heroActions}>
                 <Link className={styles.primary} href="/talent/join">Join the network</Link>
               </div>

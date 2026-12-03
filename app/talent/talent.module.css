@@ -47,14 +47,6 @@
   line-height: 1.6;
 }
 
-.audience {
-  max-width: 48ch;
-  margin-top: 10px;
-  color: var(--muted);
-  font-size: 1rem;
-  line-height: 1.55;
-}
-
 .heroActions,
 .profileActions,
 .joinActions {
