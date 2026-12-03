@@ -1,0 +1,14 @@
+.scope :global(.article-header .hero.weekly-cover > img) { aspect-ratio: 73 / 28; object-fit: cover; object-position: center; }
+.scope :global(.article-section) { scroll-margin-top: 2rem; }
+.scope :global(.issue-seven-figure) { margin: 34px 0 38px; border: 1px solid #e9edf0; border-radius: 18px; background: #fff; overflow: hidden; break-inside: avoid; }
+.scope :global(.issue-seven-figure picture), .scope :global(.issue-seven-figure img) { display: block; width: 100%; height: auto; }
+.scope :global(.sources h3) { font-size: 16px; margin: 24px 0 12px; font-weight: 600; }
+.scope :global(.sources ul) { padding-left: 19px; font-size: 13px; line-height: 1.65; color: #61695f; }
+.scope :global(.sources li) { padding-left: 3px; padding-bottom: 9px; }
+.scope :global(.sources a) { display: inline; overflow-wrap: anywhere; color: #005c90; text-decoration: underline; text-underline-offset: 3px; }
+.scope :global(.sources .methodology) { margin-top: 22px; font-size: 12px; line-height: 1.6; color: #717c86; }
+@media (max-width:640px) {
+ .scope :global(.article-header .hero.weekly-cover > img) { aspect-ratio: 1672 / 941; }
+ .scope :global(.issue-seven-figure) { margin: 28px -10px 32px; border-radius: 15px; }
+ .scope :global(.sources ul) { font-size: 13px; }
+}
