@@ -216,6 +216,30 @@
       "upload_date": "2026-12-01T12:00:32-08:00",
       "duration_seconds": 144,
       "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/palletizing"
+    },
+    "-Dg3sD_ry3Q": {
+      "youtube_video_id": "-Dg3sD_ry3Q",
+      "channel_id": "UCYoG0I-DRTh7L643YZeVRyQ",
+      "title": "Robot Manipulators: How Joints Position a Tool",
+      "description": "https://www.blackscarab.ai/resources/physical-ai-glossary/manipulator\n\nA robot manipulator is a mechanical system designed to position, orient, or move a tool or object within a workspace.\n\nChapters\n00:00 Positioning a working tool\n00:20 Coordinate links and joints\n00:42 Turn a target pose into motion\n01:05 Different mechanisms create different workspaces\n01:34 Choose the tool and arm together\n01:58 Add mobility when the task needs it\n\nSources\nModern Robotics 2.2: Robot joints and degrees of freedom\nhttps://modernrobotics.northwestern.edu/nu-gm-book-resource/2-2-degrees-of-freedom-of-a-robot/",
+      "thumbnail_url": "https://i.ytimg.com/vi/-Dg3sD_ry3Q/maxresdefault.jpg",
+      "upload_date": "2026-12-02T07:00:01-08:00",
+      "duration_seconds": 147,
+      "privacyStatus": "public",
+      "embeddable": true,
+      "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/manipulator"
+    },
+    "L-uxRUHv_HQ": {
+      "youtube_video_id": "L-uxRUHv_HQ",
+      "channel_id": "UCYoG0I-DRTh7L643YZeVRyQ",
+      "title": "AI TOPS Explained: Why More TOPS Can Still Be Slower",
+      "description": "https://www.blackscarab.ai/resources/physical-ai-glossary/tops\n\nTOPS stands for trillions of operations per second, a measure of the rate at which computing hardware can perform specified operations.\n\nChapters\n00:00 What a TOPS rating counts\n00:24 Read the assumptions with the number\n00:48 Arithmetic is one stage of inference\n01:11 Compare the actual workload\n01:38 Measure timing, memory, and power\n02:04 Keep the units and purpose clear\n\nSources\nQualcomm: AI TOPS and NPU performance metrics\nhttps://www.qualcomm.com/news/onq/2024/04/a-guide-to-ai-tops-and-npu-performance-metrics\nNVIDIA — TensorRT Performance Benchmarking\nhttps://docs.nvidia.com/deeplearning/tensorrt/latest/performance/benchmarking.html",
+      "thumbnail_url": "https://i.ytimg.com/vi/L-uxRUHv_HQ/maxresdefault.jpg",
+      "upload_date": "2026-12-02T12:00:27-08:00",
+      "duration_seconds": 153,
+      "privacyStatus": "public",
+      "embeddable": true,
+      "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/tops"
     }
   }
 }

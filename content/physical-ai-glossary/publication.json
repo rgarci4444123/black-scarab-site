@@ -15339,7 +15339,7 @@
         }
       },
       "publishedAt": "2026-11-13T18:29:33.182Z",
-      "modifiedAt": null,
+      "modifiedAt": "2026-12-03T14:21:39.960Z",
       "relatedLinks": [
         {
           "label": "Industrial Robot",
@@ -15365,7 +15365,8 @@
           "label": "Mobile Manipulator",
           "targetId": "BSG-233"
         }
-      ]
+      ],
+      "youtube_video_id": "-Dg3sD_ry3Q"
     },
     "BSG-218": {
       "status": "published",
@@ -29890,7 +29891,7 @@
         }
       },
       "publishedAt": "2026-11-13T18:29:33.182Z",
-      "modifiedAt": null,
+      "modifiedAt": "2026-12-03T14:21:40.132Z",
       "relatedLinks": [
         {
           "label": "FLOPS",
@@ -29920,7 +29921,8 @@
           "label": "Power Efficiency",
           "targetId": "BSG-294"
         }
-      ]
+      ],
+      "youtube_video_id": "L-uxRUHv_HQ"
     },
     "BSG-413": {
       "status": "published",
