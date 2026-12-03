@@ -1,3 +1,4 @@
+import seventhEdition from "@/lib/markets/commentary-2026-12-02.json";
 import sixthEdition from "@/lib/markets/commentary-2026-11-25.json";
 import fifthEdition from "@/lib/markets/commentary-2026-11-18.json";
 import fourthEdition from "@/lib/markets/commentary-2026-11-11.json";
@@ -45,7 +46,7 @@ type MarketEdition = {
 
 export type MarketCommentary = MarketEdition & ({ html: string } | { article: MarketArticle });
 
-export const marketCommentaries: MarketCommentary[] = [sixthEdition, fifthEdition, fourthEdition, thirdEdition, secondEdition, firstEdition];
+export const marketCommentaries: MarketCommentary[] = [seventhEdition, sixthEdition, fifthEdition, fourthEdition, thirdEdition, secondEdition, firstEdition];
 export const latestMarketCommentary = marketCommentaries[0];
 export function getMarketCommentary(slug: string) {
   return marketCommentaries.find((edition) => edition.slug === slug);

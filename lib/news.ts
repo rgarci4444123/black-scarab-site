@@ -38,6 +38,369 @@ export type NewsUpdate = {
 
 export const newsUpdates: NewsUpdate[] = [
 {
+  "taxonomy": {
+    "primaryIndustry": "cross-industry",
+    "relevantIndustries": [],
+    "technologies": [
+      "robotics",
+      "quadruped-robotics",
+      "actuators",
+      "simulation",
+      "robot-training-data"
+    ],
+    "applications": []
+  },
+  "slug": "china-robot-export-licensing",
+  "title": "China will require export licenses for certain legged robots and related technology",
+  "summary": "The December 29 rules cover some legged machines and integrated joints, as well as specified software and technology. Those categories have different tests for what requires a license.",
+  "category": "Policy",
+  "publishedDate": "2026-12-03",
+  "publishedAt": "2026-12-03T07:00:00-05:00",
+  "publishedLabel": "December 3, 2026",
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "image": "/images/news/china-robot-export-licensing.png",
+  "imageAlt": "A four legged inspection robot and a cylindrical joint on a pallet beside a jade glass gate with a narrow red light.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "readingTime": "5 min read",
+  "keyPoints": [
+    "China published final controls on November 30. The rules take effect on December 29.",
+    "Finished robots and integrated joints have their own criteria. Separate entries cover listed software and technology specially designed for legged robots.",
+    "Chinese exporters must apply for a license for covered items. Customs can hold a shipment while it checks a declaration."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "China has published final export licensing rules for certain legged robots, integrated joints and related software and technology. The Ministry of Commerce and General Administration of Customs issued Announcement No. 63 on November 30 with State Council approval. It takes effect December 29, when China will also update its list of controlled dual use items.",
+        "The Ministry of Commerce said the measure addresses items with civilian and military uses and is intended to protect national security and fulfill nonproliferation obligations. Reuters and the Associated Press separately reported the decision and its December start date.",
+        "The commercial effect begins with a change in what an exporter has to classify. A single robotics project can involve a machine, spare assemblies and technical material. The notice gives those pieces separate treatment, so the license question can have a different answer for each."
+      ]
+    },
+    {
+      "heading": "How the rule treats a finished machine",
+      "paragraphs": [
+        "The notice defines a legged robot by how it moves. It then sets separate hardware entries for footed robots and machines that combine wheels and legs. Either type can be covered by meeting one of the conditions in its entry. The criteria concern factors such as equipment weight, operating conditions, communications and mobility.",
+        "The notice also considers how a machine can be configured. It includes legged machines that can be joined or separated into a form covered by the hardware rules. A machine with one or two feet falls outside that hardware entry if it cannot be joined into a covered configuration. That makes the machine’s design and intended configuration relevant to the classification.",
+        "Integrated joints have a narrower hardware entry. It applies to joints specially designed for a covered robot that also meet both torque conditions in the notice. The term describes a drive module with its own function, made from elements such as a motor, gearbox, encoder and drive. The relationship between the joint and the machine it was designed for is part of the test."
+      ]
+    },
+    {
+      "heading": "Where the software and technology rules reach",
+      "paragraphs": [
+        "The software entry covers certain programs specially designed for any type of legged robot. It lists robot operating systems, virtual simulation systems, platforms that coordinate computing across the cloud and devices, and systems for collecting data and training models.",
+        "A separate entry lists specified technical knowledge in areas such as sensing, manipulation, control and navigation. The notice includes a narrow exclusion for basic research in motion and task control within that technology entry. The design criteria for finished machines do not determine the classification of software or technology.",
+        "That distinction matters when a robotics company provides more than a machine. An overseas deployment may use software to simulate tasks before commissioning. It may also involve transferring engineering material for installation or support. The relevant question under the notice is what the exporter is providing and whether that item falls within its own entry."
+      ]
+    },
+    {
+      "heading": "What customs can ask about",
+      "paragraphs": [
+        "For a covered export, the exporter applies for a license through China’s commerce authority. The customs declaration must identify the shipment as a dual use item and give its control code. The notice also requires details in the declaration for goods outside scope whose characteristics are close to the criteria.",
+        "Customs can raise questions about whether the declaration is complete, accurate and truthful. The goods stay on hold while those questions are resolved. That makes the declaration relevant to the timing of a shipment even when the exporter believes the item is outside the licensing requirement.",
+        "For a distributor, delays could show up at different points in the supply chain. The machine may be the first order, while a spare joint or software package is supplied separately. A contract can treat those items as part of one sale even though the rule asks different classification questions about them."
+      ]
+    },
+    {
+      "heading": "What to watch after December 29",
+      "paragraphs": [
+        "The first useful evidence will come from how suppliers describe the rules for particular products and support packages. Catalogues, quotations and distributor terms can show where the paperwork affects ordinary deliveries. Customs releases will then reveal how the requirement operates in practice.",
+        "The distinction between a final rule and an effective one matters here. November 30 gave suppliers the text they can use to prepare. December 29 is when the new licensing and customs requirements begin."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "China Ministry of Commerce and General Administration of Customs, Announcement No. 63",
+      "url": "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_3dac0e436e0540468103d3b43ce2c6c6.html"
+    },
+    {
+      "label": "China Ministry of Commerce, spokesperson’s explanation of the controls",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html"
+    },
+    {
+      "label": "Associated Press, scope and international trade context",
+      "url": "https://apnews.com/article/china-robots-military-us-export-5c50feae62b29f1343907cf921716242"
+    },
+    {
+      "label": "Reuters via MarketScreener, reporting on the announcement",
+      "url": "https://www.marketscreener.com/news/china-imposes-export-controls-on-certain-robots-and-related-technology-ce7851dedf8df624"
+    }
+  ]
+},
+{
+  "taxonomy": {
+    "primaryIndustry": "hospitality-services",
+    "relevantIndustries": [],
+    "technologies": [
+      "autonomous-mobile-robots",
+      "edge-ai",
+      "computer-vision"
+    ],
+    "applications": []
+  },
+  "slug": "serve-carson-field-trial",
+  "title": "Serve tests faster robot perception at a California stadium",
+  "summary": "In a field trial in Carson, Serve Robotics reported that the same visual model returned results in 276 milliseconds on a mobile network and 502 milliseconds in a cloud data center.",
+  "category": "Deployment",
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "readingTime": "5 min read",
+  "image": "/images/news/serve-carson-field-trial.png",
+  "imageAlt": "Overhead illustration of two fans meeting a small delivery robot on a sunlit stadium walkway.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "keyPoints": [
+    "Serve Robotics, T-Mobile, NVIDIA and Nokia tested conversational robots at Dignity Health Sports Park.",
+    "Serve reported a 226 millisecond difference in visual perception with the same model and GPU, and said accuracy was the same.",
+    "The fan interactions used a lighter model that returned results in 158 milliseconds in the trial benchmark."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Serve Robotics disclosed on December 1 that it had tested conversational robots at Dignity Health Sports Park in Carson, California. The machines greeted fans and played sports trivia. Serve ran parts of the interaction using computing on T-Mobile’s network in a trial with Nokia and NVIDIA.",
+        "Serve ran the same visual model on the same type of graphics processor in two settings. The configuration on T-Mobile’s network returned visual perception results in 276 milliseconds. The one in a cloud data center took 502 milliseconds, according to Serve."
+      ]
+    },
+    {
+      "heading": "Where the model runs",
+      "paragraphs": [
+        "A robot can process an image on its own computer or send it over a network for another machine to interpret. The latter lets an operator use a larger model without fitting all the computing hardware inside every robot. It also introduces a trip for the data. An image has to get to the processor, and the result has to get back in time to be useful.",
+        "The Carson setup puts computing closer to the machines through the radio access network, the part of a mobile network that connects wireless devices to the rest of the system. Nokia says its radio software and some AI applications can run on common NVIDIA computing infrastructure. T-Mobile’s commercial network supplied the connectivity at the venue.",
+        "Holding the model and GPU constant makes the comparison easier to read. In both locations, Serve used Cosmos 3 Nano. The reported gap of 226 milliseconds is about 45 percent of the cloud time, with the same accuracy according to Serve. That difference covers the entire measured step, including moving data and processing it."
+      ]
+    },
+    {
+      "heading": "The fans were using another model",
+      "paragraphs": [
+        "Serve used Cosmos 3 Edge, a lighter model, for the actual fan interactions. It says this model returned results in 158 milliseconds in the benchmark while using a fraction of one GPU. That figure tells us how a second configuration performed. The 276 and 502 millisecond results are the comparison that holds the model and graphics processor constant.",
+        "Timing one stage also leaves some distance between the benchmark and the conversation. A machine can see a person, interpret a question, decide how to reply and play back the answer. A faster result from the visual model can help the interaction feel more responsive. How quickly a fan hears a reply depends on the full sequence.",
+        "Navigation poses a separate problem. Serve already uses onboard perception to drive its delivery robots through public spaces. The Carson measurements address one timed perception workload. For anything that depends on a reliably quick response, the practical question is what happens when a connection stalls or when a crowded venue creates more traffic than usual."
+      ]
+    },
+    {
+      "heading": "Can the network serve more than radios?",
+      "paragraphs": [
+        "Nokia described a second application at the same venue. A separate pilot used Vaidio to analyze parking camera feeds for tasks such as counting vehicles and tracking occupancy. A connected camera and a mobile robot have different needs, which makes the venue a useful place to test whether the same infrastructure can accommodate more than one kind of workload.",
+        "Shared computing could spread the cost across several applications. It also gives the operator a scheduling problem. A typical response speed on one device says little about the delays users get when many devices ask for the same resources at once. Analysts interviewed by Fierce Network pointed to the economics and the management of third party workloads as questions for the network operator.",
+        "Serve had separately announced on November 30 that it was bringing Serve Link connectivity technology to developers building on NVIDIA DRIVE. The stadium trial offers a different kind of evidence. It puts a measured workload in a named venue and shows the size of one latency improvement outside the lab.",
+        "The next useful comparison would use the same model through a busy event and report the slow responses as well as the typical ones. That would show how the approach behaves when the venue and the network are both under load, which is when the promise of a more natural conversation is hardest to keep."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Serve Robotics field trial release and benchmark results",
+      "url": "https://serverobotics.gcs-web.com/news-releases/news-release-details/serve-robotics-nvidia-t-mobile-and-nokia-demonstrate-real-time"
+    },
+    {
+      "label": "Nokia’s account of the shared network infrastructure and venue pilots",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412670/0/en/nokia-and-nvidia-validate-ai-ran-for-real-world-physical-ai-applications-with-t-mobile.html"
+    },
+    {
+      "label": "Fierce Network reporting and analyst interviews",
+      "url": "https://www.fierce-network.com/wireless/nokia-nvidia-bring-ai-ran-t-mobile-la-sports-park"
+    },
+    {
+      "label": "Serve Robotics’ separate November 30 developer announcement",
+      "url": "https://investors.serverobotics.com/node/10086/pdf"
+    }
+  ],
+  "publishedAt": "2026-12-02T19:16:56-05:00",
+  "publishedDate": "2026-12-02",
+  "publishedLabel": "December 2, 2026"
+},
+{
+  "taxonomy": {
+    "primaryIndustry": "warehousing-logistics",
+    "relevantIndustries": [],
+    "technologies": [
+      "humanoid-robotics",
+      "manipulation",
+      "teleoperation"
+    ],
+    "applications": [
+      "material-handling"
+    ]
+  },
+  "slug": "mitsubishi-estate-humanoid-handling",
+  "title": "Mitsubishi Estate tests humanoids for cargo handling",
+  "summary": "The Japanese property developer is starting with carts and small objects in its Tokyo headquarters as it prepares to test robots at logistics facilities.",
+  "category": "Machines",
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "readingTime": "5 min read",
+  "image": "/images/news/mitsubishi-estate-humanoid-handling.png",
+  "imageAlt": "Painted scene of a walking robot pushing a cart near an office threshold, with a wheeled robot behind it.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "keyPoints": [
+    "Mitsubishi Estate and Tokyo Marunouchi Innovation Platform began initial tests on November 16 and disclosed them on December 2.",
+    "The program uses two AGIBOT machines, the walking A3 Ultra and the wheeled G2, to study basic tasks and safety around people.",
+    "The partners plan tests at group logistics facilities and want to compare humanoids with dedicated automation and human workflows."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Mitsubishi Estate and Tokyo Marunouchi Innovation Platform disclosed on December 2 that they had begun testing humanoids for basic tasks that could eventually support cargo handling. The program started on November 16 in places including the developer’s Tokyo headquarters. It is scheduled to run through late February 2027.",
+        "The immediate work is small in scale. The partners are studying motions such as pushing a cart, picking up an item from a table, handing it to a person and moving through shared space. At a demonstration opened to reporters, TV Asahi reported that robots were remotely operated to push a cart and arrange objects. Those motions give the program a starting point for studying how a machine can approach an ordinary piece of equipment and handle it around people.",
+        "Mitsubishi Estate is organizing the trial and providing sites, with the innovation platform helping run it. INSOL-HIGH manages the project and designs tasks. Fuyo General Lease sources and lends the robots. The real estate company brings the buildings in which any later workflow will have to function."
+      ]
+    },
+    {
+      "heading": "Where the truck journey meets the building",
+      "paragraphs": [
+        "Mitsubishi Estate has been testing autonomous truck movement inside logistics properties since July 2025. In a separate project announced in July 2026, it described testing functions such as authorizing vehicles at entry and exit, guiding them inside the property and checking whether bays and parking spaces are occupied.",
+        "Those are building operations. The freight still has to move after the vehicle reaches a bay. Someone or something has to get it off the truck, move it to the next staging area and make the loading space available again. If those steps take as long as before, some of the efficiency gained on the road can disappear in the wait at the dock.",
+        "The developer outlined a broader logistics network on December 2 with Tokyo Ryutsu Center. The plan links major hubs designed to receive autonomous trucks with regional facilities and urban distribution sites. That makes the handoff a property design question, too. Layout, vehicle circulation and the equipment around each loading bay affect whether a robot can fit into a workflow and where that workflow still needs people."
+      ]
+    },
+    {
+      "heading": "What two machines can teach the team",
+      "paragraphs": [
+        "The trial uses two designs. The AGIBOT A3 Ultra walks on two legs. The G2 has a wheeled base. In the trial specifications, Mitsubishi Estate lists a rated load of one kilogram per arm for the A3 Ultra and five kilograms for the G2. The loads and movements that work reliably will depend on the task and the way it is set up.",
+        "A wheeled machine can make sense on a level route where the main work happens at a cart or table. Legs could have a role where thresholds or the layout make that route harder to reach. The question is whether the ability makes enough difference to justify its use. A camera can identify the right item, for instance, while getting a stable grip and moving it safely depend on the arm, the object and the space around them.",
+        "The choice also goes beyond the two AGIBOT models. Mitsubishi Estate lists people, dedicated robots and autonomous mobile equipment as parts of a possible workflow. A mobile robot may already be well suited to a predictable run between staging points. A humanoid might help with a cart designed for a person or with a handoff that varies from one load to the next."
+      ]
+    },
+    {
+      "heading": "The next setting changes the test",
+      "paragraphs": [
+        "Mitsubishi Estate names sites in its LogiCross portfolio and Tokyo Ryutsu Center as places where it plans to run logistics tests. A working facility adds constraints that are difficult to reproduce in an office. Space may be shared with moving equipment, the order of loads may change and delays can tie up a bay someone else needs.",
+        "The developer says the later phase will compare safety, quality, processing time, staffing and economics. One result to look for is a recurring freight task where the machine works through the exceptions that occur over a shift. That is where the developer can see whether the robot saves time across the whole handoff or simply moves the wait to another part of the building."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Mitsubishi Estate and Tokyo Marunouchi Innovation Platform trial announcement",
+      "url": "https://www.mec.co.jp/news/detail/2026/12/02_mec261202_humanoidrobot"
+    },
+    {
+      "label": "Mitsubishi Estate and Tokyo Ryutsu Center logistics network plan",
+      "url": "https://www.mec.co.jp/news/detail/2026/12/02_mec261202_bnwdvision"
+    },
+    {
+      "label": "Mitsubishi Estate’s July autonomous truck guidance project",
+      "url": "https://www.mec.co.jp/news/detail/2026/07/13_mec260713_autonomous-truck-investigation"
+    },
+    {
+      "label": "TV Asahi coverage of the December 2 demonstration",
+      "url": "https://news.tv-asahi.co.jp/news_economy/articles/000552174.html"
+    },
+    {
+      "label": "Tokyo real estate trade association coverage from the demonstration",
+      "url": "https://www.tokyo-takken.or.jp/re-port/83522"
+    }
+  ],
+  "publishedAt": "2026-12-02T19:14:41-05:00",
+  "publishedDate": "2026-12-02",
+  "publishedLabel": "December 2, 2026"
+},
+{
+  "taxonomy": {
+    "primaryIndustry": "manufacturing",
+    "relevantIndustries": [],
+    "technologies": [
+      "industrial-robotics",
+      "simulation",
+      "manipulation"
+    ],
+    "applications": [
+      "material-handling",
+      "inspection"
+    ]
+  },
+  "slug": "sunrise-robotics-funding",
+  "title": "Sunrise Robotics raises $40 million for flexible factory automation",
+  "summary": "Atomico led a financing package combining equity and debt. The Ljubljana company plans to add more robotic cells at existing customers and expand beyond electronics.",
+  "category": "Capital",
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "readingTime": "5 min read",
+  "image": "/images/news/sunrise-robotics-funding.png",
+  "imageAlt": "Ceramic model of two robot arms above three interchangeable circuit board fixtures in one factory cell.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "keyPoints": [
+    "Sunrise uses a standard cell with two robot arms and prepares it for each workstation in simulation.",
+    "Its first applications include electronics testing, separating assembled circuit boards and precision handling.",
+    "Heliad says Sunrise has had cells in customer production for 18 months and that one cell processes more than 1,000 parts a day."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Sunrise Robotics announced $40 million in Series A financing on December 1 to put more of its robotic cells on factory floors. Atomico led the package, which combines equity and debt. Returning backers include Plural, Seedcamp and Tapestry. Speedinvest, InMotion Ventures, Balnord, Faber and Heliad also participated, alongside angel investors including Thomas Wolf and Markus Villig.",
+        "The Ljubljana company wants to turn some of its first factory installations into fleets. It says customers are already moving from one cell to several at the same site, and it plans to use the financing to expand those deployments, enter new markets and grow its engineering, deployment and commercial teams in Europe."
+      ]
+    },
+    {
+      "heading": "The cost of changing the job",
+      "paragraphs": [
+        "Electronics production makes the problem easy to see. A station may have to load a board into a tester, remove it and put it in a tray. The next version of that board may have a different shape, a different fixture or a different test sequence. When a factory makes many variants in short runs, the work of altering an automated station comes up more often and gets spread over fewer parts.",
+        "Sunrise started with tasks like testing and separating assembled circuit boards from the panels in which they were made. These jobs are repetitive enough to automate and precise enough that small variations can matter. A cell that can use an existing station across several product runs has a larger pool of work to justify the installation.",
+        "Sunrise ships a common platform with two ABB collaborative arms, cameras and onboard computing, according to its technical specifications. Its product materials say applications are configured through software and gripper setup. That combination matters. A software change can give the arms a new sequence, while the gripper and fixture still need to suit the physical part."
+      ]
+    },
+    {
+      "heading": "What gets done before the cell ships",
+      "paragraphs": [
+        "Sunrise builds a virtual replica of the workstation and prepares the robot there before it arrives at the factory. The purpose is to get through some of the work of teaching the cell where parts, fixtures and machines are before commissioning on the real line.",
+        "The factory still has to confirm that the station works with actual parts and production equipment. In electronics testing, for example, a robot can place a board correctly while the tester itself determines how quickly the station can finish. Repeatable gripping and a reliable handoff can matter as much as the speed of the arms.",
+        "Heliad says the cells can plan their own movements and retry some failed actions before calling an operator. Sunrise lists onboard processing, and Heliad says a cell can keep working when its internet connection is poor or unavailable. Remote service and software updates give the team a separate way to support the fleet once it is installed."
+      ]
+    },
+    {
+      "heading": "A second cell is a different kind of milestone",
+      "paragraphs": [
+        "Heliad says Sunrise has had cells in customer production for 18 months. It describes a single unit processing more than 1,000 parts a day. That is a useful example of one station carrying production work. The rate at another station will depend on the parts, the process and the machines the robot serves.",
+        "Forbes Slovenija reported another example from Atomico. An adjustment to a software parameter raised one cell’s rate from 72 to 90 parts an hour. The example illustrates what the company is trying to make routine. If the equipment is already in place, a gain can come from changing how the cell runs. A different change, such as a board that needs a new fixture, may still require work on the floor.",
+        "Adding a second cell at the same factory tests how much of that work can be reused. Engineers may already understand the way the site presents parts and handles exceptions. Installing at a different factory adds a new set of machines, interfaces and quality requirements. Work underway in machine building and automotive will test how much Sunrise can carry from electronics into another production environment."
+      ]
+    },
+    {
+      "heading": "What to watch as the fleet grows",
+      "paragraphs": [
+        "One useful signal will be how often customers put the same cell to work on a second process. Another will be how much time passes between bringing a cell onto the floor and accepting its output in production. Those measures would show where the common design saves effort and where factory integration still sets the pace.",
+        "The funding gives Sunrise room to build out the teams that handle that work. Selling several cells to one customer is the first opportunity to spread the cost of learning a factory. Repeating that at the next site is what would make flexible automation a scalable business."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Heliad financing announcement",
+      "url": "https://www.heliad.com/highlights/sunrise-robotics-raises-40-million-series-a-led-by-atomico-to-put-intelligent-robots-to-work-on-factory-floors-across-europe"
+    },
+    {
+      "label": "Sunrise Robotics product overview",
+      "url": "https://sunriserobotics.co/product"
+    },
+    {
+      "label": "Sunrise Robotics cell specifications",
+      "url": "https://sunriserobotics.co/tech-specifications"
+    },
+    {
+      "label": "Forbes Slovenija reporting on the round and factory examples",
+      "url": "https://forbes.n1info.si/posel/ljubljanski-start-up-ki-z-roboti-resuje-izzive-evropskih-tovarn-zbral-40-milijonov-dolarjev/"
+    },
+    {
+      "label": "Sifted reporting on the Series A",
+      "url": "https://sifted.eu/articles/atomico-thomas-wolf-sunrise-robotics"
+    }
+  ],
+  "publishedAt": "2026-12-02T19:13:17-05:00",
+  "publishedDate": "2026-12-02",
+  "publishedLabel": "December 2, 2026"
+},
+{
   "slug": "sereact-fashion-returns-st-gallen",
   "title": "Sereact’s robots are handling fashion returns in St. Gallen",
   "summary": "The first stations are processing real BESTSECRET returns at MS Direct’s Swiss facility. The partners plan to expand the operation to 25 stations.",

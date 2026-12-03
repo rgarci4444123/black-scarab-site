@@ -1730,6 +1730,7 @@
     }
   },
   {
+<<<<<<< HEAD
     "id": "642e1b5e25d9db0e",
     "officialTitle": "2027 World Conference on Autonomous Intelligent Systems & Robotics (WcAISR)",
     "displayTitle": "2027 World Conference on Autonomous Intelligent Systems & Robotics (WcAISR)",
@@ -1787,5 +1788,746 @@
     "changes": [
       "Midnight calendar date needs an explicit source start-time quote"
     ]
+=======
+    "id": "5e60f33dca22f8e1",
+    "officialTitle": "Regulating Psychological and Social Risks in Human–Robot Interaction",
+    "displayTitle": "Regulating Psychological and Social Risks in Human–Robot Interaction",
+    "organizer": "RAILS / University of Graz / RobotMateHub",
+    "organizerWebsite": "https://ai-laws.org/",
+    "category": "Robotics & Humanoids",
+    "format": "Live webinar",
+    "originalStart": "2026-12-08T13:30:00+01:00",
+    "sourceTimezone": "Europe/Vienna",
+    "startUtc": "2026-12-08T12:30:00.000Z",
+    "endUtc": "2026-12-08T14:00:00.000Z",
+    "url": "https://ai-laws.org/2026/10/13/webinar-regulating-psychological-and-social-risks-in-human-robot-interaction/?lang=en",
+    "sourceUrl": "https://ai-laws.org/2026/10/13/webinar-regulating-psychological-and-social-risks-in-human-robot-interaction/?lang=en",
+    "summary": "A research and policy panel on psychological and social risks arising from human–robot interaction and how regulation could address them.",
+    "cost": "unknown",
+    "price": null,
+    "score": 79,
+    "rationale": [
+      "Human–robot interaction and robotics governance",
+      "Official organizer program and live attendance details reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-02T18:49:22.425Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "rails university of graz robotmatehub|regulating psychological and social risks in human robot interaction|2026-12-08",
+    "aliases": [],
+    "evidence": {
+      "title": "Regulating Psychological and Social Risks in Human–Robot Interaction",
+      "schedule": "8 December 2026 · 13:30–15:00 CET",
+      "attendance": "Webinar, followed by a panel discussion and audience Q&A",
+      "description": "A research and policy panel on psychological and social risks arising from human–robot interaction and how regulation could address them.",
+      "cost": null
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-02T18:49:22.425Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"Regulating Psychological and Social Risks in Human–Robot Interaction\",\"Regulating Psychological and Social Risks in Human–Robot Interaction\",\"RAILS / University of Graz / RobotMateHub\",\"https://ai-laws.org/\",\"Robotics & Humanoids\",\"Live webinar\",\"2026-12-08T13:30:00+01:00\",\"Europe/Vienna\",\"2026-12-08T12:30:00.000Z\",\"2026-12-08T14:00:00.000Z\",\"https://ai-laws.org/2026/10/13/webinar-regulating-psychological-and-social-risks-in-human-robot-interaction?lang=en\",\"https://ai-laws.org/2026/10/13/webinar-regulating-psychological-and-social-risks-in-human-robot-interaction?lang=en\",\"A research and policy panel on psychological and social risks arising from human–robot interaction and how regulation could address them.\",\"unknown\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-02T18:49:22.425Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-02T18:49:22.425Z",
+      "validUntil": "2026-12-08T12:30:00.000Z",
+      "fingerprint": "[\"Regulating Psychological and Social Risks in Human–Robot Interaction\",\"Regulating Psychological and Social Risks in Human–Robot Interaction\",\"RAILS / University of Graz / RobotMateHub\",\"https://ai-laws.org/\",\"Robotics & Humanoids\",\"Live webinar\",\"2026-12-08T13:30:00+01:00\",\"Europe/Vienna\",\"2026-12-08T12:30:00.000Z\",\"2026-12-08T14:00:00.000Z\",\"https://ai-laws.org/2026/10/13/webinar-regulating-psychological-and-social-risks-in-human-robot-interaction?lang=en\",\"https://ai-laws.org/2026/10/13/webinar-regulating-psychological-and-social-risks-in-human-robot-interaction?lang=en\",\"A research and policy panel on psychological and social risks arising from human–robot interaction and how regulation could address them.\",\"unknown\",null]",
+      "note": "The organizer gives a dated CET schedule, live panel and Q&A, and links to the RAILS event registration.",
+      "sourceUrls": [
+        "https://ai-laws.org/2026/10/13/webinar-regulating-psychological-and-social-risks-in-human-robot-interaction/?lang=en",
+        "https://rails.kurabu.com/de/events/de81c3dc-6ad5-49e5-9b75-cb05a1db08af"
+      ]
+    }
+  },
+  {
+    "id": "63ff794039418ef1",
+    "officialTitle": "Drone and Robot Intelligence at flight speed: Build, Develop and Deploy Faster",
+    "displayTitle": "Drone and Robot Intelligence at flight speed: Build, Develop and Deploy Faster",
+    "organizer": "SiMa.ai",
+    "organizerWebsite": "https://sima.ai/",
+    "category": "Autonomous Systems",
+    "format": "Live webinar",
+    "originalStart": "2026-12-08T08:00:00-08:00",
+    "sourceTimezone": "America/Los_Angeles",
+    "startUtc": "2026-12-08T16:00:00.000Z",
+    "endUtc": "2026-12-08T16:40:00.000Z",
+    "url": "https://sima.ai/webinar/drone-and-robot-intelligence-at-flight-speed/",
+    "sourceUrl": "https://sima.ai/webinar/drone-and-robot-intelligence-at-flight-speed/",
+    "summary": "See how a single edge processor runs perception, sensor fusion, and navigation for drones and mobile robots, with a live Q&A.",
+    "cost": "unknown",
+    "price": null,
+    "score": 88,
+    "rationale": [
+      "Robot and drone autonomy, edge AI and deployment",
+      "Official organizer program and live attendance details reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-02T18:49:22.425Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "sima ai|drone and robot intelligence at flight speed build develop and deploy faster|2026-12-08",
+    "aliases": [],
+    "evidence": {
+      "title": "Drone and Robot Intelligence at flight speed: Build, Develop and Deploy Faster",
+      "schedule": "December 8, 2026 · 8:00 AM PT // 5:00 PM CET",
+      "attendance": "Live Webinar",
+      "description": "See how a single edge processor runs perception, sensor fusion, and navigation for drones and mobile robots, with a live Q&A.",
+      "cost": null
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-02T18:49:22.425Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"Drone and Robot Intelligence at flight speed: Build, Develop and Deploy Faster\",\"Drone and Robot Intelligence at flight speed: Build, Develop and Deploy Faster\",\"SiMa.ai\",\"https://sima.ai/\",\"Autonomous Systems\",\"Live webinar\",\"2026-12-08T08:00:00-08:00\",\"America/Los_Angeles\",\"2026-12-08T16:00:00.000Z\",\"2026-12-08T16:40:00.000Z\",\"https://sima.ai/webinar/drone-and-robot-intelligence-at-flight-speed\",\"https://sima.ai/webinar/drone-and-robot-intelligence-at-flight-speed\",\"See how a single edge processor runs perception, sensor fusion, and navigation for drones and mobile robots, with a live Q&A.\",\"unknown\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-02T18:49:22.425Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-02T18:49:22.425Z",
+      "validUntil": "2026-12-08T16:00:00.000Z",
+      "fingerprint": "[\"Drone and Robot Intelligence at flight speed: Build, Develop and Deploy Faster\",\"Drone and Robot Intelligence at flight speed: Build, Develop and Deploy Faster\",\"SiMa.ai\",\"https://sima.ai/\",\"Autonomous Systems\",\"Live webinar\",\"2026-12-08T08:00:00-08:00\",\"America/Los_Angeles\",\"2026-12-08T16:00:00.000Z\",\"2026-12-08T16:40:00.000Z\",\"https://sima.ai/webinar/drone-and-robot-intelligence-at-flight-speed\",\"https://sima.ai/webinar/drone-and-robot-intelligence-at-flight-speed\",\"See how a single edge processor runs perception, sensor fusion, and navigation for drones and mobile robots, with a live Q&A.\",\"unknown\",null]",
+      "note": "The public organizer page and press release confirm an embedded registration form and a 30-minute presentation with 10 minutes of live Q&A. The automated fetch was blocked by its network guard.",
+      "sourceUrls": [
+        "https://sima.ai/webinar/drone-and-robot-intelligence-at-flight-speed/",
+        "https://sima.ai/press-release/industry-first-agentic-software-suite-palette-3-0/"
+      ]
+    }
+  },
+  {
+    "id": "b82d5b8f60a0b99c",
+    "officialTitle": "Webinar: Closing the Inspection Gaps: Multisource Data for Ports & Harbors Digital Twin",
+    "displayTitle": "Webinar: Closing the Inspection Gaps: Multisource Data for Ports & Harbors Digital Twin",
+    "organizer": "AUVSI",
+    "organizerWebsite": "https://www.auvsi.org/",
+    "category": "Simulation & Digital Twins",
+    "format": "Live webinar",
+    "originalStart": "2026-12-09T11:00:00-05:00",
+    "sourceTimezone": "America/New_York",
+    "startUtc": "2026-12-09T16:00:00.000Z",
+    "endUtc": "2026-12-09T17:00:00.000Z",
+    "url": "https://www.auvsi.org/event/closing-the-inspection-gaps-multisource-data-for-ports-harbors-digital-twin/",
+    "sourceUrl": "https://www.auvsi.org/event/closing-the-inspection-gaps-multisource-data-for-ports-harbors-digital-twin/",
+    "summary": "Frontier Precision shows how aerial, surface, underwater, and LiDAR data were combined into a digital twin for Hawaii harbor inspections.",
+    "cost": "unknown",
+    "price": null,
+    "score": 86,
+    "rationale": [
+      "Digital twins, unmanned inspection and sensor data integration",
+      "Official organizer program and live attendance details reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-02T18:49:22.425Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "auvsi|webinar closing the inspection gaps multisource data for ports harbors digital twin|2026-12-09",
+    "aliases": [],
+    "evidence": {
+      "title": "Webinar: Closing the Inspection Gaps: Multisource Data for Ports & Harbors Digital Twin",
+      "schedule": "December 9 | 11:00 am – 12:00 pm",
+      "attendance": "AUVSI webinar with an online AUVSI Ville registration link",
+      "description": "Frontier Precision shows how aerial, surface, underwater, and LiDAR data were combined into a digital twin for Hawaii harbor inspections.",
+      "cost": null
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-02T18:49:22.425Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"Webinar: Closing the Inspection Gaps: Multisource Data for Ports & Harbors Digital Twin\",\"Webinar: Closing the Inspection Gaps: Multisource Data for Ports & Harbors Digital Twin\",\"AUVSI\",\"https://www.auvsi.org/\",\"Simulation & Digital Twins\",\"Live webinar\",\"2026-12-09T11:00:00-05:00\",\"America/New_York\",\"2026-12-09T16:00:00.000Z\",\"2026-12-09T17:00:00.000Z\",\"https://auvsi.org/event/closing-the-inspection-gaps-multisource-data-for-ports-harbors-digital-twin\",\"https://auvsi.org/event/closing-the-inspection-gaps-multisource-data-for-ports-harbors-digital-twin\",\"Frontier Precision shows how aerial, surface, underwater, and LiDAR data were combined into a digital twin for Hawaii harbor inspections.\",\"unknown\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-02T18:49:22.425Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-02T18:49:22.425Z",
+      "validUntil": "2026-12-09T16:00:00.000Z",
+      "fingerprint": "[\"Webinar: Closing the Inspection Gaps: Multisource Data for Ports & Harbors Digital Twin\",\"Webinar: Closing the Inspection Gaps: Multisource Data for Ports & Harbors Digital Twin\",\"AUVSI\",\"https://www.auvsi.org/\",\"Simulation & Digital Twins\",\"Live webinar\",\"2026-12-09T11:00:00-05:00\",\"America/New_York\",\"2026-12-09T16:00:00.000Z\",\"2026-12-09T17:00:00.000Z\",\"https://auvsi.org/event/closing-the-inspection-gaps-multisource-data-for-ports-harbors-digital-twin\",\"https://auvsi.org/event/closing-the-inspection-gaps-multisource-data-for-ports-harbors-digital-twin\",\"Frontier Precision shows how aerial, surface, underwater, and LiDAR data were combined into a digital twin for Hawaii harbor inspections.\",\"unknown\",null]",
+      "note": "The public page names the event as a webinar and links to the AUVSI Ville webinar registration. The date and time offset come from the same page’s structured data, which independently uses a generic offline attendance flag.",
+      "sourceUrls": [
+        "https://www.auvsi.org/event/closing-the-inspection-gaps-multisource-data-for-ports-harbors-digital-twin/",
+        "https://aville.showcare.io/webinar/closing-the-inspection-gaps-multisource-data-for-ports-harbors-digital-twin/"
+      ]
+    }
+  },
+  {
+    "id": "b64c3f095b67af6e",
+    "officialTitle": "Acelera tus proyectos con URSim Desktop: de la descarga a tu primera simulación",
+    "displayTitle": "Acelera tus proyectos con URSim Desktop: de la descarga a tu primera simulación",
+    "organizer": "Universal Robots",
+    "organizerWebsite": "https://www.universal-robots.com/",
+    "category": "Simulation & Digital Twins",
+    "format": "Live webinar",
+    "originalStart": "2026-12-10T10:00:00+01:00",
+    "sourceTimezone": "Europe/Madrid",
+    "startUtc": "2026-12-10T09:00:00.000Z",
+    "endUtc": "2026-12-10T10:00:00.000Z",
+    "url": "https://video.universal-robots.com/acelera-tus-proyectos-con-ursim",
+    "sourceUrl": "https://www.universal-robots.com/learn-and-connect/events/online-events/webinar-ursim-desktop/",
+    "summary": "A Spanish-language walkthrough from installing URSim Desktop to configuring and running a first robot simulation with Universal Robots engineers.",
+    "cost": "unknown",
+    "price": null,
+    "score": 90,
+    "rationale": [
+      "Hands-on simulation for robot programming",
+      "Official organizer program and live attendance details reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-02T18:49:22.425Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "universal robots|acelera tus proyectos con ursim desktop de la descarga a tu primera simulacio n|2026-12-10",
+    "aliases": [],
+    "evidence": {
+      "title": "Acelera tus proyectos con URSim Desktop: de la descarga a tu primera simulación",
+      "schedule": "December 10, 2026 10:00 - 11:00 UTC+01:00",
+      "attendance": "Event Information Online",
+      "description": "Lo instalamos contigo, lo configuramos y lanzamos tu primera simulación guiada en directo",
+      "cost": null
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-02T18:49:22.425Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"Acelera tus proyectos con URSim Desktop: de la descarga a tu primera simulación\",\"Acelera tus proyectos con URSim Desktop: de la descarga a tu primera simulación\",\"Universal Robots\",\"https://www.universal-robots.com/\",\"Simulation & Digital Twins\",\"Live webinar\",\"2026-12-10T10:00:00+01:00\",\"Europe/Madrid\",\"2026-12-10T09:00:00.000Z\",\"2026-12-10T10:00:00.000Z\",\"https://video.universal-robots.com/acelera-tus-proyectos-con-ursim\",\"https://universal-robots.com/learn-and-connect/events/online-events/webinar-ursim-desktop\",\"A Spanish-language walkthrough from installing URSim Desktop to configuring and running a first robot simulation with Universal Robots engineers.\",\"unknown\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-02T18:49:22.425Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-02T18:49:22.425Z",
+      "validUntil": "2026-12-10T09:00:00.000Z",
+      "fingerprint": "[\"Acelera tus proyectos con URSim Desktop: de la descarga a tu primera simulación\",\"Acelera tus proyectos con URSim Desktop: de la descarga a tu primera simulación\",\"Universal Robots\",\"https://www.universal-robots.com/\",\"Simulation & Digital Twins\",\"Live webinar\",\"2026-12-10T10:00:00+01:00\",\"Europe/Madrid\",\"2026-12-10T09:00:00.000Z\",\"2026-12-10T10:00:00.000Z\",\"https://video.universal-robots.com/acelera-tus-proyectos-con-ursim\",\"https://universal-robots.com/learn-and-connect/events/online-events/webinar-ursim-desktop\",\"A Spanish-language walkthrough from installing URSim Desktop to configuring and running a first robot simulation with Universal Robots engineers.\",\"unknown\",null]",
+      "note": "Universal Robots confirms the online schedule and Spanish language, links directly to registration, and describes a guided live simulation.",
+      "sourceUrls": [
+        "https://www.universal-robots.com/learn-and-connect/events/online-events/webinar-ursim-desktop/",
+        "https://video.universal-robots.com/acelera-tus-proyectos-con-ursim"
+      ]
+    }
+  },
+  {
+    "id": "491c6e04a38d3826",
+    "officialTitle": "MVTec HALCON 26.11 – new features webinar",
+    "displayTitle": "MVTec HALCON 26.11 – new features webinar",
+    "organizer": "MVTec",
+    "organizerWebsite": "https://www.mvtec.com/",
+    "category": "Industrial AI",
+    "format": "Live webinar",
+    "originalStart": "2026-12-10T13:00:00-05:00",
+    "sourceTimezone": "America/New_York",
+    "startUtc": "2026-12-10T18:00:00.000Z",
+    "endUtc": "2026-12-10T19:00:00.000Z",
+    "url": "https://www.mvtec.com/knowledge-base/events/detail/mvtec-halcon-2611-new-features-webinar-usa",
+    "sourceUrl": "https://www.mvtec.com/knowledge-base/events/detail/mvtec-halcon-2611-new-features-webinar-usa",
+    "summary": "Explore HALCON 26.11 updates for industrial machine vision, including improved object detection and more efficient inference on edge devices.",
+    "cost": "free",
+    "price": null,
+    "score": 89,
+    "rationale": [
+      "Industrial machine vision and edge inference",
+      "Official organizer program and live attendance details reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-02T18:49:22.425Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "mvtec|mvtec halcon 26 11 new features webinar|2026-12-10",
+    "aliases": [],
+    "evidence": {
+      "title": "MVTec HALCON 26.11 – new features webinar",
+      "schedule": "Thursday, December 10, 2026 | 1:00 - 2:00 p.m. EST | English",
+      "attendance": "live Q&A session",
+      "description": "Enhanced AI object detection and more efficient edge inference.",
+      "cost": "free 60-minute webinar"
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-02T18:49:22.425Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"MVTec HALCON 26.11 – new features webinar\",\"MVTec HALCON 26.11 – new features webinar\",\"MVTec\",\"https://www.mvtec.com/\",\"Industrial AI\",\"Live webinar\",\"2026-12-10T13:00:00-05:00\",\"America/New_York\",\"2026-12-10T18:00:00.000Z\",\"2026-12-10T19:00:00.000Z\",\"https://mvtec.com/knowledge-base/events/detail/mvtec-halcon-2611-new-features-webinar-usa\",\"https://mvtec.com/knowledge-base/events/detail/mvtec-halcon-2611-new-features-webinar-usa\",\"Explore HALCON 26.11 updates for industrial machine vision, including improved object detection and more efficient inference on edge devices.\",\"free\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-02T18:49:22.425Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-02T18:49:22.425Z",
+      "validUntil": "2026-12-10T18:00:00.000Z",
+      "fingerprint": "[\"MVTec HALCON 26.11 – new features webinar\",\"MVTec HALCON 26.11 – new features webinar\",\"MVTec\",\"https://www.mvtec.com/\",\"Industrial AI\",\"Live webinar\",\"2026-12-10T13:00:00-05:00\",\"America/New_York\",\"2026-12-10T18:00:00.000Z\",\"2026-12-10T19:00:00.000Z\",\"https://mvtec.com/knowledge-base/events/detail/mvtec-halcon-2611-new-features-webinar-usa\",\"https://mvtec.com/knowledge-base/events/detail/mvtec-halcon-2611-new-features-webinar-usa\",\"Explore HALCON 26.11 updates for industrial machine vision, including improved object detection and more efficient inference on edge devices.\",\"free\",null]",
+      "note": "MVTec publishes the live US session, named presenters, free access, and an on-page registration form.",
+      "sourceUrls": [
+        "https://www.mvtec.com/knowledge-base/events/detail/mvtec-halcon-2611-new-features-webinar-usa"
+      ]
+    }
+  },
+  {
+    "id": "da380739b2497355",
+    "officialTitle": "World Models in Physical AI",
+    "displayTitle": "World Models in Physical AI",
+    "organizer": "NeurIPS 2026",
+    "organizerWebsite": "https://neurips.cc/",
+    "category": "Robotics & Humanoids",
+    "format": "Hybrid workshop",
+    "originalStart": "2026-12-11T08:00:00+11:00",
+    "sourceTimezone": "Australia/Sydney",
+    "startUtc": "2026-12-10T21:00:00.000Z",
+    "endUtc": "2026-12-11T06:00:00.000Z",
+    "url": "https://neurips.cc/Register",
+    "sourceUrl": "https://www.worldmodels-physicalai.com/",
+    "summary": "A NeurIPS workshop on learning physical-world dynamics for embodied AI, covering world models, simulation, and planning. Virtual pass required.",
+    "cost": "paid",
+    "price": "US$50–$275",
+    "score": 89,
+    "rationale": [
+      "Physical AI research and robot world models",
+      "Official organizer program and live attendance details reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-02T18:49:22.425Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "neurips 2026|world models in physical ai|2026-12-10",
+    "aliases": [],
+    "evidence": {
+      "title": "World Models in Physical AI",
+      "schedule": "Friday, December 11, 2026 · 8:00 AM – 5:00 PM AEDT",
+      "attendance": "NeurIPS registration confirms the Virtual Only Pass includes live workshop streams.",
+      "description": "A NeurIPS workshop on learning physical-world dynamics for embodied AI, covering world models, simulation, and planning. Virtual pass required.",
+      "cost": "Virtual Only Pass: US$50 student, US$200 academic, US$275 industry."
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-02T18:49:22.425Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"World Models in Physical AI\",\"World Models in Physical AI\",\"NeurIPS 2026\",\"https://neurips.cc/\",\"Robotics & Humanoids\",\"Hybrid workshop\",\"2026-12-11T08:00:00+11:00\",\"Australia/Sydney\",\"2026-12-10T21:00:00.000Z\",\"2026-12-11T06:00:00.000Z\",\"https://neurips.cc/Register\",\"https://worldmodels-physicalai.com/\",\"A NeurIPS workshop on learning physical-world dynamics for embodied AI, covering world models, simulation, and planning. Virtual pass required.\",\"paid\",\"US$50–$275\"]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-02T18:49:22.425Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-02T18:49:22.425Z",
+      "validUntil": "2026-12-10T21:00:00.000Z",
+      "fingerprint": "[\"World Models in Physical AI\",\"World Models in Physical AI\",\"NeurIPS 2026\",\"https://neurips.cc/\",\"Robotics & Humanoids\",\"Hybrid workshop\",\"2026-12-11T08:00:00+11:00\",\"Australia/Sydney\",\"2026-12-10T21:00:00.000Z\",\"2026-12-11T06:00:00.000Z\",\"https://neurips.cc/Register\",\"https://worldmodels-physicalai.com/\",\"A NeurIPS workshop on learning physical-world dynamics for embodied AI, covering world models, simulation, and planning. Virtual pass required.\",\"paid\",\"US$50–$275\"]",
+      "note": "The workshop organizer confirms the Sydney times and program. NeurIPS registration includes workshop streams, and its official pricing calculator confirms student, academic, and industry rates.",
+      "sourceUrls": [
+        "https://www.worldmodels-physicalai.com/",
+        "https://neurips.cc/Register",
+        "https://neurips.cc/Conferences/2026/Pricing"
+      ]
+    }
+  },
+  {
+    "id": "6d8eda19a4721673",
+    "officialTitle": "AI/ML Strategy for Engineering Simulation: From Pilot Projects to Enterprise Capability",
+    "displayTitle": "AI/ML Strategy for Engineering Simulation: From Pilot Projects to Enterprise Capability",
+    "organizer": "NAFEMS ASSESS Initiative",
+    "organizerWebsite": "https://www.nafems.org/",
+    "category": "Simulation & Digital Twins",
+    "format": "Live webinar",
+    "originalStart": "2026-12-15T10:00:00-05:00",
+    "sourceTimezone": "America/New_York",
+    "startUtc": "2026-12-15T15:00:00.000Z",
+    "endUtc": null,
+    "url": "https://www.nafems.org/events/nafems/2026/ai-ml-strategy-for-engineering-simulation-from-pilot-projects-to-enterprise-capability/",
+    "sourceUrl": "https://www.nafems.org/events/nafems/2026/ai-ml-strategy-for-engineering-simulation-from-pilot-projects-to-enterprise-capability/",
+    "summary": "NAFEMS previews how engineering teams can move simulation AI beyond pilots, with examples of governance, validation, and measuring business impact.",
+    "cost": "free",
+    "price": null,
+    "score": 84,
+    "rationale": [
+      "AI and engineering simulation deployment",
+      "Official organizer program and live attendance details reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-02T18:49:22.425Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "nafems assess initiative|ai ml strategy for engineering simulation from pilot projects to enterprise capability|2026-12-15",
+    "aliases": [],
+    "evidence": {
+      "title": "AI/ML Strategy for Engineering Simulation: From Pilot Projects to Enterprise Capability",
+      "schedule": "Tuesday, 15 December 2026 · 15:00 (London) · 10:00 (New York)",
+      "attendance": "Google Meet, Online",
+      "description": "NAFEMS previews how engineering teams can move simulation AI beyond pilots, with examples of governance, validation, and measuring business impact.",
+      "cost": "Register for Free"
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-02T18:49:22.425Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"AI/ML Strategy for Engineering Simulation: From Pilot Projects to Enterprise Capability\",\"AI/ML Strategy for Engineering Simulation: From Pilot Projects to Enterprise Capability\",\"NAFEMS ASSESS Initiative\",\"https://www.nafems.org/\",\"Simulation & Digital Twins\",\"Live webinar\",\"2026-12-15T10:00:00-05:00\",\"America/New_York\",\"2026-12-15T15:00:00.000Z\",null,\"https://nafems.org/events/nafems/2026/ai-ml-strategy-for-engineering-simulation-from-pilot-projects-to-enterprise-capability\",\"https://nafems.org/events/nafems/2026/ai-ml-strategy-for-engineering-simulation-from-pilot-projects-to-enterprise-capability\",\"NAFEMS previews how engineering teams can move simulation AI beyond pilots, with examples of governance, validation, and measuring business impact.\",\"free\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-02T18:49:22.425Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-02T18:49:22.425Z",
+      "validUntil": "2026-12-15T15:00:00.000Z",
+      "fingerprint": "[\"AI/ML Strategy for Engineering Simulation: From Pilot Projects to Enterprise Capability\",\"AI/ML Strategy for Engineering Simulation: From Pilot Projects to Enterprise Capability\",\"NAFEMS ASSESS Initiative\",\"https://www.nafems.org/\",\"Simulation & Digital Twins\",\"Live webinar\",\"2026-12-15T10:00:00-05:00\",\"America/New_York\",\"2026-12-15T15:00:00.000Z\",null,\"https://nafems.org/events/nafems/2026/ai-ml-strategy-for-engineering-simulation-from-pilot-projects-to-enterprise-capability\",\"https://nafems.org/events/nafems/2026/ai-ml-strategy-for-engineering-simulation-from-pilot-projects-to-enterprise-capability\",\"NAFEMS previews how engineering teams can move simulation AI beyond pilots, with examples of governance, validation, and measuring business impact.\",\"free\",null]",
+      "note": "The official events calendar confirms Google Meet. The rendered detail page provides free booking through a NAFEMS login or an email booking option.",
+      "sourceUrls": [
+        "https://www.nafems.org/events/nafems/2026/ai-ml-strategy-for-engineering-simulation-from-pilot-projects-to-enterprise-capability/",
+        "https://www.nafems.org/events/"
+      ]
+    }
+  },
+  {
+    "id": "9f4516fa653f04cc",
+    "officialTitle": "From Computer Vision Experiments to Production: Building AI Vision Solutions That Scale",
+    "displayTitle": "From Computer Vision Experiments to Production: Building AI Vision Solutions That Scale",
+    "organizer": "EyePop.ai / Edge AI and Vision Alliance",
+    "organizerWebsite": "https://www.edge-ai-vision.com/",
+    "category": "Industrial AI",
+    "format": "Live webinar",
+    "originalStart": "2026-12-15T09:00:00-08:00",
+    "sourceTimezone": "America/Los_Angeles",
+    "startUtc": "2026-12-15T17:00:00.000Z",
+    "endUtc": "2026-12-15T18:00:00.000Z",
+    "url": "https://attendee.gotowebinar.com/register/4947253028042045273",
+    "sourceUrl": "https://www.edge-ai-vision.com/2026/10/free-webinar-on-building-ai-vision-solutions-that-scale/",
+    "summary": "Practitioners discuss moving computer vision pilots into production and keeping data pipelines and deployments reliable across sites and environments.",
+    "cost": "free",
+    "price": null,
+    "score": 85,
+    "rationale": [
+      "Production computer vision and deployment workflows",
+      "Official organizer program and live attendance details reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-02T18:49:22.425Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "eyepop ai edge ai and vision alliance|from computer vision experiments to production building ai vision solutions that scale|2026-12-15",
+    "aliases": [],
+    "evidence": {
+      "title": "From Computer Vision Experiments to Production: Building AI Vision Solutions That Scale",
+      "schedule": "December 15, 2026 at 9 am PT (noon ET)",
+      "attendance": "free hour webinar",
+      "description": "Practitioners discuss moving computer vision pilots into production and keeping data pipelines and deployments reliable across sites and environments.",
+      "cost": "free hour webinar"
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-02T18:49:22.425Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"From Computer Vision Experiments to Production: Building AI Vision Solutions That Scale\",\"From Computer Vision Experiments to Production: Building AI Vision Solutions That Scale\",\"EyePop.ai / Edge AI and Vision Alliance\",\"https://www.edge-ai-vision.com/\",\"Industrial AI\",\"Live webinar\",\"2026-12-15T09:00:00-08:00\",\"America/Los_Angeles\",\"2026-12-15T17:00:00.000Z\",\"2026-12-15T18:00:00.000Z\",\"https://attendee.gotowebinar.com/register/4947253028042045273\",\"https://edge-ai-vision.com/2026/10/free-webinar-on-building-ai-vision-solutions-that-scale\",\"Practitioners discuss moving computer vision pilots into production and keeping data pipelines and deployments reliable across sites and environments.\",\"free\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-02T18:49:22.425Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-02T18:49:22.425Z",
+      "validUntil": "2026-12-15T17:00:00.000Z",
+      "fingerprint": "[\"From Computer Vision Experiments to Production: Building AI Vision Solutions That Scale\",\"From Computer Vision Experiments to Production: Building AI Vision Solutions That Scale\",\"EyePop.ai / Edge AI and Vision Alliance\",\"https://www.edge-ai-vision.com/\",\"Industrial AI\",\"Live webinar\",\"2026-12-15T09:00:00-08:00\",\"America/Los_Angeles\",\"2026-12-15T17:00:00.000Z\",\"2026-12-15T18:00:00.000Z\",\"https://attendee.gotowebinar.com/register/4947253028042045273\",\"https://edge-ai-vision.com/2026/10/free-webinar-on-building-ai-vision-solutions-that-scale\",\"Practitioners discuss moving computer vision pilots into production and keeping data pipelines and deployments reliable across sites and environments.\",\"free\",null]",
+      "note": "The Alliance announces the live one-hour session, confirms free access, and links to the working GoTo Webinar registration.",
+      "sourceUrls": [
+        "https://www.edge-ai-vision.com/2026/10/free-webinar-on-building-ai-vision-solutions-that-scale/",
+        "https://attendee.gotowebinar.com/register/4947253028042045273"
+      ]
+    }
+  },
+  {
+    "id": "0bc10e3c4beff743",
+    "officialTitle": "Transform manufacturing with AI: Connect engineering, supply chain & production data for faster decisions",
+    "displayTitle": "Transform manufacturing with AI: Connect engineering, supply chain & production data for faster decisions",
+    "organizer": "Siemens Digital Industries Software",
+    "organizerWebsite": "https://www.sw.siemens.com/",
+    "category": "Industrial AI",
+    "format": "Live webinar",
+    "originalStart": "2026-12-16T17:00:00Z",
+    "sourceTimezone": "UTC",
+    "startUtc": "2026-12-16T17:00:00.000Z",
+    "endUtc": null,
+    "url": "https://webinars.sw.siemens.com/en-US/transform-manufacturing-with-ai/",
+    "sourceUrl": "https://webinars.sw.siemens.com/en-US/transform-manufacturing-with-ai/",
+    "summary": "A live demo shows how AI-powered knowledge graphs connect engineering, production, supplier, and quality data for manufacturing decisions.",
+    "cost": "unknown",
+    "price": null,
+    "score": 84,
+    "rationale": [
+      "Industrial AI, manufacturing data and a live software demo",
+      "Official organizer program and live attendance details reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-02T18:49:22.425Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "siemens digital industries software|transform manufacturing with ai connect engineering supply chain production data for faster decisions|2026-12-16",
+    "aliases": [],
+    "evidence": {
+      "title": "Transform manufacturing with AI: Connect engineering, supply chain & production data for faster decisions",
+      "schedule": "December 16, 2026 at 05:00 PM Coordinated Universal Time",
+      "attendance": "live webinar",
+      "description": "A live demo shows how AI-powered knowledge graphs connect engineering, production, supplier, and quality data for manufacturing decisions.",
+      "cost": null
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-02T18:49:22.425Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"Transform manufacturing with AI: Connect engineering, supply chain & production data for faster decisions\",\"Transform manufacturing with AI: Connect engineering, supply chain & production data for faster decisions\",\"Siemens Digital Industries Software\",\"https://www.sw.siemens.com/\",\"Industrial AI\",\"Live webinar\",\"2026-12-16T17:00:00Z\",\"UTC\",\"2026-12-16T17:00:00.000Z\",null,\"https://webinars.sw.siemens.com/en-US/transform-manufacturing-with-ai\",\"https://webinars.sw.siemens.com/en-US/transform-manufacturing-with-ai\",\"A live demo shows how AI-powered knowledge graphs connect engineering, production, supplier, and quality data for manufacturing decisions.\",\"unknown\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-02T18:49:22.425Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-02T18:49:22.425Z",
+      "validUntil": "2026-12-16T17:00:00.000Z",
+      "fingerprint": "[\"Transform manufacturing with AI: Connect engineering, supply chain & production data for faster decisions\",\"Transform manufacturing with AI: Connect engineering, supply chain & production data for faster decisions\",\"Siemens Digital Industries Software\",\"https://www.sw.siemens.com/\",\"Industrial AI\",\"Live webinar\",\"2026-12-16T17:00:00Z\",\"UTC\",\"2026-12-16T17:00:00.000Z\",null,\"https://webinars.sw.siemens.com/en-US/transform-manufacturing-with-ai\",\"https://webinars.sw.siemens.com/en-US/transform-manufacturing-with-ai\",\"A live demo shows how AI-powered knowledge graphs connect engineering, production, supplier, and quality data for manufacturing decisions.\",\"unknown\",null]",
+      "note": "The official page presents a title and subtitle, a live webinar schedule, named presenters, and a guest registration form after rendering.",
+      "sourceUrls": [
+        "https://webinars.sw.siemens.com/en-US/transform-manufacturing-with-ai/"
+      ]
+    }
+  },
+  {
+    "id": "89211d60c1e0b528",
+    "officialTitle": "Intelligent Motion Control in Action: Real-World Case Studies",
+    "displayTitle": "Intelligent Motion Control in Action: Real-World Case Studies",
+    "organizer": "Association for Advancing Automation (A3)",
+    "organizerWebsite": "https://www.automate.org/",
+    "category": "Industrial AI",
+    "format": "Live webinar",
+    "originalStart": "2027-01-12T12:00:00-05:00",
+    "sourceTimezone": "America/New_York",
+    "startUtc": "2027-01-12T17:00:00.000Z",
+    "endUtc": "2027-01-12T18:00:00.000Z",
+    "url": "https://events.zoom.us/ev/AiQXAALmur0Xnh-pkj_BVyBaaCFqZokOG5kOF-F91iFN257TqCz0~AgBmYaXRtfzWLdugEmQosnUzZESSAXsnhiGsz5J--ulvcActbJ8z4Sp0RA",
+    "sourceUrl": "https://www.automate.org/motion-control/webinars/intelligent-motion-control-in-action-real-world-case-studies",
+    "summary": "Factory-floor case studies show how intelligent motion control can improve accuracy, speed, and repeatability, with lessons from real integrations.",
+    "cost": "unknown",
+    "price": null,
+    "score": 86,
+    "rationale": [
+      "Motion control in industrial automation and integration",
+      "Official organizer program and live attendance details reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-02T18:49:22.425Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "association for advancing automation a3|intelligent motion control in action real world case studies|2027-01-12",
+    "aliases": [],
+    "evidence": {
+      "title": "Intelligent Motion Control in Action: Real-World Case Studies",
+      "schedule": "January 12, 2027 | 12-1 PM ET",
+      "attendance": "Register to Watch Webinar",
+      "description": "Factory-floor case studies show how intelligent motion control can improve accuracy, speed, and repeatability, with lessons from real integrations.",
+      "cost": null
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-02T18:49:22.425Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"Intelligent Motion Control in Action: Real-World Case Studies\",\"Intelligent Motion Control in Action: Real-World Case Studies\",\"Association for Advancing Automation (A3)\",\"https://www.automate.org/\",\"Industrial AI\",\"Live webinar\",\"2027-01-12T12:00:00-05:00\",\"America/New_York\",\"2027-01-12T17:00:00.000Z\",\"2027-01-12T18:00:00.000Z\",\"https://events.zoom.us/ev/AiQXAALmur0Xnh-pkj_BVyBaaCFqZokOG5kOF-F91iFN257TqCz0~AgBmYaXRtfzWLdugEmQosnUzZESSAXsnhiGsz5J--ulvcActbJ8z4Sp0RA\",\"https://automate.org/motion-control/webinars/intelligent-motion-control-in-action-real-world-case-studies\",\"Factory-floor case studies show how intelligent motion control can improve accuracy, speed, and repeatability, with lessons from real integrations.\",\"unknown\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-02T18:49:22.425Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-02T18:49:22.425Z",
+      "validUntil": "2027-01-01T18:49:22.425Z",
+      "fingerprint": "[\"Intelligent Motion Control in Action: Real-World Case Studies\",\"Intelligent Motion Control in Action: Real-World Case Studies\",\"Association for Advancing Automation (A3)\",\"https://www.automate.org/\",\"Industrial AI\",\"Live webinar\",\"2027-01-12T12:00:00-05:00\",\"America/New_York\",\"2027-01-12T17:00:00.000Z\",\"2027-01-12T18:00:00.000Z\",\"https://events.zoom.us/ev/AiQXAALmur0Xnh-pkj_BVyBaaCFqZokOG5kOF-F91iFN257TqCz0~AgBmYaXRtfzWLdugEmQosnUzZESSAXsnhiGsz5J--ulvcActbJ8z4Sp0RA\",\"https://automate.org/motion-control/webinars/intelligent-motion-control-in-action-real-world-case-studies\",\"Factory-floor case studies show how intelligent motion control can improve accuracy, speed, and repeatability, with lessons from real integrations.\",\"unknown\",null]",
+      "note": "A3 provides the Eastern schedule and links to Zoom Events. The registration page independently confirms the exact UTC start.",
+      "sourceUrls": [
+        "https://www.automate.org/motion-control/webinars/intelligent-motion-control-in-action-real-world-case-studies",
+        "https://events.zoom.us/ev/AiQXAALmur0Xnh-pkj_BVyBaaCFqZokOG5kOF-F91iFN257TqCz0~AgBmYaXRtfzWLdugEmQosnUzZESSAXsnhiGsz5J--ulvcActbJ8z4Sp0RA"
+      ]
+    }
+  },
+  {
+    "id": "d841e1e6fc8956f6",
+    "officialTitle": "Physical AI, ML and Computer Vision Meetup: General Purpose Robots - January 13, 2027",
+    "displayTitle": "Physical AI, ML and Computer Vision Meetup: General Purpose Robots - January 13, 2027",
+    "organizer": "Voxel51",
+    "organizerWebsite": "https://voxel51.com/",
+    "category": "Robotics & Humanoids",
+    "format": "Live meetup",
+    "originalStart": "2027-01-13T09:00:00-08:00",
+    "sourceTimezone": "America/Los_Angeles",
+    "startUtc": "2027-01-13T17:00:00.000Z",
+    "endUtc": "2027-01-13T19:00:00.000Z",
+    "url": "https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-general-purpose-robots-january-13-2027",
+    "sourceUrl": "https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-general-purpose-robots-january-13-2027",
+    "summary": "Talks on general-purpose robots, lessons from agricultural field robotics, and the data and simulation infrastructure behind physical AI development.",
+    "cost": "free",
+    "price": null,
+    "score": 95,
+    "rationale": [
+      "General-purpose robotics and field deployment",
+      "Official organizer program and live attendance details reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-02T18:49:22.425Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "voxel51|physical ai ml and computer vision meetup general purpose robots january 13 2027|2027-01-13",
+    "aliases": [],
+    "evidence": {
+      "title": "Physical AI, ML and Computer Vision Meetup: General Purpose Robots - January 13, 2027",
+      "schedule": "Jan 13, 2027 9:00 AM - 11:00 AM PST",
+      "attendance": "Online. Register for the Zoom!",
+      "description": "Talks on general-purpose robots, lessons from agricultural field robotics, and the data and simulation infrastructure behind physical AI development.",
+      "cost": "Organizer structured data lists an offer of USD 0."
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-02T18:49:22.425Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"Physical AI, ML and Computer Vision Meetup: General Purpose Robots - January 13, 2027\",\"Physical AI, ML and Computer Vision Meetup: General Purpose Robots - January 13, 2027\",\"Voxel51\",\"https://voxel51.com/\",\"Robotics & Humanoids\",\"Live meetup\",\"2027-01-13T09:00:00-08:00\",\"America/Los_Angeles\",\"2027-01-13T17:00:00.000Z\",\"2027-01-13T19:00:00.000Z\",\"https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-general-purpose-robots-january-13-2027\",\"https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-general-purpose-robots-january-13-2027\",\"Talks on general-purpose robots, lessons from agricultural field robotics, and the data and simulation infrastructure behind physical AI development.\",\"free\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-02T18:49:22.425Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-02T18:49:22.425Z",
+      "validUntil": "2027-01-01T18:49:22.425Z",
+      "fingerprint": "[\"Physical AI, ML and Computer Vision Meetup: General Purpose Robots - January 13, 2027\",\"Physical AI, ML and Computer Vision Meetup: General Purpose Robots - January 13, 2027\",\"Voxel51\",\"https://voxel51.com/\",\"Robotics & Humanoids\",\"Live meetup\",\"2027-01-13T09:00:00-08:00\",\"America/Los_Angeles\",\"2027-01-13T17:00:00.000Z\",\"2027-01-13T19:00:00.000Z\",\"https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-general-purpose-robots-january-13-2027\",\"https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-general-purpose-robots-january-13-2027\",\"Talks on general-purpose robots, lessons from agricultural field robotics, and the data and simulation infrastructure behind physical AI development.\",\"free\",null]",
+      "note": "The public organizer page confirms Zoom registration, the session schedule, and the speakers. Its structured dates omit the times and its offer is USD 0.",
+      "sourceUrls": [
+        "https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-general-purpose-robots-january-13-2027"
+      ]
+    }
+  },
+  {
+    "id": "950e9a1992618c44",
+    "officialTitle": "Physical AI, ML and Computer Vision Meetup: Purpose-Built Robots - January 27, 2027",
+    "displayTitle": "Physical AI, ML and Computer Vision Meetup: Purpose-Built Robots - January 27, 2027",
+    "organizer": "Voxel51",
+    "organizerWebsite": "https://voxel51.com/",
+    "category": "Robotics & Humanoids",
+    "format": "Live meetup",
+    "originalStart": "2027-01-27T09:00:00-08:00",
+    "sourceTimezone": "America/Los_Angeles",
+    "startUtc": "2027-01-27T17:00:00.000Z",
+    "endUtc": "2027-01-27T19:00:00.000Z",
+    "url": "https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-purpose-built-robots-january-27-2027",
+    "sourceUrl": "https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-purpose-built-robots-january-27-2027",
+    "summary": "Robotics teams share what they learned building specialized systems for caregiving, surgery, and industry, from sensor data to adoption.",
+    "cost": "free",
+    "price": null,
+    "score": 95,
+    "rationale": [
+      "Purpose-built robots and real-world deployment",
+      "Official organizer program and live attendance details reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-02T18:49:22.425Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "voxel51|physical ai ml and computer vision meetup purpose built robots january 27 2027|2027-01-27",
+    "aliases": [],
+    "evidence": {
+      "title": "Physical AI, ML and Computer Vision Meetup: Purpose-Built Robots - January 27, 2027",
+      "schedule": "Jan 27, 2027 9:00 AM - 11:00 AM PST",
+      "attendance": "Online. Register for the Zoom!",
+      "description": "Robotics teams share what they learned building specialized systems for caregiving, surgery, and industry, from sensor data to adoption.",
+      "cost": "Organizer structured data lists an offer of USD 0."
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-02T18:49:22.425Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"Physical AI, ML and Computer Vision Meetup: Purpose-Built Robots - January 27, 2027\",\"Physical AI, ML and Computer Vision Meetup: Purpose-Built Robots - January 27, 2027\",\"Voxel51\",\"https://voxel51.com/\",\"Robotics & Humanoids\",\"Live meetup\",\"2027-01-27T09:00:00-08:00\",\"America/Los_Angeles\",\"2027-01-27T17:00:00.000Z\",\"2027-01-27T19:00:00.000Z\",\"https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-purpose-built-robots-january-27-2027\",\"https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-purpose-built-robots-january-27-2027\",\"Robotics teams share what they learned building specialized systems for caregiving, surgery, and industry, from sensor data to adoption.\",\"free\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-02T18:49:22.425Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-02T18:49:22.425Z",
+      "validUntil": "2027-01-01T18:49:22.425Z",
+      "fingerprint": "[\"Physical AI, ML and Computer Vision Meetup: Purpose-Built Robots - January 27, 2027\",\"Physical AI, ML and Computer Vision Meetup: Purpose-Built Robots - January 27, 2027\",\"Voxel51\",\"https://voxel51.com/\",\"Robotics & Humanoids\",\"Live meetup\",\"2027-01-27T09:00:00-08:00\",\"America/Los_Angeles\",\"2027-01-27T17:00:00.000Z\",\"2027-01-27T19:00:00.000Z\",\"https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-purpose-built-robots-january-27-2027\",\"https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-purpose-built-robots-january-27-2027\",\"Robotics teams share what they learned building specialized systems for caregiving, surgery, and industry, from sensor data to adoption.\",\"free\",null]",
+      "note": "The public organizer page confirms Zoom registration, the session schedule, and the speakers. Its structured dates omit the times and its offer is USD 0.",
+      "sourceUrls": [
+        "https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-purpose-built-robots-january-27-2027"
+      ]
+    }
+>>>>>>> origin/main
   }
 ]

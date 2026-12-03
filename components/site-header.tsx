@@ -6,6 +6,24 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { primaryNavLinks, type SiteNavLink } from "@/lib/site-navigation";
 
+const hoverLink = "transition hover:text-[#0071e3]";
+const mobileItem = "rounded-2xl px-4 py-3 text-sm font-medium text-[#111827] transition hover:bg-[#f5f5f7]";
+
+function HeaderLink({ item, className, current, onSelect }: {
+  item: SiteNavLink;
+  className: string;
+  current?: boolean;
+  onSelect?: () => void;
+}) {
+  return item.isPage ? (
+    <Link href={item.href} aria-current={current ? "page" : undefined} className={className} onClick={onSelect}>
+      {item.label}
+    </Link>
+  ) : (
+    <a href={item.href} className={className} onClick={onSelect}>{item.label}</a>
+  );
+}
+
 type SiteHeaderProps = {
   homeHref?: string;
   navLinks?: SiteNavLink[];
@@ -32,9 +50,8 @@ export default function SiteHeader({
     window.addEventListener("keydown", dismiss);
     return () => window.removeEventListener("keydown", dismiss);
   }, [mobileOpen]);
-  const isCurrent = (href: string) => pathname === href || pathname.startsWith(`${href}/`);
-
-  const linkClassName = "transition hover:text-[#0071e3]";
+  const isCurrent = (item: SiteNavLink) => [item.href, ...(item.matchPaths ?? [])]
+    .some((href) => pathname === href || pathname.startsWith(`${href}/`));
 
   return (
     <header className="sticky top-0 z-30 border-b border-[#e2e2e5] bg-white/92 backdrop-blur">
@@ -58,17 +75,14 @@ export default function SiteHeader({
           </Link>
 
           <nav aria-label="Main navigation" className="hidden items-center gap-7 text-sm text-[#6e6e73] lg:flex lg:justify-self-center">
-            {navLinks.map((item) =>
-              item.isPage ? (
-                <Link key={item.label} href={item.href} aria-current={isCurrent(item.href) ? "page" : undefined} className={`${linkClassName} ${isCurrent(item.href) ? "text-[#202522] font-semibold" : ""}`}>
-                  {item.label}
-                </Link>
-              ) : (
-                <a key={item.label} href={item.href} className={linkClassName}>
-                  {item.label}
-                </a>
-              ),
-            )}
+            {navLinks.map((item) => (
+              <HeaderLink
+                key={item.label}
+                item={item}
+                current={isCurrent(item)}
+                className={`${hoverLink} ${isCurrent(item) ? "font-semibold text-[#202522]" : ""}`}
+              />
+            ))}
           </nav>
 
           <div className="flex items-center gap-3 lg:justify-self-end">
@@ -100,34 +114,17 @@ export default function SiteHeader({
 
         {mobileOpen ? (
           <div role="navigation" aria-label="Mobile navigation" className="mt-4 rounded-[24px] border border-[#e2e2e5] bg-[#ffffff] p-4 shadow-[0_12px_32px_rgba(15,23,42,0.05)] lg:hidden">
-            {navLinks.length > 0 ? (
-              <div>
-                <div className="space-y-2">
-                  {navLinks.map((item) =>
-                    item.isPage ? (
-                      <Link
-                        key={item.label}
-                        href={item.href}
-                        aria-current={isCurrent(item.href) ? "page" : undefined}
-                        className="block rounded-2xl px-4 py-3 text-sm font-medium text-[#111827] transition hover:bg-[#f5f5f7]"
-                        onClick={() => setMobileOpen(false)}
-                      >
-                        {item.label}
-                      </Link>
-                    ) : (
-                      <a
-                        key={item.label}
-                        href={item.href}
-                        className="block rounded-2xl px-4 py-3 text-sm font-medium text-[#111827] transition hover:bg-[#f5f5f7]"
-                        onClick={() => setMobileOpen(false)}
-                      >
-                        {item.label}
-                      </a>
-                    ),
-                  )}
-                </div>
-              </div>
-            ) : null}
+            <div className="space-y-2">
+              {navLinks.map((item) => (
+                <HeaderLink
+                  key={item.label}
+                  item={item}
+                  current={isCurrent(item)}
+                  className={`block ${mobileItem}`}
+                  onSelect={() => setMobileOpen(false)}
+                />
+              ))}
+            </div>
 
             {ctaLabel && ctaHref ? (
               <div className="mt-4 border-t border-[#e2e2e5] pt-4">

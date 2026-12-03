@@ -81,8 +81,8 @@
       "title": "What Is Physical AI? How Robots Turn Perception Into Action",
       "description": "https://www.blackscarab.ai/resources/physical-ai-glossary/physical-ai\n\nPhysical AI refers to artificial intelligence systems that perceive, reason about, or act within the physical world through machines, sensors, and other connected technologies.\n\nChapters\n00:00 Intelligence meets the world\n00:24 Sense and interpret\n00:48 Plan, act, observe again\n01:14 Digital output and physical action\n01:40 Why the real world is difficult\n02:08 One system working together\n\nSources\nNVIDIA — What Is Physical AI?\nhttps://www.nvidia.com/en-us/glossary/generative-physical-ai/\nNVIDIA — Physical AI Learning\nhttps://docs.nvidia.com/learning/physical-ai/index.html",
       "thumbnail_url": "https://i.ytimg.com/vi/6u24GApU6EU/maxresdefault.jpg",
-      "upload_date": "2026-11-26T10:51:01.506137-05:00",
-      "duration_seconds": 157.066667,
+      "upload_date": "2026-11-26T07:00:32-08:00",
+      "duration_seconds": 157,
       "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/physical-ai"
     },
     "XbCbl8NDeoM": {
@@ -204,6 +204,42 @@
       "upload_date": "2026-11-26T12:00:38-08:00",
       "duration_seconds": 157,
       "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/sensor"
+    },
+    "sPz397Ki_E0": {
+      "youtube_video_id": "sPz397Ki_E0",
+      "channel_id": "UCYoG0I-DRTh7L643YZeVRyQ",
+      "privacyStatus": "public",
+      "embeddable": true,
+      "title": "Robotic Palletizing: How Boxes Become a Stable Load",
+      "description": "https://www.blackscarab.ai/resources/physical-ai-glossary/palletizing\n\nPalletizing is the process of arranging and stacking products onto pallets for storage, handling, or transportation.\n\nChapters\n00:00 From individual cartons to a load\n00:22 Pick, transfer, and place\n00:42 Coordinate the whole installation\n01:08 Different boxes change the plan\n01:33 Find the real throughput limit\n01:57 Build and remove organized loads\n\nSources\nFANUC America — Robotic Palletizing and Depalletizing\nhttps://www.fanucamerica.com/applications/palletizing",
+      "thumbnail_url": "https://i.ytimg.com/vi/sPz397Ki_E0/maxresdefault.jpg",
+      "upload_date": "2026-12-01T12:00:32-08:00",
+      "duration_seconds": 144,
+      "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/palletizing"
+    },
+    "-Dg3sD_ry3Q": {
+      "youtube_video_id": "-Dg3sD_ry3Q",
+      "channel_id": "UCYoG0I-DRTh7L643YZeVRyQ",
+      "title": "Robot Manipulators: How Joints Position a Tool",
+      "description": "https://www.blackscarab.ai/resources/physical-ai-glossary/manipulator\n\nA robot manipulator is a mechanical system designed to position, orient, or move a tool or object within a workspace.\n\nChapters\n00:00 Positioning a working tool\n00:20 Coordinate links and joints\n00:42 Turn a target pose into motion\n01:05 Different mechanisms create different workspaces\n01:34 Choose the tool and arm together\n01:58 Add mobility when the task needs it\n\nSources\nModern Robotics 2.2: Robot joints and degrees of freedom\nhttps://modernrobotics.northwestern.edu/nu-gm-book-resource/2-2-degrees-of-freedom-of-a-robot/",
+      "thumbnail_url": "https://i.ytimg.com/vi/-Dg3sD_ry3Q/maxresdefault.jpg",
+      "upload_date": "2026-12-02T07:00:01-08:00",
+      "duration_seconds": 147,
+      "privacyStatus": "public",
+      "embeddable": true,
+      "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/manipulator"
+    },
+    "L-uxRUHv_HQ": {
+      "youtube_video_id": "L-uxRUHv_HQ",
+      "channel_id": "UCYoG0I-DRTh7L643YZeVRyQ",
+      "title": "AI TOPS Explained: Why More TOPS Can Still Be Slower",
+      "description": "https://www.blackscarab.ai/resources/physical-ai-glossary/tops\n\nTOPS stands for trillions of operations per second, a measure of the rate at which computing hardware can perform specified operations.\n\nChapters\n00:00 What a TOPS rating counts\n00:24 Read the assumptions with the number\n00:48 Arithmetic is one stage of inference\n01:11 Compare the actual workload\n01:38 Measure timing, memory, and power\n02:04 Keep the units and purpose clear\n\nSources\nQualcomm: AI TOPS and NPU performance metrics\nhttps://www.qualcomm.com/news/onq/2024/04/a-guide-to-ai-tops-and-npu-performance-metrics\nNVIDIA — TensorRT Performance Benchmarking\nhttps://docs.nvidia.com/deeplearning/tensorrt/latest/performance/benchmarking.html",
+      "thumbnail_url": "https://i.ytimg.com/vi/L-uxRUHv_HQ/maxresdefault.jpg",
+      "upload_date": "2026-12-02T12:00:27-08:00",
+      "duration_seconds": 153,
+      "privacyStatus": "public",
+      "embeddable": true,
+      "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/tops"
     }
   }
 }

@@ -1,4 +1,28 @@
 {
+  "/images/news/china-robot-export-licensing.png": {
+    "path": "/images/news/social/china-robot-export-licensing.jpg",
+    "width": 1200,
+    "height": 675,
+    "bytes": 112629
+  },
+  "/images/news/serve-carson-field-trial.png": {
+    "path": "/images/news/social/serve-carson-field-trial.jpg",
+    "width": 1200,
+    "height": 675,
+    "bytes": 152629
+  },
+  "/images/news/mitsubishi-estate-humanoid-handling.png": {
+    "path": "/images/news/social/mitsubishi-estate-humanoid-handling.jpg",
+    "width": 1200,
+    "height": 675,
+    "bytes": 172540
+  },
+  "/images/news/sunrise-robotics-funding.png": {
+    "path": "/images/news/social/sunrise-robotics-funding.jpg",
+    "width": 1200,
+    "height": 675,
+    "bytes": 104549
+  },
   "/images/news/sereact-fashion-returns-st-gallen.webp": {
     "path": "/images/news/social/sereact-fashion-returns-st-gallen.jpg",
     "width": 1200,

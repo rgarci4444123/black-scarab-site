@@ -1,0 +1,1173 @@
+[
+  {
+    "name": "Protolabs",
+    "slug": "protolabs",
+    "locations": [
+      {
+        "city": "Maple Plain",
+        "state": "MN"
+      }
+    ],
+    "website": "https://www.protolabs.com",
+    "source": "https://www.protolabs.com",
+    "description": "On-demand CNC machining and sheet metal fabrication with online quoting and design feedback.",
+    "processes": [
+      "3-axis milling",
+      "5-axis milling",
+      "CNC turning",
+      "Laser cutting",
+      "Bending and forming"
+    ],
+    "materials": [
+      "Aluminum",
+      "Stainless Steel",
+      "Carbon / Alloy Steel",
+      "Titanium",
+      "Plastics"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "AS9100",
+      "ISO 13485",
+      "ITAR Registered"
+    ],
+    "industries": [
+      "Aerospace",
+      "Defense",
+      "Medical",
+      "Industrial"
+    ],
+    "orderSizes": [
+      "Low Volume",
+      "High volume"
+    ],
+    "prototypeFriendly": true,
+    "instantQuote": true,
+    "specifications": {
+      "Minimum order": "1+",
+      "Lead time": "As fast as 1 day",
+      "Design feedback": "Automated design for manufacturability (DFM) feedback with the quote."
+    },
+    "certificationNote": "AS9100 and ISO 13485 apply to specific facilities.",
+    "image": {
+      "alt": "Exterior of the Protolabs headquarters in Maple Plain",
+      "source": "https://www.protolabs.com/about-us/locations/"
+    },
+    "quoteMethod": "Upload a design file for an instant online quote.",
+    "leadTimeBucket": "1–3 days",
+    "orderingSource": "https://www.protolabs.com/help-center/manufacturing-analysis/"
+  },
+  {
+    "name": "SendCutSend",
+    "slug": "sendcutsend",
+    "locations": [
+      {
+        "city": "Reno",
+        "state": "NV"
+      },
+      {
+        "city": "Paris",
+        "state": "KY"
+      },
+      {
+        "city": "Arlington",
+        "state": "TX"
+      }
+    ],
+    "website": "https://sendcutsend.com",
+    "source": "https://sendcutsend.com",
+    "description": "Online sheet metal fabrication for custom parts, with waterjet cutting, routing, and bending.",
+    "processes": [
+      "Laser cutting",
+      "Bending and forming",
+      "Waterjet cutting",
+      "CNC routing",
+      "Welding",
+      "Hardware insertion (PEM)",
+      "Surface finishing"
+    ],
+    "materials": [
+      "Aluminum",
+      "Stainless Steel",
+      "Carbon / Alloy Steel",
+      "Titanium",
+      "Brass",
+      "Copper",
+      "Plastics",
+      "Composites / Carbon Fiber"
+    ],
+    "certifications": [],
+    "industries": [
+      "Industrial"
+    ],
+    "orderSizes": [
+      "Low Volume",
+      "High volume"
+    ],
+    "prototypeFriendly": true,
+    "instantQuote": true,
+    "specifications": {
+      "Minimum order": "No minimum",
+      "Lead time": "1-3 business days (laser/routing); 2-4 (waterjet)",
+      "Accepted file formats": "DXF, DWG, AI, and EPS for 2D files. STEP and STP for 3D files."
+    },
+    "image": {
+      "file": "sendcutsend-v2.webp",
+      "alt": "Illustration: a waterjet cutting a curved path through a steel plate"
+    },
+    "quoteMethod": "Upload a design file for an instant online quote.",
+    "leadTimeBucket": "1–3 days",
+    "orderingSource": "https://sendcutsend.com/faq/why-cant-i-get-a-quote/"
+  },
+  {
+    "name": "OSH Cut",
+    "slug": "osh-cut",
+    "locations": [
+      {
+        "city": "Spanish Fork",
+        "state": "UT"
+      },
+      {
+        "city": "Burlington",
+        "state": "KY"
+      }
+    ],
+    "website": "https://www.oshcut.com",
+    "source": "https://www.oshcut.com",
+    "description": "Laser cutting and forming for sheet, thick plate, and tube, with online quoting.",
+    "processes": [
+      "Laser cutting",
+      "Bending and forming",
+      "Tube cutting and bending",
+      "Welding",
+      "Hardware insertion (PEM)",
+      "Surface finishing"
+    ],
+    "materials": [
+      "Aluminum",
+      "Stainless Steel",
+      "Carbon / Alloy Steel",
+      "Brass",
+      "Copper",
+      "Bronze",
+      "Nickel Alloys / Inconel"
+    ],
+    "certifications": [
+      "ISO 9001"
+    ],
+    "industries": [
+      "Industrial"
+    ],
+    "orderSizes": [
+      "Low Volume",
+      "High volume"
+    ],
+    "prototypeFriendly": true,
+    "instantQuote": true,
+    "specifications": {
+      "Minimum order": "No minimum",
+      "Lead time": "~3 business days standard; rush to 1 day",
+      "Part size": "Laser 0.005-1 in thick; bends to 3/4 in"
+    },
+    "image": {
+      "alt": "OSH Cut’s tube laser cutting a square steel tube",
+      "source": "https://www.oshcut.com/"
+    },
+    "quoteMethod": "Upload a design file for an instant online quote.",
+    "leadTimeBucket": "1–3 days"
+  },
+  {
+    "name": "Owens Industries",
+    "slug": "owens-industries",
+    "locations": [
+      {
+        "city": "Oak Creek",
+        "state": "WI"
+      }
+    ],
+    "website": "https://www.owensind.com",
+    "source": "https://www.owensind.com",
+    "description": "Complex, tight-tolerance components made with 5-axis machining and EDM.",
+    "processes": [
+      "3-axis milling",
+      "5-axis milling",
+      "CNC turning",
+      "Mill-turn",
+      "Wire EDM",
+      "Sinker EDM",
+      "Micromachining"
+    ],
+    "materials": [
+      "Aluminum",
+      "Stainless Steel",
+      "Titanium",
+      "Exotic Alloys"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "AS9100",
+      "ITAR Registered"
+    ],
+    "industries": [
+      "Aerospace",
+      "Defense",
+      "Medical",
+      "Industrial",
+      "Energy / Oil & Gas",
+      "Optics"
+    ],
+    "orderSizes": [
+      "Low Volume",
+      "High volume"
+    ],
+    "prototypeFriendly": false,
+    "instantQuote": false,
+    "specifications": {
+      "Published tolerance": "0.0001 in (5-axis)",
+      "Part size": "5-axis parts to 28 x 24 x 15 in"
+    },
+    "image": {
+      "alt": "A five-axis CNC machine cutting a part at Owens Industries",
+      "source": "https://www.owensind.com/"
+    },
+    "quoteMethod": "Request a quote through the company website."
+  },
+  {
+    "name": "Criterion Precision",
+    "slug": "criterion-precision",
+    "locations": [
+      {
+        "city": "Brook Park",
+        "state": "OH"
+      }
+    ],
+    "website": "https://www.criterionprecision.com",
+    "source": "https://www.criterionprecision.com",
+    "description": "Precision machining for aerospace and defense, with 5-axis, Swiss, and EDM capabilities.",
+    "processes": [
+      "3-axis milling",
+      "5-axis milling",
+      "CNC turning",
+      "Swiss machining",
+      "Wire EDM"
+    ],
+    "materials": [
+      "Aluminum",
+      "Stainless Steel",
+      "Titanium",
+      "Exotic Alloys",
+      "Plastics"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "AS9100",
+      "ISO 13485",
+      "ITAR Registered"
+    ],
+    "industries": [
+      "Aerospace",
+      "Defense",
+      "Medical",
+      "Optics"
+    ],
+    "orderSizes": [
+      "Low Volume",
+      "High volume"
+    ],
+    "prototypeFriendly": true,
+    "instantQuote": false,
+    "specifications": {
+      "Published tolerance": "+/-0.0002 in (Swiss)"
+    },
+    "image": {
+      "file": "criterion-precision-v2.webp",
+      "alt": "Illustration: a small milling cutter shaping an intricate metal insert held in a vise"
+    },
+    "quoteMethod": "Request a quote through the company website."
+  },
+  {
+    "name": "Tool Technology",
+    "slug": "tool-technology",
+    "locations": [
+      {
+        "city": "Middleton",
+        "state": "MA"
+      }
+    ],
+    "website": "https://www.tooltechinc.com",
+    "source": "https://www.tooltechinc.com",
+    "description": "Prototype and short-run contract machining for aerospace, medical, and defense applications.",
+    "processes": [
+      "5-axis milling",
+      "CNC turning",
+      "Swiss machining"
+    ],
+    "materials": [],
+    "certifications": [
+      "ISO 9001",
+      "AS9100",
+      "ISO 13485",
+      "ITAR Registered"
+    ],
+    "industries": [
+      "Aerospace",
+      "Defense",
+      "Medical",
+      "Industrial"
+    ],
+    "orderSizes": [
+      "Low Volume"
+    ],
+    "prototypeFriendly": true,
+    "instantQuote": false,
+    "specifications": {},
+    "image": {
+      "file": "tool-technology-v2.webp",
+      "alt": "Illustration: a precision boring tool cutting the inside of a deep metal bore"
+    },
+    "quoteMethod": "Request a quote through the company website."
+  },
+  {
+    "name": "Pioneer Service",
+    "slug": "pioneer-service",
+    "locations": [
+      {
+        "city": "Hodgkins",
+        "state": "IL"
+      }
+    ],
+    "website": "https://pioneerserviceinc.com",
+    "source": "https://pioneerserviceinc.com",
+    "description": "Swiss turning and centerless grinding for small, complex parts, from single pieces to production runs.",
+    "processes": [
+      "CNC turning",
+      "Swiss machining",
+      "Grinding"
+    ],
+    "materials": [
+      "Aluminum",
+      "Stainless Steel",
+      "Carbon / Alloy Steel",
+      "Titanium",
+      "Brass",
+      "Copper",
+      "Bronze",
+      "Nickel Alloys / Inconel",
+      "Plastics"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "AS9100",
+      "ISO 13485"
+    ],
+    "industries": [
+      "Aerospace",
+      "Medical",
+      "Automotive",
+      "Industrial",
+      "Energy / Oil & Gas"
+    ],
+    "orderSizes": [
+      "Low Volume",
+      "High volume"
+    ],
+    "prototypeFriendly": true,
+    "instantQuote": false,
+    "specifications": {
+      "Minimum order": "1 piece to 1M+ (company FAQ)",
+      "Published tolerance": "+/-0.0005 in (Swiss, third-party); parts 2mm-200mm OD"
+    },
+    "image": {
+      "file": "pioneer-service-v2.webp",
+      "alt": "Illustration: a Swiss turning tool machining a miniature steel fitting"
+    },
+    "quoteMethod": "Request a quote through the company website."
+  },
+  {
+    "name": "Machine Specialties (MSI)",
+    "slug": "machine-specialties",
+    "locations": [
+      {
+        "city": "Whitsett",
+        "state": "NC"
+      }
+    ],
+    "website": "https://www.machspec.com",
+    "source": "https://www.machspec.com",
+    "description": "Multi-axis and Swiss machining with in-house chemical processing and non-destructive testing.",
+    "processes": [
+      "3-axis milling",
+      "5-axis milling",
+      "CNC turning",
+      "Swiss machining",
+      "Wire EDM",
+      "Surface finishing"
+    ],
+    "materials": [
+      "Carbon / Alloy Steel",
+      "Titanium",
+      "Nickel Alloys / Inconel",
+      "Exotic Alloys"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "AS9100",
+      "Nadcap"
+    ],
+    "industries": [
+      "Aerospace",
+      "Defense",
+      "Medical",
+      "Energy / Oil & Gas"
+    ],
+    "orderSizes": [
+      "Low Volume",
+      "High volume"
+    ],
+    "prototypeFriendly": false,
+    "instantQuote": false,
+    "specifications": {
+      "Published tolerance": "+/-0.0001 in",
+      "Part size": "Machining centers 50 x 24 x 30 in; Swiss to 1.25 in OD"
+    },
+    "certificationNote": "Nadcap applies to chemical processing and non-destructive testing.",
+    "image": {
+      "file": "machine-specialties-v2.webp",
+      "alt": "Illustration: a horizontal machining center milling the bore of a ribbed metal part"
+    },
+    "quoteMethod": "Request a quote through the company website."
+  },
+  {
+    "name": "Swiss-Tech",
+    "slug": "swiss-tech",
+    "locations": [
+      {
+        "city": "Delavan",
+        "state": "WI"
+      }
+    ],
+    "website": "https://swisstechllc.com",
+    "source": "https://swisstechllc.com",
+    "description": "Swiss-machined components for medical, aerospace, and defense applications.",
+    "processes": [
+      "3-axis milling",
+      "CNC turning",
+      "Swiss machining",
+      "Grinding"
+    ],
+    "materials": [
+      "Aluminum",
+      "Stainless Steel",
+      "Carbon / Alloy Steel",
+      "Titanium",
+      "Brass",
+      "Copper",
+      "Nickel Alloys / Inconel",
+      "Plastics"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "AS9100",
+      "ISO 13485",
+      "ITAR Registered"
+    ],
+    "industries": [
+      "Aerospace",
+      "Defense",
+      "Medical",
+      "Industrial"
+    ],
+    "orderSizes": [
+      "Low Volume",
+      "High volume"
+    ],
+    "prototypeFriendly": true,
+    "instantQuote": false,
+    "specifications": {
+      "Published tolerance": "+/-0.0002 in"
+    },
+    "image": {
+      "file": "swiss-tech-v2.webp",
+      "alt": "Illustration: spindle tooling holding a tiny stepped stainless steel shaft"
+    },
+    "quoteMethod": "Request a quote through the company website."
+  },
+  {
+    "name": "Cox Manufacturing",
+    "slug": "cox-manufacturing",
+    "locations": [
+      {
+        "city": "San Antonio",
+        "state": "TX"
+      }
+    ],
+    "website": "https://www.coxmanufacturing.com",
+    "source": "https://www.coxmanufacturing.com",
+    "description": "High-volume turned components made on Swiss and multi-spindle equipment.",
+    "processes": [
+      "CNC turning",
+      "Mill-turn",
+      "Swiss machining",
+      "Multi-spindle",
+      "Wire EDM",
+      "Micromachining"
+    ],
+    "materials": [
+      "Stainless Steel",
+      "Titanium",
+      "Exotic Alloys",
+      "Plastics"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ITAR Registered"
+    ],
+    "industries": [
+      "Aerospace",
+      "Defense",
+      "Medical",
+      "Automotive",
+      "Industrial",
+      "Energy / Oil & Gas"
+    ],
+    "orderSizes": [
+      "Low Volume",
+      "High volume"
+    ],
+    "prototypeFriendly": false,
+    "instantQuote": false,
+    "specifications": {},
+    "image": {
+      "file": "cox-manufacturing-v2.webp",
+      "alt": "Illustration: metal rods fed into a multi-spindle lathe drum"
+    },
+    "quoteMethod": "Request a quote through the company website."
+  },
+  {
+    "name": "Fabworks",
+    "slug": "fabworks",
+    "locations": [
+      {
+        "city": "Ventura",
+        "state": "CA"
+      }
+    ],
+    "website": "https://www.fabworks.com",
+    "source": "https://www.fabworks.com",
+    "description": "In-house sheet metal fabrication with instant quoting from STEP files.",
+    "processes": [
+      "Laser cutting",
+      "Bending and forming",
+      "Tube cutting and bending",
+      "Welding",
+      "Hardware insertion (PEM)",
+      "Surface finishing"
+    ],
+    "materials": [
+      "Aluminum",
+      "Stainless Steel",
+      "Carbon / Alloy Steel"
+    ],
+    "certifications": [],
+    "industries": [
+      "Industrial"
+    ],
+    "orderSizes": [
+      "Low Volume",
+      "High volume"
+    ],
+    "prototypeFriendly": true,
+    "instantQuote": true,
+    "specifications": {
+      "Minimum order": "No minimum",
+      "Lead time": "1-3 business days Standard; 1 day Priority/Express",
+      "Published tolerance": "+/-0.005 in",
+      "Design feedback": "Live design for manufacturability (DFM) checks and 3D bend simulation.",
+      "Accepted file formats": "DXF and STEP. STEP files can include multipart assemblies."
+    },
+    "image": {
+      "file": "fabworks-v2.webp",
+      "alt": "Illustration: a press brake forming a sharp flange in a stainless steel sheet"
+    },
+    "quoteMethod": "Upload a design file for an instant online quote.",
+    "leadTimeBucket": "1–3 days",
+    "orderingSource": "https://www.fabworks.com/resources/guidelines/overview"
+  },
+  {
+    "name": "eMachineShop",
+    "slug": "emachineshop",
+    "locations": [
+      {
+        "city": "Mahwah",
+        "state": "NJ"
+      }
+    ],
+    "website": "https://www.emachineshop.com",
+    "source": "https://www.emachineshop.com/faq/",
+    "description": "Online machine shop offering CNC machining, sheet metal fabrication, and free CAD software.",
+    "processes": [
+      "3-axis milling",
+      "5-axis milling",
+      "CNC turning",
+      "Laser cutting",
+      "Bending and forming",
+      "Waterjet cutting",
+      "Wire EDM",
+      "Grinding",
+      "Welding",
+      "Surface finishing"
+    ],
+    "materials": [
+      "Aluminum",
+      "Stainless Steel",
+      "Brass",
+      "Plastics"
+    ],
+    "certifications": [
+      "ITAR Registered"
+    ],
+    "industries": [
+      "Aerospace",
+      "Medical",
+      "Automotive",
+      "Industrial"
+    ],
+    "orderSizes": [
+      "Low Volume",
+      "High volume"
+    ],
+    "prototypeFriendly": true,
+    "instantQuote": true,
+    "specifications": {
+      "Minimum order": "No minimum (sheet metal posts)",
+      "Published tolerance": "+/-0.005 in linear; 0.002 in localized",
+      "Accepted file formats": "STEP, IGES, and SLDPRT for 3D CAD. DXF for 2D. STL for 3D printing."
+    },
+    "image": {
+      "file": "emachineshop-v2.webp",
+      "alt": "Illustration: a CNC mill cutting the inner ribs of a circular aluminum housing"
+    },
+    "quoteMethod": "Get an instant quote in eMachineShop CAD or upload a file for a custom quote.",
+    "orderingSource": "https://www.emachineshop.com/quote/"
+  },
+  {
+    "name": "Ponoko",
+    "slug": "ponoko",
+    "locations": [
+      {
+        "city": "Oakland",
+        "state": "CA"
+      }
+    ],
+    "website": "https://www.ponoko.com",
+    "source": "https://www.ponoko.com/sheet-metal-fabrication",
+    "description": "Online laser cutting for custom sheet metal parts, with local turnaround options in the Bay Area.",
+    "processes": [
+      "Laser cutting",
+      "Bending and forming"
+    ],
+    "materials": [
+      "Aluminum",
+      "Stainless Steel",
+      "Carbon / Alloy Steel",
+      "Brass",
+      "Copper",
+      "Plastics",
+      "Composites / Carbon Fiber"
+    ],
+    "certifications": [
+      "ISO 9001"
+    ],
+    "industries": [
+      "Aerospace",
+      "Medical",
+      "Automotive",
+      "Industrial"
+    ],
+    "orderSizes": [
+      "Low Volume",
+      "High volume"
+    ],
+    "prototypeFriendly": true,
+    "instantQuote": true,
+    "specifications": {
+      "Minimum order": "No minimum; $0 setup",
+      "Lead time": "Same day (Bay Area, order by 11am PT); next day US mainland",
+      "Published tolerance": "+/-0.13 mm",
+      "Part size": "3000 x 1500 mm sheet; to 25.4 mm thick"
+    },
+    "image": {
+      "file": "ponoko-v2.webp",
+      "alt": "Illustration: a laser cutter tracing the slots of a metal grille"
+    },
+    "quoteMethod": "Upload a design file for an instant online quote.",
+    "leadTimeBucket": "1–3 days"
+  },
+  {
+    "name": "Ardel Engineering",
+    "slug": "ardel-engineering",
+    "locations": [
+      {
+        "city": "Minneapolis",
+        "state": "MN"
+      }
+    ],
+    "website": "https://ardelengineering.com",
+    "source": "https://www.thomasnet.com/company/ardel-engineering-manufacturing-co-inc-1160113/profile",
+    "description": "CNC prototypes and production parts with Swiss turning, milling, and wire EDM.",
+    "processes": [
+      "3-axis milling",
+      "CNC turning",
+      "Swiss machining",
+      "Wire EDM"
+    ],
+    "materials": [
+      "Aluminum",
+      "Stainless Steel",
+      "Carbon / Alloy Steel",
+      "Brass",
+      "Copper",
+      "Bronze",
+      "Nickel Alloys / Inconel",
+      "Plastics"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ITAR Registered"
+    ],
+    "industries": [
+      "Aerospace",
+      "Defense",
+      "Medical",
+      "Automotive",
+      "Industrial"
+    ],
+    "orderSizes": [
+      "Low Volume",
+      "High volume"
+    ],
+    "prototypeFriendly": true,
+    "instantQuote": false,
+    "specifications": {},
+    "certificationNote": "The source lists ISO 9001 and ITAR registration.",
+    "image": {
+      "file": "ardel-engineering-v2.webp",
+      "alt": "Illustration: a CNC mill cutting a curved pocket surrounded by metal shavings"
+    },
+    "quoteMethod": "Request a quote through the company website."
+  },
+  {
+    "name": "McCormick Industries",
+    "slug": "mccormick-industries",
+    "locations": [
+      {
+        "city": "Appleton",
+        "state": "WI"
+      }
+    ],
+    "website": "https://mccormickind.com",
+    "source": "https://mccormickind.com/precision-cnc-machining-services/aerospace-machining-services/",
+    "description": "Swiss turning and milling for precision aerospace components.",
+    "processes": [
+      "3-axis milling",
+      "CNC turning",
+      "Swiss machining"
+    ],
+    "materials": [
+      "Aluminum",
+      "Stainless Steel",
+      "Carbon / Alloy Steel",
+      "Titanium",
+      "Brass",
+      "Copper",
+      "Bronze",
+      "Exotic Alloys",
+      "Plastics"
+    ],
+    "certifications": [
+      "ISO 9001"
+    ],
+    "industries": [
+      "Aerospace",
+      "Defense"
+    ],
+    "orderSizes": [
+      "Low Volume",
+      "High volume"
+    ],
+    "prototypeFriendly": false,
+    "instantQuote": false,
+    "specifications": {
+      "Published tolerance": "+/-0.0001 in",
+      "Part size": "Swiss to 1.25 in dia; turning to 18 in long x 1.625 in dia"
+    },
+    "image": {
+      "file": "mccormick-industries-v2.webp",
+      "alt": "Illustration: a cutting tool threading a slender stainless steel connector"
+    },
+    "quoteMethod": "Request a quote through the company website."
+  },
+  {
+    "name": "Swissturn/USA",
+    "slug": "swissturn-usa",
+    "locations": [
+      {
+        "city": "Oxford",
+        "state": "MA"
+      }
+    ],
+    "website": "https://www.swissturn.com",
+    "source": "https://www.swissturn.com",
+    "description": "CNC Swiss screw machining for components from 0.030 to 1.75 inches in diameter.",
+    "processes": [
+      "CNC turning",
+      "Swiss machining",
+      "Grinding"
+    ],
+    "materials": [
+      "Aluminum",
+      "Stainless Steel",
+      "Carbon / Alloy Steel",
+      "Brass",
+      "Copper",
+      "Bronze",
+      "Nickel Alloys / Inconel",
+      "Plastics"
+    ],
+    "certifications": [
+      "ISO 9001"
+    ],
+    "industries": [
+      "Defense",
+      "Medical",
+      "Industrial",
+      "Optics"
+    ],
+    "orderSizes": [
+      "Low Volume",
+      "High volume"
+    ],
+    "prototypeFriendly": false,
+    "instantQuote": false,
+    "specifications": {
+      "Part size": "0.030-1.75 in dia"
+    },
+    "image": {
+      "file": "swissturn-usa-v2.webp",
+      "alt": "Illustration: a steel shaft passing between centerless grinding wheels"
+    },
+    "quoteMethod": "Request a quote through the company website."
+  },
+  {
+    "name": "E.J. Basler",
+    "slug": "ej-basler",
+    "locations": [
+      {
+        "city": "Schiller Park",
+        "state": "IL"
+      }
+    ],
+    "website": "https://www.ejbasler.com",
+    "source": "https://www.ejbasler.com/industries/defense/",
+    "description": "Swiss, Hydromat, and multi-spindle turning from prototype to high-volume production.",
+    "processes": [
+      "CNC turning",
+      "Swiss machining",
+      "Multi-spindle",
+      "Grinding"
+    ],
+    "materials": [
+      "Aluminum",
+      "Stainless Steel",
+      "Carbon / Alloy Steel",
+      "Brass",
+      "Copper",
+      "Plastics"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "ITAR Registered"
+    ],
+    "industries": [
+      "Aerospace",
+      "Defense",
+      "Medical",
+      "Automotive",
+      "Industrial"
+    ],
+    "orderSizes": [
+      "Low Volume",
+      "High volume"
+    ],
+    "prototypeFriendly": true,
+    "instantQuote": false,
+    "specifications": {
+      "Published tolerance": "+/-0.0005 in (Swiss, typical)"
+    },
+    "image": {
+      "file": "ej-basler-v2.webp",
+      "alt": "Illustration: an automated gripper transferring a turned metal component"
+    },
+    "quoteMethod": "Request a quote through the company website.",
+    "partTypes": [
+      "Shafts",
+      "Pins",
+      "Studs",
+      "Bushings",
+      "Spacers",
+      "Fittings",
+      "Drivetrain parts"
+    ]
+  },
+  {
+    "name": "XACT Wire EDM",
+    "slug": "xact-wire-edm",
+    "locations": [
+      {
+        "city": "Waukesha",
+        "state": "WI"
+      }
+    ],
+    "website": "https://www.xactedm.com",
+    "source": "https://www.xactedm.com",
+    "description": "Wire EDM for thick workpieces, steep tapers, and small holes.",
+    "processes": [
+      "Wire EDM"
+    ],
+    "materials": [],
+    "certifications": [
+      "ISO 9001"
+    ],
+    "industries": [
+      "Aerospace",
+      "Medical",
+      "Industrial"
+    ],
+    "orderSizes": [],
+    "prototypeFriendly": false,
+    "instantQuote": false,
+    "specifications": {
+      "Part size": "Workpiece thickness to 16.0 in; taper to 30 deg; small holes 0.012-0.126 in"
+    },
+    "image": {
+      "alt": "Illustration: a wire EDM machine cutting a contour into a steel die"
+    },
+    "quoteMethod": "Request a quote through the company website."
+  },
+  {
+    "name": "Baker Industries",
+    "slug": "baker-industries",
+    "locations": [
+      {
+        "city": "Macomb",
+        "state": "MI"
+      }
+    ],
+    "website": "https://www.bakerindustriesinc.com",
+    "source": "https://www.bakerindustriesinc.com",
+    "description": "Large-format 5-axis machining for tooling and flight hardware.",
+    "processes": [
+      "3-axis milling",
+      "5-axis milling",
+      "Welding",
+      "Surface finishing"
+    ],
+    "materials": [
+      "Aluminum",
+      "Stainless Steel",
+      "Carbon / Alloy Steel",
+      "Titanium",
+      "Nickel Alloys / Inconel",
+      "Exotic Alloys"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "AS9100",
+      "ITAR Registered",
+      "Nadcap"
+    ],
+    "industries": [
+      "Aerospace",
+      "Defense",
+      "Automotive",
+      "Industrial",
+      "Energy / Oil & Gas"
+    ],
+    "orderSizes": [
+      "Low Volume",
+      "High volume"
+    ],
+    "prototypeFriendly": true,
+    "instantQuote": false,
+    "specifications": {
+      "Published tolerance": "+/-0.001 in general (checklist page)",
+      "Part size": "Parts from a few inches to 100+ ft long (campus machines)"
+    },
+    "certificationNote": "Nadcap applies to measurement and inspection (AC7130).",
+    "image": {
+      "file": "baker-industries-v2.webp",
+      "alt": "Illustration: a gantry mill machining a large tooling die"
+    },
+    "quoteMethod": "Request a quote through the company website.",
+    "partTypes": [
+      "Tooling",
+      "Flight hardware",
+      "Structural components"
+    ]
+  },
+  {
+    "name": "Mears Machine",
+    "slug": "mears-machine",
+    "locations": [
+      {
+        "city": "Avon",
+        "state": "IN"
+      }
+    ],
+    "website": "https://www.mearsmachine.com",
+    "source": "https://www.mearsmachine.com",
+    "description": "CNC machining and large-format metal additive manufacturing for turbine and defense components.",
+    "processes": [
+      "3-axis milling",
+      "CNC turning",
+      "Laser cutting",
+      "Waterjet cutting",
+      "Grinding",
+      "Welding"
+    ],
+    "materials": [],
+    "certifications": [
+      "ISO 9001",
+      "AS9100",
+      "ISO 13485",
+      "ITAR Registered",
+      "Nadcap"
+    ],
+    "industries": [
+      "Aerospace",
+      "Defense",
+      "Energy / Oil & Gas"
+    ],
+    "orderSizes": [
+      "High volume"
+    ],
+    "prototypeFriendly": false,
+    "instantQuote": false,
+    "specifications": {
+      "Part size": "Components 0.040 in to 80 in diameter"
+    },
+    "certificationNote": "ISO 13485 is listed by Velo3D. Confirm certification scope for your project.",
+    "image": {
+      "alt": "Illustration: a machined turbine impeller with curved blades"
+    },
+    "quoteMethod": "Request a quote through the company website.",
+    "partTypes": [
+      "Gas turbine components",
+      "Casings",
+      "Structural components"
+    ]
+  },
+  {
+    "name": "Visser Precision",
+    "slug": "visser-precision",
+    "locations": [
+      {
+        "city": "Denver",
+        "state": "CO"
+      }
+    ],
+    "website": "https://www.visserprecision.com",
+    "source": "https://www.idga.org/events-advancedmanufacturing/sponsors/visser-precision",
+    "description": "Multi-axis CNC machining, Swiss turning, and metal additive manufacturing.",
+    "processes": [
+      "5-axis milling",
+      "CNC turning",
+      "Swiss machining",
+      "Bending and forming",
+      "Waterjet cutting",
+      "Wire EDM",
+      "Welding"
+    ],
+    "materials": [
+      "Aluminum",
+      "Stainless Steel",
+      "Carbon / Alloy Steel",
+      "Titanium",
+      "Nickel Alloys / Inconel",
+      "Exotic Alloys"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "AS9100",
+      "ITAR Registered"
+    ],
+    "industries": [
+      "Aerospace",
+      "Defense",
+      "Automotive",
+      "Industrial"
+    ],
+    "orderSizes": [],
+    "prototypeFriendly": false,
+    "instantQuote": false,
+    "specifications": {},
+    "image": {
+      "file": "visser-precision-v2.webp",
+      "alt": "Illustration: a milling cutter machining the curved edge of an airfoil"
+    },
+    "quoteMethod": "Request a quote through the company website."
+  },
+  {
+    "name": "Keselowski Advanced Manufacturing (KAM)",
+    "slug": "kam",
+    "locations": [
+      {
+        "city": "Statesville",
+        "state": "NC"
+      }
+    ],
+    "website": "https://www.kam.com",
+    "source": "https://www.kam.com",
+    "description": "Metal additive manufacturing with 5-axis and mill-turn finishing for printed parts.",
+    "processes": [
+      "5-axis milling",
+      "Mill-turn"
+    ],
+    "materials": [
+      "Aluminum",
+      "Stainless Steel",
+      "Titanium",
+      "Nickel Alloys / Inconel",
+      "Exotic Alloys"
+    ],
+    "certifications": [
+      "ISO 9001",
+      "AS9100",
+      "ITAR Registered",
+      "Nadcap"
+    ],
+    "industries": [
+      "Aerospace",
+      "Defense",
+      "Automotive",
+      "Energy / Oil & Gas"
+    ],
+    "orderSizes": [
+      "Low Volume",
+      "High volume"
+    ],
+    "prototypeFriendly": true,
+    "instantQuote": false,
+    "specifications": {},
+    "certificationNote": "Nadcap applies to additive manufacturing.",
+    "image": {
+      "file": "kam-v3.webp",
+      "alt": "Illustration: a CNC tool finish-machining a port on a 3D-printed titanium manifold"
+    },
+    "quoteMethod": "Request a quote through the company website.",
+    "partTypes": [
+      "Turbomachinery components",
+      "Heat-transfer parts"
+    ]
+  }
+]

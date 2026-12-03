@@ -43,3 +43,5 @@ next-env.d.ts
 # Virtual event operation lock and atomic writes
 /data/virtual-events/.scan.lock
 /data/virtual-events/*.tmp
+
+/.black-scarab-pilot/
