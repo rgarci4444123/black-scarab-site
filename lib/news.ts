@@ -39,6 +39,113 @@ export type NewsUpdate = {
 export const newsUpdates: NewsUpdate[] = [
 {
   "taxonomy": {
+    "primaryIndustry": "hospitality-services",
+    "relevantIndustries": [
+      "healthcare-life-sciences",
+      "retail"
+    ],
+    "technologies": [
+      "autonomous-mobile-robots",
+      "robot-software"
+    ],
+    "applications": [
+      "autonomous-delivery"
+    ]
+  },
+  "slug": "mitsubishi-service-robot-elevator-access",
+  "title": "Mitsubishi gives delivery robots a way to call elevators",
+  "summary": "Mitsubishi Electric Building Solutions plans to start selling a system that lets delivery robots call elevators and choose a floor. It will launch in Malaysia, Singapore, Thailand and Taiwan in April 2027.",
+  "category": "Service Robotics",
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "readingTime": "3 min read",
+  "image": "/images/news/mitsubishi-service-robot-elevator-access.png",
+  "imageAlt": "Architectural cutaway of a small service robot crossing into an elevator midway up a building.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "keyPoints": [
+    "The service is set to launch in Malaysia, Singapore, Thailand and Taiwan in April 2027.",
+    "A KEENON delivery robot started using the existing elevators at an office in Kuala Lumpur in September.",
+    "With permission, robots can also pass through locked doors and security gates."
+  ],
+  "sections": [
+    {
+      "heading": "A robot takes the elevator",
+      "paragraphs": [
+        "The setup at Menara Chin Hin, an office building in Kuala Lumpur, started working in September. Mitsubishi Elevator Malaysia worked with DSC Malaysia and the building’s owner, Chin Hin Group Property. The robot was made by KEENON.",
+        "The robot asks the elevator for a ride and tells it which floor it needs. It gets out on that floor and finishes the delivery. The building kept its existing elevators and added a way for them to talk to the robot."
+      ]
+    },
+    {
+      "heading": "Doors and security gates",
+      "paragraphs": [
+        "The system can also let robots through locked doors and security gates when they have permission. Screens can tell people when a robot is getting on or off the elevator.",
+        "A building needs a Mitsubishi device called the One Beat Unit to use the service. It lets the robot and the building’s equipment send messages to each other. The price depends on the building and what it needs."
+      ]
+    },
+    {
+      "heading": "Why Mitsubishi is starting in Southeast Asia",
+      "paragraphs": [
+        "Mitsubishi Electric Building Solutions had already tested this idea in Japan. In November 2025, it started a trial in a building with 50 apartments in Fukuoka. The team connected a robot called Kachaka Pro, made by Preferred Robotics, to the elevator to test moving packages and carts between the lobby and apartment doors.",
+        "In a May presentation for investors, Mitsubishi Electric said it wants to bring building technology developed in Japan to Southeast Asia, where it already has an elevator business. The company reported about 1.2 million elevators and escalators under maintenance contracts around the world in its 2026 fiscal year. Its goal is 1.5 million by fiscal 2031. That network could help it offer robot access to customers it already serves.",
+        "Mitsubishi Electric wants to use what it learns from working with machines to build better AI tools. Selling this service in four markets could show it which parts of the setup work across different buildings and robot brands. If more of the setup can be reused, getting robots to work with the machines already in a building could become easier.",
+        "Mitsubishi Electric is also working on getting robots and machines to work together in factories. In October, it announced a system that uses physical AI to coordinate a humanoid robot and a machine tool. The robot is meant to help with jobs like setting up the machine and moving finished parts."
+      ]
+    },
+    {
+      "heading": "What Mitsubishi plans next",
+      "paragraphs": [
+        "Mitsubishi plans to offer the system to offices, hotels, hospitals and apartment buildings. It wants to connect robots from different companies, including robots that make deliveries and robots that clean.",
+        "In Singapore, a standard explains how robots, elevators and automatic doors should talk to each other during emergencies like fires and power cuts.",
+        "Mitsubishi plans to let building staff check on the robots from the same software they use to manage the building. It aims to add that feature during its 2027 fiscal year."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Mitsubishi Electric Building Solutions announcement",
+      "url": "https://www.mebs.co.jp/press/261203.html"
+    },
+    {
+      "label": "The Edge Malaysia on the Kuala Lumpur installation",
+      "url": "https://theedgemalaysia.com/node/828466"
+    },
+    {
+      "label": "SoyaCincau on how the delivery robot uses the elevator",
+      "url": "https://soyacincau.com/2026/12/04/chin-hin-group-property-keenon-robot-elevator-obu-kl/"
+    },
+    {
+      "label": "Singapore’s standard for robots, elevators and automatic doors",
+      "url": "https://www.singaporestandardseshop.sg/Product/SSPdtDetail/4bc72ff7-951f-4a5e-b85f-edafe36a8a3d"
+    },
+    {
+      "label": "Mitsubishi Electric Building Solutions on the Fukuoka apartment trial",
+      "url": "https://www.mebs.co.jp/press/251210.html"
+    },
+    {
+      "label": "Mitsubishi Electric May investor presentation on building solutions",
+      "url": "https://www.mitsubishielectric.com/en/pr/2026/pdf/0529_co4.pdf#page=8"
+    },
+    {
+      "label": "Mitsubishi Electric 2026 Integrated Report on elevator maintenance contracts",
+      "url": "https://www.mitsubishielectric.com/investors/library/integrated-report/pdf/2026/integrated-report2026-en.pdf#page=41"
+    },
+    {
+      "label": "Mitsubishi Electric announcement of its humanoid and machine tool system",
+      "url": "https://www.mitsubishielectric.com/en/pr/2026/1021_rd/"
+    },
+    {
+      "label": "Mitsubishi Electric May 2026 corporate strategy",
+      "url": "https://www.mitsubishielectric.com/en/pr/2026/pdf/0529_co1.pdf#page=12"
+    }
+  ],
+  "publishedAt": "2026-12-04T12:27:52-05:00",
+  "publishedDate": "2026-12-04",
+  "publishedLabel": "December 4, 2026"
+},
+{
+  "taxonomy": {
     "primaryIndustry": "cross-industry",
     "relevantIndustries": [
       "manufacturing",
