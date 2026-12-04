@@ -375,6 +375,23 @@ export const physicalAiEvents: PhysicalAiEvent[] = [
     tier: "Industry signal",
   },
   {
+    name: "AUTONOMOUS: The Future of Robotics & Physical AI",
+    shortName: "AUTONOMOUS 2027",
+    startDate: "2027-04-13",
+    endDate: "2027-04-14",
+    dateLabel: "April 13 to 14",
+    month: "April 2027",
+    monthKey: "april-2027",
+    city: "San Francisco",
+    country: "United States",
+    venue: "Pier 27",
+    url: "https://autonomousfuture.co/",
+    focus: "Robotics and physical AI",
+    summary:
+      "Frontier Media’s conference at Pier 27 covers humanoids, robot foundation models, autonomous vehicles, drones, and the move from pilots to fleet deployments.",
+    tier: "Anchor",
+  },
+  {
     name: "ProMat",
     shortName: "ProMat 2027",
     startDate: "2027-04-19",
