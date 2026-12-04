@@ -40,6 +40,159 @@ export const newsUpdates: NewsUpdate[] = [
 {
   "taxonomy": {
     "primaryIndustry": "cross-industry",
+    "relevantIndustries": [
+      "manufacturing",
+      "warehousing-logistics"
+    ],
+    "technologies": [
+      "machine-vision",
+      "sensors",
+      "autonomous-mobile-robots",
+      "industrial-robotics"
+    ],
+    "applications": [
+      "inspection",
+      "mapping",
+      "material-handling"
+    ]
+  },
+  "slug": "cognex-completes-500-million-realsense-acquisition",
+  "title": "Cognex closes its $500 million RealSense acquisition",
+  "summary": "Cognex gains depth cameras and software for mobile robots and robotic arms. The two businesses plan to keep their sales and support channels separate through 2027.",
+  "category": "Sensors & Perception",
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "readingTime": "5 min read",
+  "image": "/images/news/cognex-completes-500-million-realsense-acquisition.png",
+  "imageAlt": "Two glass lenses beside a sphere, a prism and a stepped block rendered in translucent layers.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "keyPoints": [
+    "Cognex closed the purchase on December 1 for approximately $500 million, subject to customary adjustments, using cash and investments it already held.",
+    "Cognex projected $80 million to $90 million in 2026 revenue for RealSense when it announced the agreement in September.",
+    "RealSense’s facial authentication business separated ahead of the deal and now operates as RealSenseID."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Cognex has completed its acquisition of RealSense, bringing a supplier of robot depth cameras into one of the largest names in industrial machine vision. The deal closed December 1 and was disclosed December 2 in a securities filing. Cognex announced the agreement in September, about fourteen months after RealSense spun out of Intel.",
+        "For a warehouse, the connection is easy to picture. One camera reads a barcode as a parcel passes a fixed point. Another helps a mobile robot see how much room it has to pass a pallet left in the aisle. Both jobs depend on reliable vision, and they give Cognex two ways to sell into the same operation."
+      ]
+    },
+    {
+      "heading": "What the depth camera adds",
+      "paragraphs": [
+        "An inspection camera can work with a known distance, controlled lighting and a part presented in a predictable position. A robot often sees the same object from several positions as it moves. For an arm reaching into a bin, the location of a visible edge matters because the gripper needs room to approach it. For a mobile robot, distance to a pallet or a shelf matters because it affects where the machine can move.",
+        "A stereo depth camera estimates that distance by comparing two views taken a short distance apart. A nearby point shifts more between the views than a distant one. The camera’s processor uses those shifts to estimate distances across the scene and produces a depth image. Software on the robot can then combine that information with other sensor inputs for tasks such as mapping a route or selecting a grasp.",
+        "The work varies enough to justify different hardware. RealSense’s D450 family uses wider spacing between its two cameras to support depth sensing at longer distances. The D555 can receive power and carry data over a single Ethernet cable, which makes it useful in networked installations. RealSense also offers the D585 Pro, designed for demanding work that includes sensing close to a robot arm, and sells modules and processors that equipment makers can build into their own machines.",
+        "A depth image has limits. A plain wall gives the cameras fewer visual features to match. Some models project an infrared pattern to give the two views more detail to compare. What a robot does in those conditions depends on the rest of its sensing and control system. The value of the camera comes from delivering measurements that the rest of the machine can use consistently in its intended setting."
+      ]
+    },
+    {
+      "heading": "What the price buys",
+      "paragraphs": [
+        "When Cognex announced the agreement in September, it projected that RealSense would generate $80 million to $90 million in 2026 revenue, more than 50% above the prior year. The roughly $500 million price amounts to about 5.9 times the $85 million midpoint of that forecast. Cognex also outlined an employee retention package separately from the purchase price, with $56.5 million in targeted cash incentives over three years and approximately $50 million in planned restricted stock units.",
+        "Cognex estimated the robotic perception market at $600 million when it announced the deal and projected that it could reach roughly $1.6 billion by 2030. That is management’s estimate for the market it sees around this purchase. Its growth will depend in part on how many projects progress from prototypes and small deployments to repeat orders for production machines.",
+        "The business changing hands is narrower than the one that left Intel in July 2025 with a $50 million Series A. The deal excluded the facial authentication operation. That business says it now operates independently as RealSenseID and inherited the intellectual property for its products."
+      ]
+    },
+    {
+      "heading": "Why the developer tools matter",
+      "paragraphs": [
+        "The companies’ chief executives put the RealSense ecosystem at an estimated 20,000 developers and said it had sold more than one million cameras over the course of the business. RealSense provides an open source software development kit and a ROS 2 integration, giving robot developers familiar ways to bring camera data into their software.",
+        "The supplier’s case study on ANYbotics shows what that integration looks like. Its ANYmal inspection robot combines readings from six RealSense modules to build an elevation map, which the robot uses to negotiate terrain such as stairs.",
+        "A camera may stay with a robot for years once a design goes into production. Changing it can mean revising mounts, power and data connections, calibration, or the code that handles missing measurements. Engineers then have to test the revised machine under the conditions its customers actually encounter. That work makes the camera, software and support relationship commercially important alongside the sensor itself.",
+        "Robot makers also have alternatives. Orbbec sells its Gemini stereo cameras with its own development kit, Stereolabs pairs its ZED X cameras with software that can also estimate where the camera is moving, and Luxonis uses a processor inside its OAK cameras to compute depth. The overlap gives camera suppliers a reason to compete on how much work they can take off the robot developer’s plate, from processing depth on the device to maintaining the software that delivers it.",
+        "Cognex reports more than 30,000 customers and locations in over 30 countries. In time, that network could put RealSense in front of factory and logistics customers that already buy inspection tools from Cognex. Selling components also gives Cognex a way to participate across mobile robots, arms and humanoids while those platforms develop at different speeds."
+      ]
+    },
+    {
+      "heading": "What changes for customers in 2027",
+      "paragraphs": [
+        "In a joint letter, Cognex CEO Matt Moschner and RealSense CEO Nadav Orbach said the two businesses would operate separately through 2027. They said customers would continue using their existing teams, channels, products and support while the companies align internal systems and policies.",
+        "The agreement gives Cognex a product line and a developer community it would have taken time to build. The first test is whether RealSense keeps winning places in new robot designs while its existing customers move from development to larger production orders. Cognex’s reporting on RealSense’s contribution, and any products or sales programs the companies develop together, will show how much the combination adds."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cognex SEC filing confirming the December 1 close",
+      "url": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000092/cgnx-20261201.htm"
+    },
+    {
+      "label": "Cognex closing announcement",
+      "url": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000092/a12126-8kxexhibit991.htm"
+    },
+    {
+      "label": "Cognex September acquisition announcement",
+      "url": "https://investor.cognex.com/news/news-details/2026/Cognex-to-Acquire-RealSense-Expanding-Machine-Vision-Leadership-into-High-Growth-Robotic-Perception-Market/default.aspx"
+    },
+    {
+      "label": "Cognex and RealSense joint customer letter",
+      "url": "https://www.realsenseai.com/news-insights/news/a-letter-from-the-ceos-of-cognex-and-realsense/"
+    },
+    {
+      "label": "RealSense stereo depth camera portfolio",
+      "url": "https://www.realsenseai.com/products/?product_filter=stereo-depth-cameras"
+    },
+    {
+      "label": "RealSense D585 Pro and developer software announcement",
+      "url": "https://www.realsenseai.com/press-release/at-automate-2026-realsense-unveils-the-d585-pro-and-perception-studio/"
+    },
+    {
+      "label": "RealSense technical paper on stereo depth and infrared projection",
+      "url": "https://dev.realsenseai.com/download/41976/"
+    },
+    {
+      "label": "RealSense case study on depth sensing in the ANYmal inspection robot",
+      "url": "https://www.realsenseai.com/case-studies/realsense-helps-autonomous-mobile-robots-map-facilities-avoid-obstacles-climb-stairs-and-navigate-to-dynamic-docking-stations/"
+    },
+    {
+      "label": "RealSense software development kit",
+      "url": "https://github.com/realsenseai/librealsense"
+    },
+    {
+      "label": "RealSense ROS 2 camera integration",
+      "url": "https://github.com/realsenseai/realsense-ros"
+    },
+    {
+      "label": "RealSenseID announcement of its independent launch",
+      "url": "https://www.businesswire.com/news/home/20261202332727/en/RealSenseID-Launches-as-Independent-Company-With-up-to-%2419-Million-in-Funding"
+    },
+    {
+      "label": "RealSense announcement of its Intel spinout and Series A",
+      "url": "https://www.realsenseai.com/news-insights/news/realsense-completes-spin-out-from-intel-raises-50-million-to-accelerate-ai-powered-vision-for-robotics-and-biometrics/"
+    },
+    {
+      "label": "Reuters reporting on the Intel spinout",
+      "url": "https://www.investing.com/news/stock-market-news/realsense-spins-out-from-intel-secures-50-million-to-drive-ai-vision-in-robotics-4131607"
+    },
+    {
+      "label": "RobotsBeat reporting on the close and operating plans",
+      "url": "https://robotsbeat.com/cognex-realsense-500m-acquisition-robot-vision-completed/"
+    },
+    {
+      "label": "Orbbec Gemini 335 stereo camera and development kit",
+      "url": "https://www.orbbec.com/products/stereo-vision-camera/gemini-335/"
+    },
+    {
+      "label": "Stereolabs ZED X stereo camera and software",
+      "url": "https://www.stereolabs.com/store/products/zed-x-stereo-camera"
+    },
+    {
+      "label": "Luxonis DepthAI documentation on stereo perception",
+      "url": "https://docs.luxonis.com/hardware/platform/features/depth"
+    }
+  ],
+  "publishedAt": "2026-12-04T10:12:12-05:00",
+  "publishedDate": "2026-12-04",
+  "publishedLabel": "December 4, 2026"
+},
+{
+  "taxonomy": {
+    "primaryIndustry": "cross-industry",
     "relevantIndustries": [],
     "technologies": [
       "robotics",
