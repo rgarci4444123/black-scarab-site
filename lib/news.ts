@@ -39,6 +39,104 @@ export type NewsUpdate = {
 export const newsUpdates: NewsUpdate[] = [
 {
   "taxonomy": {
+    "primaryIndustry": "construction",
+    "relevantIndustries": [
+      "energy-utilities"
+    ],
+    "technologies": [
+      "robotics",
+      "teleoperation",
+      "robot-software"
+    ],
+    "applications": [
+      "fleet-coordination",
+      "mapping"
+    ]
+  },
+  "slug": "terrafirma-robotic-earthworks-series-b",
+  "title": "TerraFirma raises $290 million to put more robot crews to work",
+  "summary": "Felicis led the round at a $2.9 billion valuation. The Austin company uses heavy machines and remote operators to get land ready for schools, homes and power projects.",
+  "category": "Capital",
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "readingTime": "4 min read",
+  "image": "/images/news/terrafirma-robotic-earthworks-series-b.png",
+  "imageAlt": "Overhead illustration of a yellow excavator shaping a red dirt bank beside a strip of cleared ground.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "keyPoints": [
+    "TerraFirma announced a $290 million Series B on December 1. Felicis led the round, which valued the company at $2.9 billion.",
+    "The company says its fleet has grown to 80 machines. A remote operator can watch over three or four at a time and take the controls when needed.",
+    "TerraFirma says it expects more than $90 million in revenue from construction work in 2026. It plans to add equipment and take on bigger jobs."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "TerraFirma raised $290 million in a funding round announced December 1. Felicis led the investment, which put a value of $2.9 billion on the company. It is TerraFirma’s second major funding round this year, following a $100 million round led by Kleiner Perkins in July. TerraFirma says it has now raised about $405 million in all.",
+        "TerraFirma starts with a job that comes before most of what people picture when they think of construction. Before crews can build a school or set up a power station, they have to get the ground ready. That can mean cutting into a slope, hauling the dirt to a low spot and pressing it down until it is firm. Builders call that work earthworks."
+      ]
+    },
+    {
+      "heading": "How the machines and people work together",
+      "paragraphs": [
+        "TerraFirma adds sensors, computers and software to regular construction machines such as excavators and bulldozers. Its software plans the order of the work and checks the height of the ground using lidar, a tool that measures distance with pulses of light. That helps the crew see where it still needs to remove soil or add more.",
+        "Leveling the ground can also mean giving it a slight slope so rain runs away from a building. The crew needs to know what the ground should look like when the job is done. TerraFirma says its planning software can turn a drawing into a model of the site and estimate how much soil needs to move before crews start digging.",
+        "The machines can do some repeat tasks on their own, like digging or pressing soil down. People TerraFirma calls robot pilots watch the machines from a control room in Texas. The company says a pilot can supervise three or four machines at once. If a machine runs into a problem it cannot handle, the pilot can take over from the control room.",
+        "Think of a crew leveling a site. It can have a machine press down one stretch of soil while an operator checks on work elsewhere. If two machines need help at the same time, the operator’s attention becomes the limit. How often that happens matters as much as how many machines the operator can watch."
+      ]
+    },
+    {
+      "heading": "Customers pay for the site work",
+      "paragraphs": [
+        "TerraFirma takes the construction contract for the earthworks. It brings its own crew, equipment and software, and it is responsible for getting its part of the job done. The builder pays for a site ready for the next crew. TerraFirma lists work on the building pads at Andrews Elementary School in North Austin and foundations at the Kohlenberg Power Substation as examples of work it has done.",
+        "Doing the work itself gives TerraFirma a way to see where time goes. An excavator might be ready to dig while the trucks that carry away the dirt are still on their way back. In that case, digging faster buys little. A better truck schedule could make a bigger difference. Because TerraFirma runs the crew, it can change both the plan and the software.",
+        "Running the work also means the company has to keep machines in good shape and crews available. TerraFirma says its remote setup makes it easier to staff night shifts where sites allow them. More hours can help a project finish sooner if the rest of the work can keep up.",
+        "That matters because site work has a place in a much longer schedule. If a building pad is ready early, the foundation crew can start sooner when its people and supplies are ready. If that crew is still weeks away, extra shifts could finish the earthworks faster without moving the building’s opening date."
+      ]
+    },
+    {
+      "heading": "What the money will pay for",
+      "paragraphs": [
+        "TerraFirma says it had 80 machines by the time of the announcement and that its staff grew from 53 in June to 166 in November. It expects to bring in more than $90 million from earthworks in 2026. Winning larger jobs would give the company more work for those machines, and each job would also put more of its crew and equipment on the same schedule.",
+        "TerraFirma plans to use the new money to expand the fleet and take on larger jobs. Felicis says the next machines TerraFirma plans to add include haul trucks and scrapers, which cut into the ground and carry soil away. Having those machines in the same system could help TerraFirma plan where the soil goes and when each crew needs it.",
+        "The next test is how well the larger fleet works across different sites. The numbers to watch are how much earth a crew can move in a shift, how often pilots have to take over and whether jobs finish on schedule. Together, those measures would show whether TerraFirma can get more work done as it adds machines."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "TerraFirma’s Series B announcement via Business Wire",
+      "url": "https://www.businesswire.com/news/home/20261201217174/en/TerraFirma-Raises-%24290-Million-Series-B-Led-by-Felicis-to-Grow-Its-Robotic-Construction-Operations"
+    },
+    {
+      "label": "Felicis on why it led the financing",
+      "url": "https://www.felicis.com/blog/breaking-ground-terrafirma-series-b-investment"
+    },
+    {
+      "label": "TerraFirma’s operating model and project examples",
+      "url": "https://terrafirma.inc/"
+    },
+    {
+      "label": "Wilson Sonsini’s transaction announcement",
+      "url": "https://www.wsgr.com/en/insights/wilson-sonsini-advises-terrafirma-on-dollar290-million-series-b-at-a-dollar29-billion-valuation.html"
+    },
+    {
+      "label": "Forbes reporting and interview with CEO Noah Schochet",
+      "url": "https://www.forbes.com/sites/annatong/2026/12/01/this-startup-turning-gamers-into-bulldozer-operators-raised-290-million/"
+    },
+    {
+      "label": "SiliconANGLE’s coverage of the round",
+      "url": "https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/"
+    }
+  ],
+  "publishedAt": "2026-12-04T20:16:09-05:00",
+  "publishedDate": "2026-12-04",
+  "publishedLabel": "December 4, 2026"
+},
+{
+  "taxonomy": {
     "primaryIndustry": "hospitality-services",
     "relevantIndustries": [
       "healthcare-life-sciences",
