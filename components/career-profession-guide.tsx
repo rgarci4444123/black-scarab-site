@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
+import { CareerTalentCta } from './career-talent-cta';
 import type { CareerFamily, CareerGuideBlock, CareerGuideContent, CareerGuideSection } from '@/lib/career-paths/types';
 
 import {CareerOverview,CareerGuideNavigation,CareerSkillMentions,CareerCompensationTable,CareerResearchNotes,CareerWorkflow,CareerDiagnosticMap,CareerTimingBudget,CareerControlResponse,CareerStateSequence,CareerYieldComparison,CareerPlanningClearance,CareerRequirementsMatrix,CareerMissionOutcomes,CareerMeasurementComparison,CareerLoopClosure,CareerMessageHistory,CareerFaultTree} from './career-guide-elements';
@@ -45,7 +46,11 @@ function GuideSection({section}:{section:CareerGuideSection}) {
 export function CareerProfessionGuide({guide,family,occupationTitle}:{guide:CareerGuideContent;family:CareerFamily;occupationTitle:string}) {
   return <div id="main-content" className="career-section guide-main profession-guide">
     <nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/career-paths">Career Paths</Link><span aria-hidden="true">/</span><Link href={`/career-paths/${family.slug}`}>{family.name}</Link><span aria-hidden="true">/</span><span aria-current="page">{occupationTitle}</span></nav>
-    <header id="the-role" className="profession-guide-header"><h1>{guide.title}</h1><p className="profession-guide-deck">{guide.deck||guide.description}</p></header>
+    <header id="the-role" className="profession-guide-header">
+      <h1>{guide.title}</h1>
+      <p className="profession-guide-deck">{guide.deck||guide.description}</p>
+      <CareerTalentCta />
+    </header>
     <article className="profession-guide-body">
       {guide.overview?.length?<CareerOverview items={guide.overview}/>:null}
       {guide.illustration?<figure className="profession-guide-illustration"><Image src={guide.illustration.src} alt={guide.illustration.alt} width={guide.illustration.width} height={guide.illustration.height} sizes="(max-width: 834px) calc(100vw - 74px), 760px"/></figure>:null}
