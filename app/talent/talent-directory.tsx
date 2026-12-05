@@ -1,5 +1,6 @@
 "use client";
 
+import { track } from "@vercel/analytics/react";
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
@@ -80,6 +81,14 @@ export default function TalentDirectory({ profiles }: { profiles: TalentProfile[
   });
   const hasFilters = Boolean(query || specialty || availability);
 
+  function openProfile(profile: TalentProfile) {
+    setActiveProfile(profile);
+    track("Talent Profile Click", {
+      profile_id: profile.id,
+      profile_name: profile.name,
+    });
+  }
+
   function clearFilters() {
     setQuery("");
     setSpecialty("");
@@ -117,7 +126,7 @@ export default function TalentDirectory({ profiles }: { profiles: TalentProfile[
       {filtered.length > 0 ? (
         <div className={styles.grid}>
           {filtered.map((profile) => (
-            <ProfileCard key={profile.id} profile={profile} onOpen={() => setActiveProfile(profile)} />
+            <ProfileCard key={profile.id} profile={profile} onOpen={() => openProfile(profile)} />
           ))}
         </div>
       ) : (
