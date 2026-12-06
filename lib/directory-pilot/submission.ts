@@ -2,9 +2,9 @@ import sharp from "sharp";
 import { resumeSizeLimit } from "./attachments";
 import { deliverReviewEmail } from "./email";
 import { findApprovedTalent } from "./listings";
-import { contactEmail, field, object, photoData, pilotId, PilotInputError, shopItem, talentItem, type PilotItem } from "./validation";
+import { contactEmail, field, object, photoData, pilotId, PilotInputError, talentItem, type PilotItem } from "./validation";
 
-async function normalizePhoto(photo: string | undefined, errorLabel: string) {
+async function normalizePhoto(photo: string | undefined) {
   if (!photo) return undefined;
   try {
     const pixels = await sharp(Buffer.from(photo.split(",")[1], "base64"), { limitInputPixels: 2_000_000 })
@@ -12,7 +12,7 @@ async function normalizePhoto(photo: string | undefined, errorLabel: string) {
       .webp({ quality: 82 }).toBuffer();
     return `data:image/webp;base64,${pixels.toString("base64")}`;
   } catch {
-    throw new PilotInputError(`Choose a valid ${errorLabel}.`);
+    throw new PilotInputError("Choose a valid profile photo.");
   }
 }
 
@@ -40,11 +40,7 @@ export async function submitPilot(raw: unknown) {
     item.resume = resumeData(input.resume);
     item.publishResume = Boolean(item.resume && input.publishResume === true);
     item.feedback = field(input.feedback, "intake feedback", 600, false) || undefined;
-    item.photo = await normalizePhoto(photoData(input.photo, "profile photo"), "profile photo");
-  } else if (input.kind === "Shop") {
-    item = shopItem(input.preview, id);
-    const image = item.preview.company.image;
-    if (image) image.upload = await normalizePhoto(image.upload, "shop photo");
+    item.photo = await normalizePhoto(photoData(input.photo, "profile photo"));
   } else if (input.kind === "Introduction" && pilotId(input.target)) {
     const profile = findApprovedTalent(input.target);
     if (!profile) throw new PilotInputError("This profile is no longer available for introductions.");

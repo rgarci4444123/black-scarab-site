@@ -17,60 +17,37 @@ function entry(label: string, value: string | string[] | undefined) {
   return content ? `${label}: ${content}` : "";
 }
 
-function listingDetails(item: Extract<PilotItem, { kind: "Shop" | "Talent" }>) {
-  if (item.kind === "Talent") {
-    const profile = item.profile;
-    return [
-      entry("Headline", profile.headline), entry("Location", profile.location), entry("Work mode", profile.workMode),
-      entry("Primary specialty", profile.specialty), entry("Secondary specialty", profile.secondarySpecialty),
-      entry("Availability", profile.availability), entry("Skills", profile.skills),
-      entry("Portfolio", profile.portfolio), entry("About", profile.summary),
-    ].filter(Boolean).join("\n");
-  }
-
-  const { company, founder, answers } = item.preview;
-  const details = [
-    entry("Locations", company.locations.map(({ city, state }) => `${city}, ${state}`).join(" · ")),
-    entry("Website", company.website), entry("Quote or contact page", company.orderingSource),
-    entry("Quote method", company.quoteMethod),
-    entry("Processes", company.processes), entry("Materials", company.materials),
-    entry("Certifications", company.certifications), entry("Certification note", company.certificationNote),
-    entry("Industries", company.industries), entry("Part types", company.partTypes),
-    entry("Job sizes", [...(company.prototypeFriendly ? ["Prototypes"] : []), ...company.orderSizes]),
-    ...Object.entries(company.specifications).map(([label, value]) => entry(label, value)),
-    entry("Interview with", founder),
+function profileDetails(profile: Extract<PilotItem, { kind: "Talent" }>["profile"]) {
+  return [
+    entry("Headline", profile.headline), entry("Location", profile.location), entry("Work mode", profile.workMode),
+    entry("Primary specialty", profile.specialty), entry("Secondary specialty", profile.secondarySpecialty),
+    entry("Availability", profile.availability), entry("Skills", profile.skills),
+    entry("Portfolio", profile.portfolio), entry("About", profile.summary),
   ].filter(Boolean).join("\n");
-
-  const interview = answers.map(({ question, answer }) => `${question}\n${answer}`).join("\n\n");
-  return [details, interview && `INTERVIEW\n\n${interview}`].filter(Boolean).join("\n\n");
 }
 
 export function makeReviewEmail(item: PilotItem, email: string, id: string, to: string): ReviewEmail {
   const title = pilotTitle(item);
   const heading = title.replace(/\s+/g, " ");
-  if (item.kind === "Shop" || item.kind === "Talent") {
-    const photo = item.kind === "Shop" ? item.preview.company.image?.upload : item.photo;
-    const photoName = item.kind === "Shop" ? "shop-photo.webp" : "profile-photo.webp";
+  if (item.kind === "Talent") {
     const attachments: Attachment[] = [];
-    if (photo) attachments.push({ filename: photoName, content: photo.split(",")[1], content_type: "image/webp" });
-    if (item.kind === "Talent" && item.resume) {
+    if (item.photo) attachments.push({ filename: "profile-photo.webp", content: item.photo.split(",")[1], content_type: "image/webp" });
+    if (item.resume) {
       attachments.push({ filename: "resume.pdf", content: item.resume, content_type: "application/pdf" });
     }
     return {
       to,
-      subject: item.kind === "Shop" ? `Feature Your Shop submission | ${heading}` : `Talent submission | ${heading}`,
+      subject: `Talent submission | ${heading}`,
       reply_to: email,
       text: [
         `${title}\nSubmission ID: ${id}\nContact email: ${email}`,
-        listingDetails(item),
-        item.kind === "Talent" && item.feedback ? `Intake feedback: ${item.feedback}` : "",
-        item.kind === "Talent" && item.resume
+        profileDetails(item.profile),
+        item.feedback ? `Intake feedback: ${item.feedback}` : "",
+        item.resume
           ? `Resume: ${item.publishResume ? "Publish with the approved profile." : "Confirm permission before publishing."}`
           : "",
         attachments.length ? `Attachments: ${attachments.map(({ filename }) => filename).join(", ")}` : "",
-        item.kind === "Shop"
-          ? "To review in Codex, paste this email into the Black Scarab project and ask for a draft listing and story. Attach the photo if one was submitted."
-          : "To review in Codex, paste this email into the Black Scarab project and ask for a draft profile. Include the photo and any resume the applicant agreed to publish.",
+        "To review in Codex, paste this email into the Black Scarab project and ask for a draft profile. Include the photo and any resume the applicant agreed to publish.",
       ].filter(Boolean).join("\n\n"),
       attachments: attachments.length ? attachments : undefined,
     };

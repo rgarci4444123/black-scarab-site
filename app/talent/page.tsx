@@ -39,7 +39,7 @@ export default function TalentPage() {
             <Link href="/career-paths">Career Paths</Link>
           </nav>
           <TalentDirectory profiles={approvedTalent} />
-          <ListingOwnerContact listing="Talent profile" />
+          <ListingOwnerContact />
         </div>
         <SiteFooter />
       </SiteSurface>
