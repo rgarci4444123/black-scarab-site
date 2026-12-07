@@ -39,6 +39,97 @@ export type NewsUpdate = {
 export const newsUpdates: NewsUpdate[] = [
 {
   "taxonomy": {
+    "primaryIndustry": "agriculture",
+    "technologies": [
+      "autonomous-mobile-robots",
+      "drones"
+    ],
+    "applications": [
+      "material-handling",
+      "agricultural-spraying"
+    ]
+  },
+  "slug": "daedong-rt100-orchard-weeding",
+  "title": "Daedong tests a hauling robot as an orchard weeder in South Korea",
+  "summary": "Daedong fitted its RT100 farm cart with a weed cutting kit and tested it between fruit trees. The company is pursuing an agreement to supply 13 robots and kits for a county project in 2027.",
+  "category": "Deployment",
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "readingTime": "3 min read",
+  "image": "/images/news/daedong-rt100-orchard-weeding.png",
+  "imageAlt": "Oil painted illustration of a blue farm cart cutting a strip through tall grass between rows of orchard trees.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "keyPoints": [
+    "Daedong tested the RT100’s driving and weeding in a Geochang orchard on December 2 and 3.",
+    "The self driving cart was built to carry produce and supplies. Daedong rates it for loads of up to 300 kilograms, about 660 pounds.",
+    "Daedong is pursuing a supply agreement for 13 robots and weeding kits for the Uiseong project in 2027."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Daedong said December 7 that it had tested whether its RT100 hauling robot could cut weeds in a South Korean orchard. The farm equipment maker fitted the cart with a weeding kit and checked how it drove and cut between fruit trees in Geochang County on December 2 and 3. The trial followed demonstrations in Uiseong and Suncheon. In Uiseong, Daedong says it is working on a supply agreement for 13 robots and weeding kits, with deliveries targeted for 2027."
+      ]
+    },
+    {
+      "heading": "Three stops, three different jobs",
+      "paragraphs": [
+        "At the first stop, in Uiseong on November 20, Daedong showed the cart cutting weeds and a DJI agricultural drone spraying for crop protection. South Korea’s Rural Development Administration runs the outdoor smart farming program associated with the demonstrations. North Gyeongsang Province says Uiseong was selected for an apple project in 2026. The program gives the county a way to put equipment in front of growers and see how it fits the work already being done on local farms.",
+        "The November 26 stop in Suncheon was a larger demonstration. Daedong says about 200 people attended, including farmers and local agricultural staff. The company showed the robot and drone at work, offered drives in a compact tractor, and asked growers what they wanted from the equipment ahead of Suncheon’s planned 2027 project.",
+        "In Geochang, Daedong tested the equipment in an orchard where each fruit tree is trained to grow several upright stems. The team checked how the cart drove and weeded with the kit fitted. It also looked at whether airflow from the drone’s propellers could carry spray to the underside of the leaves. The cart worked along the orchard floor while the drone addressed a separate problem higher up in the trees.",
+        "Daedong sees a role for the drone when spray is hard to direct into the tops of trees or wet ground makes it difficult to bring in a sprayer."
+      ]
+    },
+    {
+      "heading": "What changes when a cart cuts weeds",
+      "paragraphs": [
+        "Daedong already sells the RT100 as a carrier for produce and supplies. Its product page for the self driving version shows how a grower can guide the cart to map a route and then send it to a saved destination. That can take a repeated trip off someone’s hands when picked fruit needs to go from the trees to a collection point. Daedong rates the cart for up to 300 kilograms, or about 660 pounds, of cargo.",
+        "A hauling trip ends when the load reaches its destination. For weeding, the work happens along the whole route. The cart needs to hold a line and a working pace beside trunks and supports as the ground changes under its wheels. A missed patch can mean another pass or a return with a hand tool. That makes time spent cutting and time spent finishing the row separate parts of the same job.",
+        "The appeal of the attachment is seasonal. Growers may need the cart for repeated trips during harvest and for cutting weeds at other points in the year. Giving the same powered vehicle more work could spread its cost across those jobs. Switching between them also takes time, and a single cart can only do one job at once. How those jobs fit into an orchard’s calendar will shape how often the extra kit gets used."
+      ]
+    },
+    {
+      "heading": "From a demonstration to a season’s work",
+      "paragraphs": [
+        "Daedong is using the trials to expand a smart farming business that has concentrated on rice. It plans to use feedback from orchard growers to refine how the equipment works. The company has already trained dealers on the transport cart, including battery care, repairs and route mapping. That service network gives it a practical way to support the vehicle that growers would use for both jobs.",
+        "For Uiseong, the next milestone is a signed agreement for the 13 sets. The next test in the orchard takes longer. By tracking the time to cut a row, the patches that need a second pass, and the times a worker has to step in, growers could see whether the cart takes weeding off the day’s work as reliably as it takes a load of fruit to the collection point."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Daedong’s December 7 orchard trial announcement",
+      "url": "https://ko.daedong.co.kr/news/daedongnews/2407"
+    },
+    {
+      "label": "Daedong’s autonomous RT100 product page",
+      "url": "https://ko.daedong.co.kr/product/491"
+    },
+    {
+      "label": "Daedong’s RT100 dealer training announcement",
+      "url": "https://ko.daedong.co.kr/news/daedongnews/1776"
+    },
+    {
+      "label": "Rural Development Administration notice on Uiseong’s apple project",
+      "url": "https://www.rda.go.kr/board/board.do?boardId=farmlcltinfo&dataNo=100000806972&mode=updateCnt&prgId=day_farmlcltinfoEntry"
+    },
+    {
+      "label": "Yonhap coverage of the orchard trials",
+      "url": "https://www.yna.co.kr/view/AKR20261207078700030?section=industry%2Fagriculture"
+    },
+    {
+      "label": "ChosunBiz coverage of the RT100 and DJI demonstrations",
+      "url": "https://biz.chosun.com/industry/business-venture/2026/12/07/DDKGXG5ZKRFNJDWLRBCOMPLO54/"
+    }
+  ],
+  "publishedDate": "2026-12-08",
+  "publishedAt": "2026-12-08T12:28:36-05:00",
+  "publishedLabel": "December 8, 2026"
+},
+{
+  "taxonomy": {
     "primaryIndustry": "construction",
     "relevantIndustries": [
       "energy-utilities"
