@@ -40,6 +40,9 @@ import { getInsightSocialImage } from "@/lib/insight-social-image";
 import { getYouTubeVideoSchema } from "@/lib/youtube-video";
 
 import FccTool from "@/components/fcc-supply-chain/tools";
+import ModelHardwareStandardArticle, { ModelHardwareStandardOutline } from "@/components/model-hardware-standard/article";
+import ModelHardwareStandardRelatedLink from "@/components/model-hardware-standard/related-link";
+import { modelHardwareStandardDeepDive } from "@/lib/model-hardware-standard";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -49,6 +52,10 @@ const baseUrl = "https://www.blackscarab.ai";
 const publisherName = "Black Scarab";
 const publisherLogoUrl = `${baseUrl}/icon.png`;
 const authorUrl = `${baseUrl}/about`;
+const mhsRelatedGuides = [
+  "vibe-manufacturing-ai-physical-product-development",
+  "physical-ai-manufacturing-robotics-machine-vision-digital-twins",
+];
 
 function getInsightAuthor(article: CaseStudyArticle) {
   const isDeepDive = /\bdeep dive\b/i.test(`${article.typeLabel ?? ""} ${article.formatLabel ?? ""}`);
@@ -60,8 +67,10 @@ function getArticleUrl(slug: string) {
 }
 
 function getRelatedArticles(slug: string, industry: string) {
+  const linksToMhs = mhsRelatedGuides.includes(slug);
+
   return [...caseStudies]
-    .filter((candidate) => candidate.slug !== slug)
+    .filter((candidate) => candidate.slug !== slug && (!linksToMhs || candidate.slug !== modelHardwareStandardDeepDive.slug))
     .sort((left, right) => {
       const leftIndustryScore = left.industry === industry ? 1 : 0;
       const rightIndustryScore = right.industry === industry ? 1 : 0;
@@ -187,6 +196,9 @@ export default async function CaseStudyPage({ params }: Props) {
   });
   const typeLabel = article.typeLabel ?? "Case Study";
   const industryHref = "/insights";
+  const isMhs = article.slug === modelHardwareStandardDeepDive.slug;
+  const defaultCoverFrame = article.imageFit === "contain" ? "aspect-video" : "h-[320px] lg:h-[440px]";
+  const coverFrame = isMhs ? "aspect-[4/3]" : defaultCoverFrame;
   const isPalletizerGuide = article.slug === "best-robotic-palletizers";
   const isWeldingGuide = article.slug === "top-robotic-welding-systems";
   const isBuyingGuide = isPalletizerGuide || isWeldingGuide;
@@ -363,7 +375,7 @@ export default async function CaseStudyPage({ params }: Props) {
                   sizes="(min-width: 1024px) 50vw, 100vw"
                   className={article.imageFit === "contain" ? "object-contain bg-white" : "object-cover"}
                 />
-                <div className={article.imageFit === "contain" ? "aspect-video" : "h-[320px] lg:h-[440px]"} />
+                <div className={coverFrame} />
                 </div>
                 {article.imageCaption ? <figcaption className="border-t border-[#e8e4dc] bg-[#fffdfa] px-5 py-3 text-xs leading-5 text-[#6b7280]">{article.imageCaption}</figcaption> : null}
               </figure>
@@ -394,8 +406,10 @@ export default async function CaseStudyPage({ params }: Props) {
 
           <section className={`px-6 pb-14 md:px-10 ${article.slug === robotGuideSlug ? "pt-6" : "pt-14"}`}>
             <div className={isBuyingGuide ? "mx-auto max-w-6xl" : "mx-auto grid max-w-6xl gap-12 lg:grid-cols-[minmax(0,1fr)_280px]"}>
-              <div className="min-w-0 space-y-10">
+              {isMhs ? <ModelHardwareStandardOutline /> : null}
+              <div className={isMhs ? "min-w-0 space-y-10 lg:col-start-1 lg:row-start-1" : "min-w-0 space-y-10"}>
                 {article.slug === robotGuideSlug ? <RobotGuideContents /> : null}
+                {isMhs ? <ModelHardwareStandardArticle /> : null}
                 {article.sections.map((section, index) => (
                   <Fragment key={`${section.heading ?? "intro"}-${index}`}>
                     <section id={section.id} className={`scroll-mt-8 ${isBuyingGuide && !section.buyingGuideTool ? "max-w-3xl" : ""}`}>
@@ -741,7 +755,7 @@ export default async function CaseStudyPage({ params }: Props) {
                     </div>
                   </details>
                 ) : null}
-                {!hasInteractiveTools && article.sourceLinksPlacement === "bottom" && !article.reportingNotes?.length ? (
+                {!isMhs && !hasInteractiveTools && article.sourceLinksPlacement === "bottom" && !article.reportingNotes?.length ? (
                   <section id="sources" className="border-t border-[#e8e4dc] pt-8">
                     <h2 className="text-2xl font-semibold">Sources</h2>
                     <ol className="mt-5 list-decimal space-y-3 pl-5 text-sm leading-6 text-[#606975]">
@@ -757,6 +771,7 @@ export default async function CaseStudyPage({ params }: Props) {
                     </ol></details>
                   </section>
                 ) : null}
+                {mhsRelatedGuides.includes(article.slug) ? <ModelHardwareStandardRelatedLink /> : null}
                 {author ? (
                   <section className="mt-12 grid gap-6 rounded-[24px] border border-[#e3ded5] bg-[#faf8f3] p-6 sm:grid-cols-[112px_minmax(0,1fr)] sm:p-8">
                     <Image src={authorPortraitSrc} alt="Rodolfo Garcia Calderoni" width={112} height={112} sizes="112px" className="h-28 w-28 rounded-full object-cover" />
@@ -773,7 +788,7 @@ export default async function CaseStudyPage({ params }: Props) {
                 ) : null}
               </div>
 
-              <aside className={`${isBuyingGuide ? "hidden " : ""}${hasInteractiveTools ? "hidden lg:block " : ""}h-fit rounded-[24px] border border-[#e8e4dc] bg-[#fffdfa] p-6 shadow-[0_10px_30px_rgba(15,23,42,0.04)]`}>
+              {!isMhs ? <aside className={`${isBuyingGuide ? "hidden " : ""}${hasInteractiveTools ? "hidden lg:block " : ""}h-fit rounded-[24px] border border-[#e8e4dc] bg-[#fffdfa] p-6 shadow-[0_10px_30px_rgba(15,23,42,0.04)]`}>
                 {!hasInteractiveTools ? (
                 <p className="text-sm font-medium uppercase tracking-[0.2em] text-[#7c8b6b]">
                   At a glance
@@ -837,7 +852,7 @@ export default async function CaseStudyPage({ params }: Props) {
                   </div>
                   ) : null}
                 </div>
-              </aside>
+              </aside> : null}
             </div>
           </section>
 
