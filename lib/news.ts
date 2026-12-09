@@ -39,6 +39,95 @@ export type NewsUpdate = {
 export const newsUpdates: NewsUpdate[] = [
 {
   "taxonomy": {
+    "primaryIndustry": "manufacturing",
+    "technologies": [
+      "humanoid-robotics",
+      "manipulation",
+      "robot-software"
+    ],
+    "applications": [
+      "machine-tending",
+      "material-handling"
+    ]
+  },
+  "slug": "agibot-g2-nanjing-chip-testing",
+  "title": "AGIBOT puts its G2 robots to work on a chip testing line in Nanjing",
+  "summary": "At Huatian Technology’s Nanjing plant, wheeled G2 robots load and unload trays while guided vehicles and factory software keep supplies moving between test cycles.",
+  "category": "Deployment",
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "readingTime": "3 min read",
+  "image": "/images/news/agibot-g2-nanjing-chip-testing.png",
+  "imageAlt": "Illustration from inside a blue and white test machine as a metal gripper guides a stack of chip trays into its opening.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "keyPoints": [
+    "AGIBOT says its first group of G2 robots is handling chip trays on an operating test line at Huatian Technology’s Nanjing plant.",
+    "The company reports six kinds of tray handling across 72 ports, with a pick and place cycle of up to 25 seconds per stack.",
+    "Huazhi Tiancheng integrated the robots and guided vehicles with Huatian’s existing factory software. AGIBOT says the line layout stayed largely the same."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "AGIBOT said December 8 that its first group of G2 robots had joined an operating chip testing line at Huatian Technology’s factory in Nanjing, China. The wheeled robots load trays of chips waiting to be tested, supply empty trays and remove stacks once testing is complete. The Chinese robotics company says they do this at the pace of the existing line.",
+        "Huatian packages and tests semiconductors. A chip package protects the tiny piece of silicon inside and gives it electrical connections so it can work in a device. On the test line, the equipment checks how the packaged chips perform and separates passing chips from rejected ones. The G2 moves the trays that carry those chips through the process."
+      ]
+    },
+    {
+      "heading": "Three parts to one tray handoff",
+      "paragraphs": [
+        "Guided vehicles bring racks of trays to the testing machines. A G2 picks up a stack of trays containing untested chips and lowers it into the machine’s input port. It supplies empty trays at the other end so the machine has somewhere to put the chips it has tested. The robot then lifts the finished stacks out and places them on racks for passing or rejected material, following the work instructions it receives from the scheduling system. The guided vehicles carry those racks away.",
+        "Huatian provided the line and its process expertise. AGIBOT supplied the robots and the tools used to train and configure them. Huazhi Tiancheng designed the installation and supplied the scheduling software, called OneRDS, that connects the robots and guided vehicles to Huatian’s existing OneIT factory system. As the test machines work through trays, the software decides which rack delivery or tray move should come next.",
+        "That timing matters. If a machine finishes a batch while the next rack is still on its way, the robot can have a clear path and still have nothing to load. If a rack arrives early, it has to go somewhere while it waits. Coordinating the moves lets the factory fit the new equipment around a process that already has its own rhythm.",
+        "The same scheduling system also has to keep track of what each port needs. An input port needs a stack of untested chips. An output port needs empty trays until testing fills them, and then it needs those trays taken away. The G2 may make similar motions at both ports, but a late delivery and a late pickup cause different delays."
+      ]
+    },
+    {
+      "heading": "Less than a millimeter to spare",
+      "paragraphs": [
+        "AGIBOT says the clearance for seating trays in the tester is less than 0.7 millimeters. Racks and machines can also shift slightly, so the robot needs to adjust where it places the stack. The team designed a gripper for the shape of the trays and the factory’s rules for protecting chips from static electricity.",
+        "The placement routine has a second chance built in. AGIBOT says that when a tray fails to seat and the test machine raises an alarm, the robot can lift it out and try again. On a busy line, recovery time matters because every extra second can delay the next test. Automatic recovery gives the line a way to handle a small placement error before a person has to step in."
+      ]
+    },
+    {
+      "heading": "What 25 seconds measures",
+      "paragraphs": [
+        "AGIBOT says the setup covers six kinds of tray handling across 72 loading and unloading ports. It reports up to 25 seconds for a robot to pick and place one stack. That figure measures the movement at the machine. The number of chips the factory can test in a shift also depends on the test cycles, rack deliveries and interruptions.",
+        "The plant’s test workshop runs around the clock. AGIBOT describes 99.9% as the starting reliability requirement and 99.999% as the eventual target for the task. Those thresholds show how quickly an occasional miss can become a problem when a movement repeats through two shifts every day.",
+        "The partners say they plan to extend the setup to more machines and stages of packaging and testing. The Nanjing installation gives them a starting point because it uses equipment already on the factory floor. The next test is whether another station can use the same scheduling and tray handling setup with little custom work, and whether the robots can keep machines supplied through full shifts with fewer interruptions."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "AGIBOT’s December 8 announcement and Nanjing workflow",
+      "url": "https://www.agibot.com.cn/news/company/article-nbf38d"
+    },
+    {
+      "label": "AGIBOT G2 user manual and robot design",
+      "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+    },
+    {
+      "label": "Securities Daily reporting on the Nanjing installation",
+      "url": "https://finance.eastmoney.com/a/202612083950209721.html"
+    },
+    {
+      "label": "China Fund News reporting on the division of work and expansion plans",
+      "url": "https://www.chnfund.com/article/AR5386b1b6-cf3e-9e0e-4591-3a25679c7b0c"
+    },
+    {
+      "label": "Huatian Technology’s packaging and testing services",
+      "url": "https://en.ht-tech.com/index.php"
+    }
+  ],
+  "publishedDate": "2026-12-09",
+  "publishedAt": "2026-12-09T09:14:33-05:00",
+  "publishedLabel": "December 9, 2026"
+},
+{
+  "taxonomy": {
     "primaryIndustry": "agriculture",
     "technologies": [
       "autonomous-mobile-robots",
