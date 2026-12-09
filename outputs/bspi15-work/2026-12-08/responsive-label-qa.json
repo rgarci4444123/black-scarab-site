@@ -1,0 +1,108 @@
+[
+  {
+    "width": 320,
+    "status": "passed",
+    "visibleAxisDates": [
+      "Oct 1",
+      "Oct 19",
+      "Nov 4",
+      "Nov 20",
+      "Dec 8"
+    ]
+  },
+  {
+    "width": 360,
+    "status": "passed",
+    "visibleAxisDates": [
+      "Oct 1",
+      "Oct 19",
+      "Nov 4",
+      "Nov 20",
+      "Dec 8"
+    ]
+  },
+  {
+    "width": 390,
+    "status": "passed",
+    "visibleAxisDates": [
+      "Oct 1",
+      "Oct 19",
+      "Nov 4",
+      "Nov 20",
+      "Dec 8"
+    ]
+  },
+  {
+    "width": 540,
+    "status": "passed",
+    "visibleAxisDates": [
+      "Oct 1",
+      "Oct 19",
+      "Nov 4",
+      "Nov 20",
+      "Dec 8"
+    ]
+  },
+  {
+    "width": 560,
+    "status": "passed",
+    "visibleAxisDates": [
+      "Oct 1",
+      "Oct 19",
+      "Nov 4",
+      "Nov 20",
+      "Dec 8"
+    ]
+  },
+  {
+    "width": 768,
+    "status": "passed",
+    "visibleAxisDates": [
+      "Oct 1",
+      "Oct 13",
+      "Oct 23",
+      "Nov 4",
+      "Nov 16",
+      "Nov 26",
+      "Dec 8"
+    ]
+  },
+  {
+    "width": 1024,
+    "status": "passed",
+    "visibleAxisDates": [
+      "Oct 1",
+      "Oct 7",
+      "Oct 13",
+      "Oct 19",
+      "Oct 23",
+      "Oct 29",
+      "Nov 4",
+      "Nov 10",
+      "Nov 16",
+      "Nov 20",
+      "Nov 26",
+      "Dec 2",
+      "Dec 8"
+    ]
+  },
+  {
+    "width": 1440,
+    "status": "passed",
+    "visibleAxisDates": [
+      "Oct 1",
+      "Oct 7",
+      "Oct 13",
+      "Oct 19",
+      "Oct 23",
+      "Oct 29",
+      "Nov 4",
+      "Nov 10",
+      "Nov 16",
+      "Nov 20",
+      "Nov 26",
+      "Dec 2",
+      "Dec 8"
+    ]
+  }
+]
