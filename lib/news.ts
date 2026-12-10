@@ -41,6 +41,102 @@ export const newsUpdates: NewsUpdate[] = [
   "taxonomy": {
     "primaryIndustry": "manufacturing",
     "technologies": [
+      "foundation-models",
+      "manipulation",
+      "robot-software"
+    ],
+    "applications": [
+      "assembly",
+      "material-handling"
+    ]
+  },
+  "slug": "black-forest-labs-mimic",
+  "title": "Black Forest Labs buys mimic to bring its AI models onto factory floors",
+  "summary": "The company behind the FLUX tools for making images and videos will install robots in factories. Its new team builds on work with Audi and will offer software to other robot makers.",
+  "category": "Companies",
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "readingTime": "3 min read",
+  "image": "/images/news/black-forest-labs-mimic.png",
+  "imageAlt": "A robotic gripper clips a cable into place, with blue arcs showing the cable’s motion.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "keyPoints": [
+    "Black Forest Labs said it acquired Zurich’s mimic robotics in a deal it described as worth nine figures.",
+    "More than 60 people from mimic will form Black Forest Labs Robotics. The new team plans to install robots in factories and offer control software to robot makers.",
+    "Audi had already tested and put to work robots that use the software the two companies built together."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Black Forest Labs said December 10 that it had bought Swiss startup mimic robotics in a deal it described as worth nine figures, or hundreds of millions. The German company makes FLUX, a family of AI tools that can create images and videos. More than 60 people from mimic will form its new robotics team. Zurich joins Freiburg and San Francisco as the company’s third hub.",
+        "The two companies introduced a version of FLUX that controls robots in July. Audi’s Production Lab said at the time that it had been testing robots that use the software and putting them to work handling soft materials. The deal brings the team that makes the robot hands and installs the equipment into the company that builds the software."
+      ]
+    },
+    {
+      "heading": "Why cables are hard to automate",
+      "paragraphs": [
+        "A robot fitting a cable along a car door has to adjust as the cable bends. A metal bracket keeps its shape, so the same grip can work again and again if the bracket arrives in the same place. Black Forest Labs points to another problem. A plant that makes several versions of a car may need to reprogram a conventional system for each version. That can make a job too costly to automate even if a robot can do it once.",
+        "FLUX uses what it learned about motion from video to work out how a robot should move. In training, the software learns to predict both the next movements of the robot and how the scene will change. On the factory floor, the robot can use that training to act on what its cameras see without making a video. The same research that helps FLUX make a clip look real can give the robot a starting point for handling a new part.",
+        "mimic brought its own robotic hands and tools for filming people at work. In a study with BMW Group, researchers recorded nearly 296 hours across 31 jobs using car parts. They used footage from cameras worn by people to help the model learn what the jobs looked like. They also recorded people steering robots so the software could learn the actual movements of each machine. The researchers trained their two robot setups separately, one with hands and the other with grippers."
+      ]
+    },
+    {
+      "heading": "From a lab test to a factory shift",
+      "paragraphs": [
+        "In a mimic and BMW Group lab test, a robot sorted soft foam covers into slots on 38 of 40 attempts after training on eight hours of recordings that showed the robot’s movements. That was eight hours of training for the foam job, on top of the much larger set of videos the model had already learned from. The researchers also tested jobs such as fitting wires along a car door.",
+        "Audi’s team reported that robots handled soft materials in real production settings. The BMW test counted completed attempts on one task. A factory also needs to know how long those attempts take, including the ones that need a second try. Even a robot that gets the part into place can hold up the line if it keeps the next station waiting."
+      ]
+    },
+    {
+      "heading": "Selling the model and installing the robots",
+      "paragraphs": [
+        "Black Forest Labs Robotics plans to install complete systems for factories and take responsibility for how they work on the line. It will also offer software to companies that make their own robots. Those builders will be able to run copies of the software themselves or connect their robots to a service run by Black Forest Labs. The lab also plans to offer businesses access to models it keeps private.",
+        "As WIRED reported, putting robots to work gives Black Forest Labs a way to collect examples of what happens in factories. A demo shows how a job usually goes. A record of a cable slipping free or a part arriving sideways can show where the software needs more practice. If those examples help a robot get back on track at another factory, the work at one site could make the next setup easier.",
+        "The next test is whether a robot can keep up through full shifts, then do the same job on another line. If the team can get the second line running with less work, it will have a better idea of how quickly it can bring the robots to more factories.\n"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Black Forest Labs acquisition announcement",
+      "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+    },
+    {
+      "label": "Black Forest Labs press release with the deal scale and timing",
+      "url": "https://www.globenewswire.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment.html"
+    },
+    {
+      "label": "July technical announcement and Audi Production Lab statement",
+      "url": "https://bfl.ai/blog/flux-3-mimic"
+    },
+    {
+      "label": "mimic and BMW Group study on industrial robot handling",
+      "url": "https://www.mimicrobotics.com/blog/video-action-models-for-data-efficient-industrial-manipulation"
+    },
+    {
+      "label": "Black Forest Labs Robotics offering",
+      "url": "https://bfl.ai/robotics"
+    },
+    {
+      "label": "WIRED reporting on the acquisition and factory data",
+      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"
+    },
+    {
+      "label": "Handelsblatt interview with Black Forest Labs CEO Robin Rombach",
+      "url": "https://www.handelsblatt.com/technik/ki/ki-mega-uebernahme-fuer-black-forest-labs-ki-firma-baut-roboterproduktion-aus/100274869.html"
+    }
+  ],
+  "publishedDate": "2026-12-10",
+  "publishedAt": "2026-12-10T09:32:29-05:00",
+  "publishedLabel": "December 10, 2026"
+},
+{
+  "taxonomy": {
+    "primaryIndustry": "manufacturing",
+    "technologies": [
       "humanoid-robotics",
       "manipulation",
       "robot-software"
