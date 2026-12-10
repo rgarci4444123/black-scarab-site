@@ -2,11 +2,12 @@
 
 import { useEffect, useState } from "react";
 import { track } from "@vercel/analytics/react";
+import { upcomingSessions, type VirtualEventSession } from "@/lib/virtual-events";
 import { EventDirectoryRow, EventMonthGroup, EventPriorityBadge } from "@/components/event-directory";
 
-export type PublicVirtualEvent = {
+export type PublicVirtualEvent = VirtualEventSession & {
   id: string; displayTitle: string; organizer: string; category: string; format: string;
-  startUtc: string; endUtc: string | null; url: string; summary: string; cost: string; price: string | null;
+  additionalSessions?: VirtualEventSession[]; url: string; summary: string; cost: string; price: string | null;
   priority?: boolean;
 };
 
@@ -36,13 +37,17 @@ export default function VirtualEventsList({ events, renderedAt }: { events: Publ
     document.addEventListener("visibilitychange", tick);
     return () => { window.clearTimeout(initial); window.clearInterval(timer); document.removeEventListener("visibilitychange", tick); };
   }, []);
-  const visible = events.filter(e => Date.parse(e.startUtc) > now.getTime());
-  // Only presentation fields cross the server/client boundary.
-  const groups = new Map<string, { month: string; events: { event: PublicVirtualEvent; date: ReturnType<typeof eventDateParts> }[] }>();
-  for (const event of visible) {
-    const date = eventDateParts(event.startUtc, zone);
+  const visible = events
+    .flatMap(event => {
+      const [next, ...later] = upcomingSessions(event, now);
+      return next ? [{ event, next, later }] : [];
+    })
+    .sort((a, b) => Date.parse(a.next.startUtc) - Date.parse(b.next.startUtc));
+  const groups = new Map<string, { month: string; events: typeof visible }>();
+  for (const listing of visible) {
+    const date = eventDateParts(listing.next.startUtc, zone);
     if (!groups.has(date.monthKey)) groups.set(date.monthKey, { month: date.monthLabel, events: [] });
-    groups.get(date.monthKey)!.events.push({ event, date });
+    groups.get(date.monthKey)!.events.push(listing);
   }
 
   if (!visible.length) return <div className="mx-auto max-w-2xl py-16 text-center sm:py-24">
@@ -52,16 +57,25 @@ export default function VirtualEventsList({ events, renderedAt }: { events: Publ
 
   return <div className="mx-auto max-w-[1460px]">
     {[...groups].map(([monthKey, group]) => <EventMonthGroup key={monthKey} monthKey={monthKey} month={group.month}>
-      {group.events.map(({ event, date }) => <EventDirectoryRow key={event.id}
-        dateLabel={<time dateTime={event.startUtc} aria-label={date.full}>{date.label}</time>}
-        dateDetails={<><time dateTime={event.startUtc}>{date.clock}</time>
-          {event.format === "Hybrid webinar" ? <><br />Hybrid</> : null}
-          {event.cost === "paid" ? <><br />{event.price}</> : event.cost === "free" ? <><br />Free</> : null}</>}
-        meta={<><span className="text-[10px] font-semibold uppercase tracking-[0.17em] text-[#6e6e73]">{event.organizer}</span>
-          {event.priority ? <EventPriorityBadge /> : null}</>}
-        title={event.displayTitle} summary={event.summary} url={event.url} actionLabel="Event Details"
-        onClick={() => track("Virtual Event Registration Click", { event_id: event.id, organizer: event.organizer })}
-        onAuxClick={eventClick => { if (eventClick.button === 1) track("Virtual Event Registration Click", { event_id: event.id, organizer: event.organizer }); }} />)}
+      {group.events.map(({ event, next, later }) => {
+        const date = eventDateParts(next.startUtc, zone);
+        return <EventDirectoryRow key={event.id}
+          dateLabel={<time dateTime={next.startUtc} aria-label={date.full}>{date.label}</time>}
+          dateDetails={<><time dateTime={next.startUtc}>{date.clock}</time>
+            {later.map(session => {
+              const additionalDate = eventDateParts(session.startUtc, zone);
+              return <time key={session.startUtc} dateTime={session.startUtc} className="mt-2 block">
+                {additionalDate.label} · {additionalDate.clock}
+              </time>;
+            })}
+            {event.format === "Hybrid webinar" ? <><br />Hybrid</> : null}
+            {event.cost === "paid" ? <><br />{event.price}</> : event.cost === "free" ? <><br />Free</> : null}</>}
+          meta={<><span className="text-[10px] font-semibold uppercase tracking-[0.17em] text-[#6e6e73]">{event.organizer}</span>
+            {event.priority ? <EventPriorityBadge /> : null}</>}
+          title={event.displayTitle} summary={event.summary} url={event.url} actionLabel="Event Details"
+          onClick={() => track("Virtual Event Registration Click", { event_id: event.id, organizer: event.organizer })}
+          onAuxClick={eventClick => { if (eventClick.button === 1) track("Virtual Event Registration Click", { event_id: event.id, organizer: event.organizer }); }} />;
+      })}
     </EventMonthGroup>)}
   </div>;
 }

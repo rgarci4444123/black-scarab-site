@@ -183,9 +183,14 @@ test('broken registration URLs prevent approval and publication', async () => {
 test('on-demand recordings do not become upcoming events', () => {
   assert.equal(toCandidate({...detail,name:'Robot Simulation On-demand recording'},source,page,now),null);
 });
-test('discovery accepts 60 days while public display is restricted to 30 days', async () => {
-  const e=await approved(); e.startUtc='2026-12-28T15:00:00Z';e.originalStart='2026-12-28T10:00:00-05:00';e.endUtc=null;e.approvedFingerprint=core.fingerprint(e);
-  assert.equal(core.upcomingVirtualEvents([e],now).length,0);
+test('public display includes all approved future listings while discovery accepts 60 days', async () => {
+  const event = await approved();
+  const future = Array.from({ length: 24 }, (_, index) => {
+    const start = new Date(Date.UTC(2026, 11, 27 + 4 * index, 15)).toISOString();
+    const listing = { ...event, duplicateKey: String(index), startUtc: start, originalStart: start, endUtc: null };
+    return { ...listing, approvedFingerprint: core.fingerprint(listing) };
+  });
+  assert.deepEqual(core.upcomingVirtualEvents(future.toReversed(), now), future);
   assert.ok(toCandidate({...detail,startDate:'2026-12-28T10:00:00-05:00'},source,page,now));
   assert.equal(toCandidate({...detail,startDate:'2027-03-01T10:00:00-05:00'},source,page,now),null);
 });
@@ -320,6 +325,24 @@ test('approved listings survive old verification and disappear exactly at start'
   }
 });
 
+test('repeated sessions stay in one approved listing until the final session starts', async () => {
+  const event = await candidate();
+  const second = { startUtc: '2026-11-25T15:00:00.000Z', endUtc: '2026-11-25T16:00:00.000Z' };
+  event.additionalSessions = [second];
+  core.approve(event, 'Test editor', now);
+  assert.deepEqual(core.upcomingVirtualEvents([event], now), [event]);
+  assert.deepEqual(core.upcomingSessions(event, new Date(event.startUtc)), [second]);
+  assert.deepEqual(core.upcomingVirtualEvents([event], new Date(event.endUtc)), [event]);
+  assert.equal(core.expireEvents([{ ...event }], new Date(event.endUtc))[0].status, 'approved');
+  assert.deepEqual(core.upcomingVirtualEvents([event], new Date(second.startUtc)), []);
+  assert.equal(core.expireEvents([{ ...event }], new Date(second.endUtc))[0].status, 'expired');
+
+  const edited = { ...event, additionalSessions: [{ ...second, endUtc: null }] };
+  assert.deepEqual(core.upcomingVirtualEvents([edited], now), []);
+  const invalid = { ...event, additionalSessions: [{ ...second, startUtc: event.startUtc }] };
+  assert.throws(() => core.approve(invalid, 'Test editor', now));
+});
+
 test('calendar boilerplate about online submission does not imply online attendance', () => {
   const body='BEGIN:VCALENDAR\nBEGIN:VEVENT\nUID:inperson\nSUMMARY:Robotics Research Conference\nDTSTART:20261124T150000Z\nLOCATION:Conference Center\nDESCRIPTION:Submit papers online. Robotics research and simulation workshops.\nURL:https://example.org/conference\nEND:VEVENT\nEND:VCALENDAR';
   assert.deepEqual(calendarEvents(body),[]);
@@ -337,7 +360,7 @@ test('calendar markup is crawlable, uses explicit UTC fallback, and changes the 
   const sharedCode=ts.transpileModule(readFileSync('components/event-directory.tsx','utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2020,jsx:ts.JsxEmit.ReactJSX}}).outputText;
   new Function('require','exports',sharedCode)(require,shared);
   const exports={};
-  new Function('require','exports',code)(id=>id==='@/components/event-directory'?shared:id==='@vercel/analytics/react'?{track:()=>{}}:require(id),exports);
+  new Function('require','exports',code)(id=>id==='@/lib/virtual-events'?core:id==='@/components/event-directory'?shared:id==='@vercel/analytics/react'?{track:()=>{}}:require(id),exports);
   const e=await approved();
   const html=renderToStaticMarkup(React.createElement(exports.default,{events:[e],renderedAt:now.toISOString()}));
   assert.match(html,/dateTime="2026-11-24T15:00:00.000Z"/);assert.match(html,/UTC/);assert.match(html,/Robot Simulation Technical Workshop/);assert.match(html,/Event Details/);

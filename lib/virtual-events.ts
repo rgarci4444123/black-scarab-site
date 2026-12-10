@@ -1,4 +1,9 @@
-export type VirtualEvent = {
+export type VirtualEventSession = {
+  startUtc: string;
+  endUtc: string | null;
+};
+
+export type VirtualEvent = VirtualEventSession & {
   id: string;
   officialTitle: string;
   displayTitle: string;
@@ -8,8 +13,8 @@ export type VirtualEvent = {
   format: string;
   originalStart: string;
   sourceTimezone: string;
-  startUtc: string;
-  endUtc: string | null;
+  additionalSessions?: VirtualEventSession[];
+  priority?: boolean;
   url: string;
   sourceUrl: string;
   summary: string;
@@ -59,9 +64,11 @@ export function duplicateKey(organizer: string, title: string, startUtc: string)
 }
 
 export function fingerprint(event: VirtualEvent): string {
-  return JSON.stringify([event.officialTitle, event.displayTitle, event.organizer, event.organizerWebsite,
+  const details: unknown[] = [event.officialTitle, event.displayTitle, event.organizer, event.organizerWebsite,
     event.category, event.format, event.originalStart, event.sourceTimezone, event.startUtc, event.endUtc,
-    canonicalUrl(event.url), canonicalUrl(event.sourceUrl), event.summary, event.cost, event.price]);
+    canonicalUrl(event.url), canonicalUrl(event.sourceUrl), event.summary, event.cost, event.price];
+  if (event.additionalSessions?.length) details.push(event.additionalSessions);
+  return JSON.stringify(details);
 }
 
 export function verified(event: VirtualEvent, now = new Date()): boolean {
@@ -100,12 +107,26 @@ export function verifyManually(event: VirtualEvent, reviewer: string, note: stri
   return event;
 }
 
-function hasPublishableDetails(event: VirtualEvent, now: Date): boolean {
+export function upcomingSessions(
+  event: VirtualEventSession & { additionalSessions?: VirtualEventSession[] },
+  now: Date,
+): VirtualEventSession[] {
+  return [{ startUtc: event.startUtc, endUtc: event.endUtc }, ...(event.additionalSessions ?? [])]
+    .filter(session => Date.parse(session.startUtc) > now.getTime());
+}
+
+function hasPublishableDetails(event: VirtualEvent): boolean {
+  const sessions = [event, ...(event.additionalSessions ?? [])];
+  const validSessions = sessions.every((session, index) => {
+    const start = Date.parse(session.startUtc);
+    return Number.isFinite(start)
+      && (!session.endUtc || Date.parse(session.endUtc) > start)
+      && (index === 0 || start > Date.parse(sessions[index - 1].startUtc));
+  });
   const words = event.summary.trim().split(/\s+/).length;
-  return Boolean(event.sourceTimezone && /(?:Z|[+-]\d{2}:\d{2})$/.test(event.originalStart)
-    && Date.parse(event.originalStart) === Date.parse(event.startUtc)
-    && (!event.endUtc || Date.parse(event.endUtc) > Date.parse(event.startUtc)))
-    && Date.parse(event.startUtc) > now.getTime()
+  return validSessions
+    && Boolean(event.sourceTimezone && /(?:Z|[+-]\d{2}:\d{2})$/.test(event.originalStart)
+      && Date.parse(event.originalStart) === Date.parse(event.startUtc))
     && Boolean(event.organizer && event.officialTitle && event.displayTitle && event.category && event.format)
     && /^https:\/\//.test(event.url) && /^https:\/\//.test(event.sourceUrl)
     && words >= 12 && words <= 24 && (event.cost !== "paid" || Boolean(event.price))
@@ -113,22 +134,27 @@ function hasPublishableDetails(event: VirtualEvent, now: Date): boolean {
 }
 
 export function eligible(event: VirtualEvent, now = new Date()): boolean {
-  return verified(event, now) && hasPublishableDetails(event, now);
+  return verified(event, now) && hasPublishableDetails(event) && Date.parse(event.startUtc) > now.getTime();
 }
 
 export function upcomingVirtualEvents(records: VirtualEvent[], now = new Date()): VirtualEvent[] {
   const seen = new Set<string>();
-  return records.filter(event => {
-    // Verification is an admission check. Approved listings do not age out of
-    // verification or contact organizers again; only their attendance window expires.
-    const allowed = ["approved", "published"].includes(event.status)
+  const upcoming: { event: VirtualEvent; startUtc: string }[] = [];
+  for (const event of records) {
+    const next = upcomingSessions(event, now)[0];
+    // Verification is an admission check. Approved listings remain eligible
+    // while they still have a session that readers can attend.
+    const allowed = next && ["approved", "published"].includes(event.status)
       && Boolean(event.reviewedBy?.trim()) && Date.parse(event.reviewedAt ?? "") <= now.getTime()
-      && hasPublishableDetails(event, now)
+      && hasPublishableDetails(event)
       && event.approvedFingerprint === fingerprint(event)
-      && Date.parse(event.startUtc) <= now.getTime() + 30 * DAY && !seen.has(event.duplicateKey);
-    if (allowed) seen.add(event.duplicateKey);
-    return allowed;
-  }).sort((a, b) => Date.parse(a.startUtc) - Date.parse(b.startUtc)).slice(0, 20);
+      && !seen.has(event.duplicateKey);
+    if (allowed) {
+      seen.add(event.duplicateKey);
+      upcoming.push({ event, startUtc: next.startUtc });
+    }
+  }
+  return upcoming.sort((a, b) => Date.parse(a.startUtc) - Date.parse(b.startUtc)).map(({ event }) => event);
 }
 
 export function groupVirtualEvents<T extends { startUtc: string }>(events: T[], now = new Date()) {
@@ -176,9 +202,10 @@ export function reconcile(records: VirtualEvent[], incoming: VirtualEvent): Virt
 
 export function expireEvents(records: VirtualEvent[], now = new Date()) {
   for (const event of records) {
-    // Without an authoritative end, remove at start rather than invent a duration.
+    // Without an authoritative end, the final session expires at its start.
+    const lastSession = event.additionalSessions?.at(-1) ?? event;
     if (!["canceled", "rejected"].includes(event.status)
-      && Date.parse(event.endUtc ?? event.startUtc) <= now.getTime()) event.status = "expired";
+      && Date.parse(lastSession.endUtc ?? lastSession.startUtc) <= now.getTime()) event.status = "expired";
   }
   return records;
 }
