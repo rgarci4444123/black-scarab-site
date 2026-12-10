@@ -2470,5 +2470,1675 @@
         "https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-purpose-built-robots-january-27-2027"
       ]
     }
+  },
+  {
+    "id": "048a3beca1272b6c",
+    "officialTitle": "Inside NXP’s Unified Robotics Platform: Scalable Hardware, Open SDK, Faster System Development",
+    "displayTitle": "Inside NXP’s Unified Robotics Platform",
+    "organizer": "NXP",
+    "organizerWebsite": "https://www.nxp.com/",
+    "category": "Robotics & Humanoids",
+    "format": "Live webinar",
+    "originalStart": "2026-12-10T11:00:00-06:00",
+    "sourceTimezone": "America/Chicago",
+    "startUtc": "2026-12-10T17:00:00.000Z",
+    "endUtc": null,
+    "url": "https://www.nxp.com/design/design-center/training/TIP-NXP-UNIFIED-ROBOTICS-PLATFORM",
+    "sourceUrl": "https://www.nxp.com/design/design-center/training/TIP-NXP-UNIFIED-ROBOTICS-PLATFORM",
+    "summary": "NXP shows how its open software tools and hardware reference designs fit together, starting with its first drone designs.",
+    "cost": "unknown",
+    "price": null,
+    "score": 78,
+    "rationale": [
+      "Robotics & Humanoids",
+      "Official organizer information reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-10T15:36:33.111Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "nxp|inside nxp s unified robotics platform scalable hardware open sdk faster system development|2026-12-10",
+    "aliases": [
+      "https://www.edge-ai-vision.com/2026/11/upcoming-webinar-on-nxps-unified-robotics-platform/"
+    ],
+    "evidence": {
+      "title": "Inside NXP’s Unified Robotics Platform: Scalable Hardware, Open SDK, Faster System Development",
+      "schedule": "December 10, 2026 at 11:00 AM CST. NXP also lists a 3:00 AM CST session.",
+      "attendance": "NXP links to GoTo Webinar registration.",
+      "description": "NXP shows how its open software tools and hardware reference designs fit together, starting with its first drone designs.",
+      "cost": null
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-10T15:36:33.111Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"Inside NXP’s Unified Robotics Platform: Scalable Hardware, Open SDK, Faster System Development\",\"Inside NXP’s Unified Robotics Platform\",\"NXP\",\"https://www.nxp.com/\",\"Robotics & Humanoids\",\"Live webinar\",\"2026-12-10T11:00:00-06:00\",\"America/Chicago\",\"2026-12-10T17:00:00.000Z\",null,\"https://nxp.com/design/design-center/training/TIP-NXP-UNIFIED-ROBOTICS-PLATFORM\",\"https://nxp.com/design/design-center/training/TIP-NXP-UNIFIED-ROBOTICS-PLATFORM\",\"NXP shows how its open software tools and hardware reference designs fit together, starting with its first drone designs.\",\"unknown\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-10T15:36:33.111Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-10T15:36:33.111Z",
+      "validUntil": "2026-12-10T17:00:00.000Z",
+      "fingerprint": "[\"Inside NXP’s Unified Robotics Platform: Scalable Hardware, Open SDK, Faster System Development\",\"Inside NXP’s Unified Robotics Platform\",\"NXP\",\"https://www.nxp.com/\",\"Robotics & Humanoids\",\"Live webinar\",\"2026-12-10T11:00:00-06:00\",\"America/Chicago\",\"2026-12-10T17:00:00.000Z\",null,\"https://nxp.com/design/design-center/training/TIP-NXP-UNIFIED-ROBOTICS-PLATFORM\",\"https://nxp.com/design/design-center/training/TIP-NXP-UNIFIED-ROBOTICS-PLATFORM\",\"NXP shows how its open software tools and hardware reference designs fit together, starting with its first drone designs.\",\"unknown\",null]",
+      "note": "December 10, 2026 at 11:00 AM CST. NXP also lists a 3:00 AM CST session. NXP links to GoTo Webinar registration.",
+      "sourceUrls": [
+        "https://www.nxp.com/design/design-center/training/TIP-NXP-UNIFIED-ROBOTICS-PLATFORM",
+        "https://www.edge-ai-vision.com/2026/11/upcoming-webinar-on-nxps-unified-robotics-platform/"
+      ]
+    }
+  },
+  {
+    "id": "b36f0b6db2ae2931",
+    "officialTitle": "How to Use Vision-Guided Robotics in Bin Picking, Sorting, and Machine Tending",
+    "displayTitle": "Vision Guided Robots for Picking, Sorting and Machine Tending",
+    "organizer": "Vision Systems Design",
+    "organizerWebsite": "https://www.vision-systems.com/",
+    "category": "Machine Vision",
+    "format": "Live webinar",
+    "originalStart": "2026-12-10T16:00:00Z",
+    "sourceTimezone": "UTC",
+    "startUtc": "2026-12-10T16:00:00.000Z",
+    "endUtc": "2026-12-10T17:00:00.000Z",
+    "url": "https://www.vision-systems.com/webinars/webinar/55415860/how-to-use-vision-guided-robotics-in-bin-picking-sorting-and-machine-tending",
+    "sourceUrl": "https://www.vision-systems.com/webinars/webinar/55415860/how-to-use-vision-guided-robotics-in-bin-picking-sorting-and-machine-tending",
+    "summary": "David Dechow explains how lighting, camera choice and calibration affect robot picking, sorting and machine tending.",
+    "cost": "unknown",
+    "price": null,
+    "score": 78,
+    "rationale": [
+      "Machine Vision",
+      "Official organizer information reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-10T15:36:33.111Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "vision systems design|how to use vision guided robotics in bin picking sorting and machine tending|2026-12-10",
+    "aliases": [],
+    "evidence": {
+      "title": "How to Use Vision-Guided Robotics in Bin Picking, Sorting, and Machine Tending",
+      "schedule": "December 10, 2026 at 4:00 PM UTC, one hour.",
+      "attendance": "Vision Systems Design lists webinar registration and a webinar.net login link.",
+      "description": "David Dechow explains how lighting, camera choice and calibration affect robot picking, sorting and machine tending.",
+      "cost": null
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-10T15:36:33.111Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"How to Use Vision-Guided Robotics in Bin Picking, Sorting, and Machine Tending\",\"Vision Guided Robots for Picking, Sorting and Machine Tending\",\"Vision Systems Design\",\"https://www.vision-systems.com/\",\"Machine Vision\",\"Live webinar\",\"2026-12-10T16:00:00Z\",\"UTC\",\"2026-12-10T16:00:00.000Z\",\"2026-12-10T17:00:00.000Z\",\"https://vision-systems.com/webinars/webinar/55415860/how-to-use-vision-guided-robotics-in-bin-picking-sorting-and-machine-tending\",\"https://vision-systems.com/webinars/webinar/55415860/how-to-use-vision-guided-robotics-in-bin-picking-sorting-and-machine-tending\",\"David Dechow explains how lighting, camera choice and calibration affect robot picking, sorting and machine tending.\",\"unknown\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-10T15:36:33.111Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-10T15:36:33.111Z",
+      "validUntil": "2026-12-10T16:00:00.000Z",
+      "fingerprint": "[\"How to Use Vision-Guided Robotics in Bin Picking, Sorting, and Machine Tending\",\"Vision Guided Robots for Picking, Sorting and Machine Tending\",\"Vision Systems Design\",\"https://www.vision-systems.com/\",\"Machine Vision\",\"Live webinar\",\"2026-12-10T16:00:00Z\",\"UTC\",\"2026-12-10T16:00:00.000Z\",\"2026-12-10T17:00:00.000Z\",\"https://vision-systems.com/webinars/webinar/55415860/how-to-use-vision-guided-robotics-in-bin-picking-sorting-and-machine-tending\",\"https://vision-systems.com/webinars/webinar/55415860/how-to-use-vision-guided-robotics-in-bin-picking-sorting-and-machine-tending\",\"David Dechow explains how lighting, camera choice and calibration affect robot picking, sorting and machine tending.\",\"unknown\",null]",
+      "note": "December 10, 2026 at 4:00 PM UTC, one hour. Vision Systems Design lists webinar registration and a webinar.net login link.",
+      "sourceUrls": [
+        "https://www.vision-systems.com/webinars/webinar/55415860/how-to-use-vision-guided-robotics-in-bin-picking-sorting-and-machine-tending"
+      ]
+    }
+  },
+  {
+    "id": "ceeb5e79be6c3b21",
+    "officialTitle": "Deploy PyTorch Models on Microcontrollers with ExecuTorch",
+    "displayTitle": "Deploy PyTorch Models on Microcontrollers with ExecuTorch",
+    "organizer": "Arm / Meta",
+    "organizerWebsite": "https://developer.arm.com/",
+    "category": "Edge AI",
+    "format": "Live webinar",
+    "originalStart": "2026-12-10T16:00:00Z",
+    "sourceTimezone": "UTC",
+    "startUtc": "2026-12-10T16:00:00.000Z",
+    "endUtc": null,
+    "url": "https://developer.arm.com/embedded-and-microcontrollers/pytorch-executorch-edge-ai",
+    "sourceUrl": "https://developer.arm.com/embedded-and-microcontrollers/pytorch-executorch-edge-ai",
+    "summary": "Arm and Meta show how to deploy PyTorch models on microcontrollers, use hardware acceleration and test on a physical device.",
+    "cost": "unknown",
+    "price": null,
+    "score": 78,
+    "rationale": [
+      "Edge AI",
+      "Official organizer information reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-10T15:36:33.111Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "arm meta|deploy pytorch models on microcontrollers with executorch|2026-12-10",
+    "aliases": [],
+    "evidence": {
+      "title": "Deploy PyTorch Models on Microcontrollers with ExecuTorch",
+      "schedule": "December 10, 2026 at 8 a.m. PST, 4 p.m. GMT or 5 p.m. CET.",
+      "attendance": "Arm’s developer page provides registration for the webinar.",
+      "description": "Arm and Meta show how to deploy PyTorch models on microcontrollers, use hardware acceleration and test on a physical device.",
+      "cost": null
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-10T15:36:33.111Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"Deploy PyTorch Models on Microcontrollers with ExecuTorch\",\"Deploy PyTorch Models on Microcontrollers with ExecuTorch\",\"Arm / Meta\",\"https://developer.arm.com/\",\"Edge AI\",\"Live webinar\",\"2026-12-10T16:00:00Z\",\"UTC\",\"2026-12-10T16:00:00.000Z\",null,\"https://developer.arm.com/embedded-and-microcontrollers/pytorch-executorch-edge-ai\",\"https://developer.arm.com/embedded-and-microcontrollers/pytorch-executorch-edge-ai\",\"Arm and Meta show how to deploy PyTorch models on microcontrollers, use hardware acceleration and test on a physical device.\",\"unknown\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-10T15:36:33.111Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-10T15:36:33.111Z",
+      "validUntil": "2026-12-10T16:00:00.000Z",
+      "fingerprint": "[\"Deploy PyTorch Models on Microcontrollers with ExecuTorch\",\"Deploy PyTorch Models on Microcontrollers with ExecuTorch\",\"Arm / Meta\",\"https://developer.arm.com/\",\"Edge AI\",\"Live webinar\",\"2026-12-10T16:00:00Z\",\"UTC\",\"2026-12-10T16:00:00.000Z\",null,\"https://developer.arm.com/embedded-and-microcontrollers/pytorch-executorch-edge-ai\",\"https://developer.arm.com/embedded-and-microcontrollers/pytorch-executorch-edge-ai\",\"Arm and Meta show how to deploy PyTorch models on microcontrollers, use hardware acceleration and test on a physical device.\",\"unknown\",null]",
+      "note": "December 10, 2026 at 8 a.m. PST, 4 p.m. GMT or 5 p.m. CET. Arm’s developer page provides registration for the webinar.",
+      "sourceUrls": [
+        "https://developer.arm.com/embedded-and-microcontrollers/pytorch-executorch-edge-ai"
+      ]
+    }
+  },
+  {
+    "id": "a736e96bff028355",
+    "officialTitle": "Lighting-Robust Robot Vision in 5 Minutes",
+    "displayTitle": "Lighting Robust Robot Vision in 5 Minutes",
+    "organizer": "Lentil Robotics",
+    "organizerWebsite": "https://lentilrobotics.com/",
+    "category": "Machine Vision",
+    "format": "Live demonstration",
+    "originalStart": "2026-12-14T18:00:00+01:00",
+    "sourceTimezone": "Europe/Berlin",
+    "startUtc": "2026-12-14T17:00:00.000Z",
+    "endUtc": "2026-12-14T17:45:00.000Z",
+    "additionalSessions": [
+      {
+        "startUtc": "2026-12-15T08:00:00.000Z",
+        "endUtc": "2026-12-15T08:45:00.000Z"
+      }
+    ],
+    "url": "https://lentilrobotics.com/events",
+    "sourceUrl": "https://lentilrobotics.com/events",
+    "summary": "Lentil CEO Amanda Malmqvist trains a robot vision system and shows it guiding a robot to grasp a reflective object under changing light.",
+    "cost": "unknown",
+    "price": null,
+    "score": 95,
+    "rationale": [
+      "Machine Vision",
+      "Official organizer information reviewed."
+    ],
+    "priority": true,
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-10T15:38:37.617Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "lentil robotics|lighting robust robot vision in 5 minutes|2026-12-14",
+    "aliases": [],
+    "evidence": {
+      "title": "Lighting-Robust Robot Vision in 5 Minutes",
+      "schedule": "December 14 at 18:00 CET for US and Europe, and December 15 at 09:00 CET for Asia and Europe. Both sessions are 45 minutes.",
+      "attendance": "Lentil Robotics provides a Zoom registration link for each session on the same event page.",
+      "description": "Lentil CEO Amanda Malmqvist trains a robot vision system and shows it guiding a robot to grasp a reflective object under changing light.",
+      "cost": null
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-10T15:38:37.617Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"Lighting-Robust Robot Vision in 5 Minutes\",\"Lighting Robust Robot Vision in 5 Minutes\",\"Lentil Robotics\",\"https://lentilrobotics.com/\",\"Machine Vision\",\"Live demonstration\",\"2026-12-14T18:00:00+01:00\",\"Europe/Berlin\",\"2026-12-14T17:00:00.000Z\",\"2026-12-14T17:45:00.000Z\",\"https://lentilrobotics.com/events\",\"https://lentilrobotics.com/events\",\"Lentil CEO Amanda Malmqvist trains a robot vision system and shows it guiding a robot to grasp a reflective object under changing light.\",\"unknown\",null,[{\"startUtc\":\"2026-12-15T08:00:00.000Z\",\"endUtc\":\"2026-12-15T08:45:00.000Z\"}]]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-10T15:38:37.617Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-10T15:38:37.617Z",
+      "validUntil": "2026-12-14T17:00:00.000Z",
+      "fingerprint": "[\"Lighting-Robust Robot Vision in 5 Minutes\",\"Lighting Robust Robot Vision in 5 Minutes\",\"Lentil Robotics\",\"https://lentilrobotics.com/\",\"Machine Vision\",\"Live demonstration\",\"2026-12-14T18:00:00+01:00\",\"Europe/Berlin\",\"2026-12-14T17:00:00.000Z\",\"2026-12-14T17:45:00.000Z\",\"https://lentilrobotics.com/events\",\"https://lentilrobotics.com/events\",\"Lentil CEO Amanda Malmqvist trains a robot vision system and shows it guiding a robot to grasp a reflective object under changing light.\",\"unknown\",null,[{\"startUtc\":\"2026-12-15T08:00:00.000Z\",\"endUtc\":\"2026-12-15T08:45:00.000Z\"}]]",
+      "note": "December 14 at 18:00 CET for US and Europe, and December 15 at 09:00 CET for Asia and Europe. Both sessions are 45 minutes. Lentil Robotics provides a Zoom registration link for each session on the same event page.",
+      "sourceUrls": [
+        "https://lentilrobotics.com/events"
+      ]
+    }
+  },
+  {
+    "id": "414fc1834788fde3",
+    "officialTitle": "Using Machine Vision Technologies in Metrology Applications",
+    "displayTitle": "Using Machine Vision for Precision Measurement",
+    "organizer": "Vision Systems Design",
+    "organizerWebsite": "https://www.vision-systems.com/",
+    "category": "Machine Vision",
+    "format": "Live webinar",
+    "originalStart": "2026-12-15T16:00:00Z",
+    "sourceTimezone": "UTC",
+    "startUtc": "2026-12-15T16:00:00.000Z",
+    "endUtc": "2026-12-15T17:00:00.000Z",
+    "url": "https://www.vision-systems.com/webinars/webinar/55415867/using-machine-vision-technologies-in-metrology-applications",
+    "sourceUrl": "https://www.vision-systems.com/webinars/webinar/55415867/using-machine-vision-technologies-in-metrology-applications",
+    "summary": "This webinar covers how manufacturers use machine vision to measure parts and evaluate the accuracy of automated inspection.",
+    "cost": "unknown",
+    "price": null,
+    "score": 78,
+    "rationale": [
+      "Machine Vision",
+      "Official organizer information reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-10T15:36:33.111Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "vision systems design|using machine vision technologies in metrology applications|2026-12-15",
+    "aliases": [],
+    "evidence": {
+      "title": "Using Machine Vision Technologies in Metrology Applications",
+      "schedule": "December 15, 2026 at 4:00 PM UTC, one hour.",
+      "attendance": "Vision Systems Design lists webinar registration and a webinar.net login link.",
+      "description": "This webinar covers how manufacturers use machine vision to measure parts and evaluate the accuracy of automated inspection.",
+      "cost": null
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-10T15:36:33.111Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"Using Machine Vision Technologies in Metrology Applications\",\"Using Machine Vision for Precision Measurement\",\"Vision Systems Design\",\"https://www.vision-systems.com/\",\"Machine Vision\",\"Live webinar\",\"2026-12-15T16:00:00Z\",\"UTC\",\"2026-12-15T16:00:00.000Z\",\"2026-12-15T17:00:00.000Z\",\"https://vision-systems.com/webinars/webinar/55415867/using-machine-vision-technologies-in-metrology-applications\",\"https://vision-systems.com/webinars/webinar/55415867/using-machine-vision-technologies-in-metrology-applications\",\"This webinar covers how manufacturers use machine vision to measure parts and evaluate the accuracy of automated inspection.\",\"unknown\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-10T15:36:33.111Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-10T15:36:33.111Z",
+      "validUntil": "2026-12-15T16:00:00.000Z",
+      "fingerprint": "[\"Using Machine Vision Technologies in Metrology Applications\",\"Using Machine Vision for Precision Measurement\",\"Vision Systems Design\",\"https://www.vision-systems.com/\",\"Machine Vision\",\"Live webinar\",\"2026-12-15T16:00:00Z\",\"UTC\",\"2026-12-15T16:00:00.000Z\",\"2026-12-15T17:00:00.000Z\",\"https://vision-systems.com/webinars/webinar/55415867/using-machine-vision-technologies-in-metrology-applications\",\"https://vision-systems.com/webinars/webinar/55415867/using-machine-vision-technologies-in-metrology-applications\",\"This webinar covers how manufacturers use machine vision to measure parts and evaluate the accuracy of automated inspection.\",\"unknown\",null]",
+      "note": "December 15, 2026 at 4:00 PM UTC, one hour. Vision Systems Design lists webinar registration and a webinar.net login link.",
+      "sourceUrls": [
+        "https://www.vision-systems.com/webinars/webinar/55415867/using-machine-vision-technologies-in-metrology-applications"
+      ]
+    }
+  },
+  {
+    "id": "16cbedaf8ec5c3df",
+    "officialTitle": "AI-Enhanced Robotics: From Inspection to Intelligent Fabrication",
+    "displayTitle": "Robotics for Inspection and Fabrication",
+    "organizer": "Engineering Institute of Technology",
+    "organizerWebsite": "https://www.eit.edu.au/",
+    "category": "Robotics & Humanoids",
+    "format": "Live webinar",
+    "originalStart": "2026-12-16T00:00:00Z",
+    "sourceTimezone": "UTC",
+    "startUtc": "2026-12-16T00:00:00.000Z",
+    "endUtc": "2026-12-16T01:00:00.000Z",
+    "url": "https://www.eit.edu.au/event/ai-enhanced-robotics-inspection-fabrication/",
+    "sourceUrl": "https://www.eit.edu.au/event/ai-enhanced-robotics-inspection-fabrication/",
+    "summary": "This webinar looks at how robots use AI to inspect equipment and adapt fabrication tasks to what they sense.",
+    "cost": "free",
+    "price": null,
+    "score": 78,
+    "rationale": [
+      "Robotics & Humanoids",
+      "Official organizer information reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-10T15:36:33.111Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "engineering institute of technology|ai enhanced robotics from inspection to intelligent fabrication|2026-12-16",
+    "aliases": [],
+    "evidence": {
+      "title": "AI-Enhanced Robotics: From Inspection to Intelligent Fabrication",
+      "schedule": "December 16, 2026 from 12:00 to 1:00 AM UTC.",
+      "attendance": "EIT labels the event an online webinar and provides registration.",
+      "description": "This webinar looks at how robots use AI to inspect equipment and adapt fabrication tasks to what they sense.",
+      "cost": "EIT labels it a free webinar."
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-10T15:36:33.111Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"AI-Enhanced Robotics: From Inspection to Intelligent Fabrication\",\"Robotics for Inspection and Fabrication\",\"Engineering Institute of Technology\",\"https://www.eit.edu.au/\",\"Robotics & Humanoids\",\"Live webinar\",\"2026-12-16T00:00:00Z\",\"UTC\",\"2026-12-16T00:00:00.000Z\",\"2026-12-16T01:00:00.000Z\",\"https://eit.edu.au/event/ai-enhanced-robotics-inspection-fabrication\",\"https://eit.edu.au/event/ai-enhanced-robotics-inspection-fabrication\",\"This webinar looks at how robots use AI to inspect equipment and adapt fabrication tasks to what they sense.\",\"free\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-10T15:36:33.111Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-10T15:36:33.111Z",
+      "validUntil": "2026-12-16T00:00:00.000Z",
+      "fingerprint": "[\"AI-Enhanced Robotics: From Inspection to Intelligent Fabrication\",\"Robotics for Inspection and Fabrication\",\"Engineering Institute of Technology\",\"https://www.eit.edu.au/\",\"Robotics & Humanoids\",\"Live webinar\",\"2026-12-16T00:00:00Z\",\"UTC\",\"2026-12-16T00:00:00.000Z\",\"2026-12-16T01:00:00.000Z\",\"https://eit.edu.au/event/ai-enhanced-robotics-inspection-fabrication\",\"https://eit.edu.au/event/ai-enhanced-robotics-inspection-fabrication\",\"This webinar looks at how robots use AI to inspect equipment and adapt fabrication tasks to what they sense.\",\"free\",null]",
+      "note": "December 16, 2026 from 12:00 to 1:00 AM UTC. EIT labels the event an online webinar and provides registration.",
+      "sourceUrls": [
+        "https://www.eit.edu.au/event/ai-enhanced-robotics-inspection-fabrication/"
+      ]
+    }
+  },
+  {
+    "id": "b02a2e9ac695660c",
+    "officialTitle": "Can the Dyad Agent Design and Verify an Electric Forklift?",
+    "displayTitle": "Can the Dyad Agent Design and Verify an Electric Forklift?",
+    "organizer": "JuliaHub",
+    "organizerWebsite": "https://juliahub.com/",
+    "category": "Simulation & Digital Twins",
+    "format": "Live webinar",
+    "originalStart": "2026-12-16T12:00:00-05:00",
+    "sourceTimezone": "America/New_York",
+    "startUtc": "2026-12-16T17:00:00.000Z",
+    "endUtc": "2026-12-16T18:00:00.000Z",
+    "url": "https://juliahub.com/events/can-an-ai-agent-design-and-verify-a-real-engineering-system",
+    "sourceUrl": "https://juliahub.com/events/can-an-ai-agent-design-and-verify-a-real-engineering-system",
+    "summary": "JuliaHub shows how it tested its Dyad AI agent on electric forklift design requirements and reviewed the resulting engineering work.",
+    "cost": "unknown",
+    "price": null,
+    "score": 78,
+    "rationale": [
+      "Simulation & Digital Twins",
+      "Official organizer information reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-10T15:36:33.111Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "juliahub|can the dyad agent design and verify an electric forklift|2026-12-16",
+    "aliases": [],
+    "evidence": {
+      "title": "Can the Dyad Agent Design and Verify an Electric Forklift?",
+      "schedule": "JuliaHub’s event metadata lists noon to 1:00 PM EST on December 16, 2026.",
+      "attendance": "JuliaHub labels it a webinar and provides registration.",
+      "description": "JuliaHub shows how it tested its Dyad AI agent on electric forklift design requirements and reviewed the resulting engineering work.",
+      "cost": null
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-10T15:36:33.111Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"Can the Dyad Agent Design and Verify an Electric Forklift?\",\"Can the Dyad Agent Design and Verify an Electric Forklift?\",\"JuliaHub\",\"https://juliahub.com/\",\"Simulation & Digital Twins\",\"Live webinar\",\"2026-12-16T12:00:00-05:00\",\"America/New_York\",\"2026-12-16T17:00:00.000Z\",\"2026-12-16T18:00:00.000Z\",\"https://juliahub.com/events/can-an-ai-agent-design-and-verify-a-real-engineering-system\",\"https://juliahub.com/events/can-an-ai-agent-design-and-verify-a-real-engineering-system\",\"JuliaHub shows how it tested its Dyad AI agent on electric forklift design requirements and reviewed the resulting engineering work.\",\"unknown\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-10T15:36:33.111Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-10T15:36:33.111Z",
+      "validUntil": "2026-12-16T17:00:00.000Z",
+      "fingerprint": "[\"Can the Dyad Agent Design and Verify an Electric Forklift?\",\"Can the Dyad Agent Design and Verify an Electric Forklift?\",\"JuliaHub\",\"https://juliahub.com/\",\"Simulation & Digital Twins\",\"Live webinar\",\"2026-12-16T12:00:00-05:00\",\"America/New_York\",\"2026-12-16T17:00:00.000Z\",\"2026-12-16T18:00:00.000Z\",\"https://juliahub.com/events/can-an-ai-agent-design-and-verify-a-real-engineering-system\",\"https://juliahub.com/events/can-an-ai-agent-design-and-verify-a-real-engineering-system\",\"JuliaHub shows how it tested its Dyad AI agent on electric forklift design requirements and reviewed the resulting engineering work.\",\"unknown\",null]",
+      "note": "JuliaHub’s event metadata lists noon to 1:00 PM EST on December 16, 2026. JuliaHub labels it a webinar and provides registration.",
+      "sourceUrls": [
+        "https://juliahub.com/events/can-an-ai-agent-design-and-verify-a-real-engineering-system"
+      ]
+    }
+  },
+  {
+    "id": "144222606b6f9fe2",
+    "officialTitle": "Bring Your Robot Ideas to Life This Holiday",
+    "displayTitle": "Bring Your Robot Ideas to Life This Holiday",
+    "organizer": "NVIDIA",
+    "organizerWebsite": "https://www.nvidia.com/",
+    "category": "Robotics & Humanoids",
+    "format": "Livestream",
+    "originalStart": "2026-12-16T09:00:00-08:00",
+    "sourceTimezone": "America/Los_Angeles",
+    "startUtc": "2026-12-16T17:00:00.000Z",
+    "endUtc": "2026-12-16T18:00:00.000Z",
+    "url": "https://forums.developer.nvidia.com/t/livestream-bring-your-robot-ideas-to-life-this-holiday-dec-16-9am-pst/391720",
+    "sourceUrl": "https://forums.developer.nvidia.com/t/livestream-bring-your-robot-ideas-to-life-this-holiday-dec-16-9am-pst/391720",
+    "summary": "Three developers demo robots running on Jetson and explain how they chose open models, deployed them and handled hardware constraints.",
+    "cost": "free",
+    "price": null,
+    "score": 95,
+    "rationale": [
+      "Robotics & Humanoids",
+      "Official organizer information reviewed."
+    ],
+    "priority": true,
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-10T15:36:33.111Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "nvidia|bring your robot ideas to life this holiday|2026-12-16",
+    "aliases": [],
+    "evidence": {
+      "title": "Bring Your Robot Ideas to Life This Holiday",
+      "schedule": "Wednesday, December 16, 2026, 9 to 10 a.m. PT or noon to 1 p.m. ET.",
+      "attendance": "NVIDIA links to the public YouTube livestream and a calendar invite.",
+      "description": "Three developers demo robots running on Jetson and explain how they chose open models, deployed them and handled hardware constraints.",
+      "cost": "Public YouTube livestream."
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-10T15:36:33.111Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"Bring Your Robot Ideas to Life This Holiday\",\"Bring Your Robot Ideas to Life This Holiday\",\"NVIDIA\",\"https://www.nvidia.com/\",\"Robotics & Humanoids\",\"Livestream\",\"2026-12-16T09:00:00-08:00\",\"America/Los_Angeles\",\"2026-12-16T17:00:00.000Z\",\"2026-12-16T18:00:00.000Z\",\"https://forums.developer.nvidia.com/t/livestream-bring-your-robot-ideas-to-life-this-holiday-dec-16-9am-pst/391720\",\"https://forums.developer.nvidia.com/t/livestream-bring-your-robot-ideas-to-life-this-holiday-dec-16-9am-pst/391720\",\"Three developers demo robots running on Jetson and explain how they chose open models, deployed them and handled hardware constraints.\",\"free\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-10T15:36:33.111Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-10T15:36:33.111Z",
+      "validUntil": "2026-12-16T17:00:00.000Z",
+      "fingerprint": "[\"Bring Your Robot Ideas to Life This Holiday\",\"Bring Your Robot Ideas to Life This Holiday\",\"NVIDIA\",\"https://www.nvidia.com/\",\"Robotics & Humanoids\",\"Livestream\",\"2026-12-16T09:00:00-08:00\",\"America/Los_Angeles\",\"2026-12-16T17:00:00.000Z\",\"2026-12-16T18:00:00.000Z\",\"https://forums.developer.nvidia.com/t/livestream-bring-your-robot-ideas-to-life-this-holiday-dec-16-9am-pst/391720\",\"https://forums.developer.nvidia.com/t/livestream-bring-your-robot-ideas-to-life-this-holiday-dec-16-9am-pst/391720\",\"Three developers demo robots running on Jetson and explain how they chose open models, deployed them and handled hardware constraints.\",\"free\",null]",
+      "note": "Wednesday, December 16, 2026, 9 to 10 a.m. PT or noon to 1 p.m. ET. NVIDIA links to the public YouTube livestream and a calendar invite.",
+      "sourceUrls": [
+        "https://forums.developer.nvidia.com/t/livestream-bring-your-robot-ideas-to-life-this-holiday-dec-16-9am-pst/391720"
+      ]
+    }
+  },
+  {
+    "id": "3136e1221d548199",
+    "officialTitle": "From Automation to Augmentation: Leading the Human-AI Revolution on the Factory Floor",
+    "displayTitle": "AI and the Factory Workforce",
+    "organizer": "American Society for Quality",
+    "organizerWebsite": "https://asq.org/",
+    "category": "Industrial Automation",
+    "format": "Live webinar",
+    "originalStart": "2027-01-06T18:00:00-05:00",
+    "sourceTimezone": "America/New_York",
+    "startUtc": "2027-01-06T23:00:00.000Z",
+    "endUtc": "2027-01-07T00:00:00.000Z",
+    "url": "https://my.asq.org/events/event-description?CalendarEventKey=177653ee-980f-41f7-a525-01a23fc6c02d&CommunityKey=93270597-5892-401d-b55b-299af7918bec&Home=%2Fcommunities%2Fcommunity-home%2Frecent-community-events",
+    "sourceUrl": "https://my.asq.org/events/event-description?CalendarEventKey=177653ee-980f-41f7-a525-01a23fc6c02d&CommunityKey=93270597-5892-401d-b55b-299af7918bec&Home=%2Fcommunities%2Fcommunity-home%2Frecent-community-events",
+    "summary": "Adil Dalal discusses how manufacturing teams can use AI and robotics to improve processes and train workers for changing roles.",
+    "cost": "unknown",
+    "price": null,
+    "score": 78,
+    "rationale": [
+      "Industrial Automation",
+      "Official organizer information reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-10T15:36:33.111Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "american society for quality|from automation to augmentation leading the human ai revolution on the factory floor|2027-01-06",
+    "aliases": [],
+    "evidence": {
+      "title": "From Automation to Augmentation: Leading the Human-AI Revolution on the Factory Floor",
+      "schedule": "January 6, 2027 from 6:00 to 7:00 PM Eastern.",
+      "attendance": "ASQ’s Quality Management Division lists the webinar and links to registration.",
+      "description": "Adil Dalal discusses how manufacturing teams can use AI and robotics to improve processes and train workers for changing roles.",
+      "cost": null
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-10T15:36:33.111Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"From Automation to Augmentation: Leading the Human-AI Revolution on the Factory Floor\",\"AI and the Factory Workforce\",\"American Society for Quality\",\"https://asq.org/\",\"Industrial Automation\",\"Live webinar\",\"2027-01-06T18:00:00-05:00\",\"America/New_York\",\"2027-01-06T23:00:00.000Z\",\"2027-01-07T00:00:00.000Z\",\"https://my.asq.org/events/event-description?CalendarEventKey=177653ee-980f-41f7-a525-01a23fc6c02d&CommunityKey=93270597-5892-401d-b55b-299af7918bec&Home=%2Fcommunities%2Fcommunity-home%2Frecent-community-events\",\"https://my.asq.org/events/event-description?CalendarEventKey=177653ee-980f-41f7-a525-01a23fc6c02d&CommunityKey=93270597-5892-401d-b55b-299af7918bec&Home=%2Fcommunities%2Fcommunity-home%2Frecent-community-events\",\"Adil Dalal discusses how manufacturing teams can use AI and robotics to improve processes and train workers for changing roles.\",\"unknown\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-10T15:36:33.111Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-10T15:36:33.111Z",
+      "validUntil": "2027-01-06T23:00:00.000Z",
+      "fingerprint": "[\"From Automation to Augmentation: Leading the Human-AI Revolution on the Factory Floor\",\"AI and the Factory Workforce\",\"American Society for Quality\",\"https://asq.org/\",\"Industrial Automation\",\"Live webinar\",\"2027-01-06T18:00:00-05:00\",\"America/New_York\",\"2027-01-06T23:00:00.000Z\",\"2027-01-07T00:00:00.000Z\",\"https://my.asq.org/events/event-description?CalendarEventKey=177653ee-980f-41f7-a525-01a23fc6c02d&CommunityKey=93270597-5892-401d-b55b-299af7918bec&Home=%2Fcommunities%2Fcommunity-home%2Frecent-community-events\",\"https://my.asq.org/events/event-description?CalendarEventKey=177653ee-980f-41f7-a525-01a23fc6c02d&CommunityKey=93270597-5892-401d-b55b-299af7918bec&Home=%2Fcommunities%2Fcommunity-home%2Frecent-community-events\",\"Adil Dalal discusses how manufacturing teams can use AI and robotics to improve processes and train workers for changing roles.\",\"unknown\",null]",
+      "note": "January 6, 2027 from 6:00 to 7:00 PM Eastern. ASQ’s Quality Management Division lists the webinar and links to registration.",
+      "sourceUrls": [
+        "https://my.asq.org/events/event-description?CalendarEventKey=177653ee-980f-41f7-a525-01a23fc6c02d&CommunityKey=93270597-5892-401d-b55b-299af7918bec&Home=%2Fcommunities%2Fcommunity-home%2Frecent-community-events"
+      ]
+    }
+  },
+  {
+    "id": "ab58c98a5fae8bf9",
+    "officialTitle": "Modeling with AI in COMSOL Multiphysics",
+    "displayTitle": "Modeling with AI in COMSOL Multiphysics",
+    "organizer": "COMSOL",
+    "organizerWebsite": "https://www.comsol.com/",
+    "category": "Simulation & Digital Twins",
+    "format": "Live webinar",
+    "originalStart": "2027-01-12T10:00:00+02:00",
+    "sourceTimezone": "Europe/Helsinki",
+    "startUtc": "2027-01-12T08:00:00.000Z",
+    "endUtc": "2027-01-12T09:00:00.000Z",
+    "url": "https://www.comsol.com/events/special/modeling-with-ai-in-comsol-multiphysics-140771",
+    "sourceUrl": "https://www.comsol.com/events/special/modeling-with-ai-in-comsol-multiphysics-140771",
+    "summary": "COMSOL demonstrates how AI agents interact with Multiphysics models and where they can assist in a simulation workflow.",
+    "cost": "unknown",
+    "price": null,
+    "score": 78,
+    "rationale": [
+      "Simulation & Digital Twins",
+      "Official organizer information reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-10T15:36:33.111Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "comsol|modeling with ai in comsol multiphysics|2027-01-12",
+    "aliases": [],
+    "evidence": {
+      "title": "Modeling with AI in COMSOL Multiphysics",
+      "schedule": "January 12, 2027 from 10:00 to 11:00 a.m. EET.",
+      "attendance": "COMSOL identifies this as online and provides a registration form.",
+      "description": "COMSOL demonstrates how AI agents interact with Multiphysics models and where they can assist in a simulation workflow.",
+      "cost": null
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-10T15:36:33.111Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"Modeling with AI in COMSOL Multiphysics\",\"Modeling with AI in COMSOL Multiphysics\",\"COMSOL\",\"https://www.comsol.com/\",\"Simulation & Digital Twins\",\"Live webinar\",\"2027-01-12T10:00:00+02:00\",\"Europe/Helsinki\",\"2027-01-12T08:00:00.000Z\",\"2027-01-12T09:00:00.000Z\",\"https://comsol.com/events/special/modeling-with-ai-in-comsol-multiphysics-140771\",\"https://comsol.com/events/special/modeling-with-ai-in-comsol-multiphysics-140771\",\"COMSOL demonstrates how AI agents interact with Multiphysics models and where they can assist in a simulation workflow.\",\"unknown\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-10T15:36:33.111Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-10T15:36:33.111Z",
+      "validUntil": "2027-01-09T15:36:33.111Z",
+      "fingerprint": "[\"Modeling with AI in COMSOL Multiphysics\",\"Modeling with AI in COMSOL Multiphysics\",\"COMSOL\",\"https://www.comsol.com/\",\"Simulation & Digital Twins\",\"Live webinar\",\"2027-01-12T10:00:00+02:00\",\"Europe/Helsinki\",\"2027-01-12T08:00:00.000Z\",\"2027-01-12T09:00:00.000Z\",\"https://comsol.com/events/special/modeling-with-ai-in-comsol-multiphysics-140771\",\"https://comsol.com/events/special/modeling-with-ai-in-comsol-multiphysics-140771\",\"COMSOL demonstrates how AI agents interact with Multiphysics models and where they can assist in a simulation workflow.\",\"unknown\",null]",
+      "note": "January 12, 2027 from 10:00 to 11:00 a.m. EET. COMSOL identifies this as online and provides a registration form.",
+      "sourceUrls": [
+        "https://www.comsol.com/events/special/modeling-with-ai-in-comsol-multiphysics-140771"
+      ]
+    }
+  },
+  {
+    "id": "018e241b673338ba",
+    "officialTitle": "Cut Factory Downtime, Improve Efficiency, Reduce Costs",
+    "displayTitle": "Cut Factory Downtime, Improve Efficiency, Reduce Costs",
+    "organizer": "Factbird / IChemE",
+    "organizerWebsite": "https://www.icheme.org/",
+    "category": "Industrial Automation",
+    "format": "Live webinar",
+    "originalStart": "2027-01-15T09:00:00Z",
+    "sourceTimezone": "Europe/London",
+    "startUtc": "2027-01-15T09:00:00.000Z",
+    "endUtc": "2027-01-15T10:00:00.000Z",
+    "url": "https://www.icheme.org/knowledge-networks/communities/special-interest-groups/process-management-and-control/events/15-01-2027-cut-factory-downtime-improve-efficiency-reduce-costs/",
+    "sourceUrl": "https://www.icheme.org/knowledge-networks/communities/special-interest-groups/process-management-and-control/events/15-01-2027-cut-factory-downtime-improve-efficiency-reduce-costs/",
+    "summary": "Factbird explains how production data helps factory teams identify sources of downtime and prioritize changes that improve line performance.",
+    "cost": "unknown",
+    "price": null,
+    "score": 78,
+    "rationale": [
+      "Industrial Automation",
+      "Official organizer information reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-10T15:36:33.111Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "factbird icheme|cut factory downtime improve efficiency reduce costs|2027-01-15",
+    "aliases": [],
+    "evidence": {
+      "title": "Cut Factory Downtime, Improve Efficiency, Reduce Costs",
+      "schedule": "January 15, 2027 from 09:00 to 10:00 GMT.",
+      "attendance": "IChemE lists online attendance and provides Microsoft Teams registration.",
+      "description": "Factbird explains how production data helps factory teams identify sources of downtime and prioritize changes that improve line performance.",
+      "cost": null
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-10T15:36:33.111Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"Cut Factory Downtime, Improve Efficiency, Reduce Costs\",\"Cut Factory Downtime, Improve Efficiency, Reduce Costs\",\"Factbird / IChemE\",\"https://www.icheme.org/\",\"Industrial Automation\",\"Live webinar\",\"2027-01-15T09:00:00Z\",\"Europe/London\",\"2027-01-15T09:00:00.000Z\",\"2027-01-15T10:00:00.000Z\",\"https://icheme.org/knowledge-networks/communities/special-interest-groups/process-management-and-control/events/15-01-2027-cut-factory-downtime-improve-efficiency-reduce-costs\",\"https://icheme.org/knowledge-networks/communities/special-interest-groups/process-management-and-control/events/15-01-2027-cut-factory-downtime-improve-efficiency-reduce-costs\",\"Factbird explains how production data helps factory teams identify sources of downtime and prioritize changes that improve line performance.\",\"unknown\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-10T15:36:33.111Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-10T15:36:33.111Z",
+      "validUntil": "2027-01-09T15:36:33.111Z",
+      "fingerprint": "[\"Cut Factory Downtime, Improve Efficiency, Reduce Costs\",\"Cut Factory Downtime, Improve Efficiency, Reduce Costs\",\"Factbird / IChemE\",\"https://www.icheme.org/\",\"Industrial Automation\",\"Live webinar\",\"2027-01-15T09:00:00Z\",\"Europe/London\",\"2027-01-15T09:00:00.000Z\",\"2027-01-15T10:00:00.000Z\",\"https://icheme.org/knowledge-networks/communities/special-interest-groups/process-management-and-control/events/15-01-2027-cut-factory-downtime-improve-efficiency-reduce-costs\",\"https://icheme.org/knowledge-networks/communities/special-interest-groups/process-management-and-control/events/15-01-2027-cut-factory-downtime-improve-efficiency-reduce-costs\",\"Factbird explains how production data helps factory teams identify sources of downtime and prioritize changes that improve line performance.\",\"unknown\",null]",
+      "note": "January 15, 2027 from 09:00 to 10:00 GMT. IChemE lists online attendance and provides Microsoft Teams registration.",
+      "sourceUrls": [
+        "https://www.icheme.org/knowledge-networks/communities/special-interest-groups/process-management-and-control/events/15-01-2027-cut-factory-downtime-improve-efficiency-reduce-costs/"
+      ]
+    }
+  },
+  {
+    "id": "9bcceea1e33f23ed",
+    "officialTitle": "Predictions 2027: Automation, Robotics, and Smart Manufacturing",
+    "displayTitle": "Predictions 2027: Automation, Robotics, and Smart Manufacturing",
+    "organizer": "Forrester",
+    "organizerWebsite": "https://www.forrester.com/",
+    "category": "Industrial Automation",
+    "format": "Live webinar",
+    "originalStart": "2027-01-19T16:00:00Z",
+    "sourceTimezone": "UTC",
+    "startUtc": "2027-01-19T16:00:00.000Z",
+    "endUtc": "2027-01-19T16:40:00.000Z",
+    "url": "https://www.forrester.com/webinar/predictions-2027-automation-robotics-and-smart-manufacturing/WEB201786",
+    "sourceUrl": "https://www.forrester.com/webinar/predictions-2027-automation-robotics-and-smart-manufacturing/WEB201786",
+    "summary": "Forrester analysts discuss their 2027 forecasts for automation, robotics and smart manufacturing, with time for audience questions.",
+    "cost": "paid",
+    "price": "$300 for nonclients",
+    "score": 78,
+    "rationale": [
+      "Industrial Automation",
+      "Official organizer information reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-10T15:36:33.111Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "forrester|predictions 2027 automation robotics and smart manufacturing|2027-01-19",
+    "aliases": [],
+    "evidence": {
+      "title": "Predictions 2027: Automation, Robotics, and Smart Manufacturing",
+      "schedule": "The page displays 4:00 to 4:40 PM CUT. Forrester’s embedded startDate and endDate are 2027-01-19T16:00:00.000Z and 2027-01-19T16:40:00.000Z.",
+      "attendance": "Forrester lists a client login and webinar purchase, with Webex attendance details sent by email.",
+      "description": "Forrester analysts discuss their 2027 forecasts for automation, robotics and smart manufacturing, with time for audience questions.",
+      "cost": "Forrester lists a $300 purchase and separate access for clients."
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-10T15:36:33.111Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"Predictions 2027: Automation, Robotics, and Smart Manufacturing\",\"Predictions 2027: Automation, Robotics, and Smart Manufacturing\",\"Forrester\",\"https://www.forrester.com/\",\"Industrial Automation\",\"Live webinar\",\"2027-01-19T16:00:00Z\",\"UTC\",\"2027-01-19T16:00:00.000Z\",\"2027-01-19T16:40:00.000Z\",\"https://forrester.com/webinar/predictions-2027-automation-robotics-and-smart-manufacturing/WEB201786\",\"https://forrester.com/webinar/predictions-2027-automation-robotics-and-smart-manufacturing/WEB201786\",\"Forrester analysts discuss their 2027 forecasts for automation, robotics and smart manufacturing, with time for audience questions.\",\"paid\",\"$300 for nonclients\"]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-10T15:36:33.111Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-10T15:36:33.111Z",
+      "validUntil": "2027-01-09T15:36:33.111Z",
+      "fingerprint": "[\"Predictions 2027: Automation, Robotics, and Smart Manufacturing\",\"Predictions 2027: Automation, Robotics, and Smart Manufacturing\",\"Forrester\",\"https://www.forrester.com/\",\"Industrial Automation\",\"Live webinar\",\"2027-01-19T16:00:00Z\",\"UTC\",\"2027-01-19T16:00:00.000Z\",\"2027-01-19T16:40:00.000Z\",\"https://forrester.com/webinar/predictions-2027-automation-robotics-and-smart-manufacturing/WEB201786\",\"https://forrester.com/webinar/predictions-2027-automation-robotics-and-smart-manufacturing/WEB201786\",\"Forrester analysts discuss their 2027 forecasts for automation, robotics and smart manufacturing, with time for audience questions.\",\"paid\",\"$300 for nonclients\"]",
+      "note": "The page displays 4:00 to 4:40 PM CUT. Forrester’s embedded startDate and endDate are 2027-01-19T16:00:00.000Z and 2027-01-19T16:40:00.000Z. Forrester lists a client login and webinar purchase, with Webex attendance details sent by email.",
+      "sourceUrls": [
+        "https://www.forrester.com/webinar/predictions-2027-automation-robotics-and-smart-manufacturing/WEB201786"
+      ]
+    }
+  },
+  {
+    "id": "4813c809b7d40245",
+    "officialTitle": "From Design to Deployment: Building Next Generation UAVs Through Innovative and Resilient Supply Chain Partners",
+    "displayTitle": "From Design to Deployment: Building Next Generation UAVs",
+    "organizer": "AUVSI / Regal Rexnord / Kollmorgen",
+    "organizerWebsite": "https://www.auvsi.org/",
+    "category": "Autonomous Systems",
+    "format": "Live webinar",
+    "originalStart": "2027-01-20T15:00:00Z",
+    "sourceTimezone": "UTC",
+    "startUtc": "2027-01-20T15:00:00.000Z",
+    "endUtc": "2027-01-20T16:00:00.000Z",
+    "url": "https://www.auvsi.org/event/webinar-from-design-to-deployment-building-next-generation-uavs-through-innovative-and-resilient-supply-chain-partners/",
+    "sourceUrl": "https://www.auvsi.org/event/webinar-from-design-to-deployment-building-next-generation-uavs-through-innovative-and-resilient-supply-chain-partners/",
+    "summary": "Regal Rexnord and Kollmorgen discuss how motion component choices and supplier relationships affect drone manufacturing and long term support.",
+    "cost": "unknown",
+    "price": null,
+    "score": 78,
+    "rationale": [
+      "Autonomous Systems",
+      "Official organizer information reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-10T15:36:33.111Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "auvsi regal rexnord kollmorgen|from design to deployment building next generation uavs through innovative and resilient supply chain partners|2027-01-20",
+    "aliases": [],
+    "evidence": {
+      "title": "From Design to Deployment: Building Next Generation UAVs Through Innovative and Resilient Supply Chain Partners",
+      "schedule": "AUVSI shows January 20, 2027, 3:00 to 4:00 PM. Its Event JSON-LD gives 2027-01-20T15:00:00+00:00 and 2027-01-20T16:00:00+00:00.",
+      "attendance": "AUVSI calls this a webinar and routes registration through its Aville platform, which requires a login.",
+      "description": "Regal Rexnord and Kollmorgen discuss how motion component choices and supplier relationships affect drone manufacturing and long term support.",
+      "cost": null
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-10T15:36:33.111Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"From Design to Deployment: Building Next Generation UAVs Through Innovative and Resilient Supply Chain Partners\",\"From Design to Deployment: Building Next Generation UAVs\",\"AUVSI / Regal Rexnord / Kollmorgen\",\"https://www.auvsi.org/\",\"Autonomous Systems\",\"Live webinar\",\"2027-01-20T15:00:00Z\",\"UTC\",\"2027-01-20T15:00:00.000Z\",\"2027-01-20T16:00:00.000Z\",\"https://auvsi.org/event/webinar-from-design-to-deployment-building-next-generation-uavs-through-innovative-and-resilient-supply-chain-partners\",\"https://auvsi.org/event/webinar-from-design-to-deployment-building-next-generation-uavs-through-innovative-and-resilient-supply-chain-partners\",\"Regal Rexnord and Kollmorgen discuss how motion component choices and supplier relationships affect drone manufacturing and long term support.\",\"unknown\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-10T15:36:33.111Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-10T15:36:33.111Z",
+      "validUntil": "2027-01-09T15:36:33.111Z",
+      "fingerprint": "[\"From Design to Deployment: Building Next Generation UAVs Through Innovative and Resilient Supply Chain Partners\",\"From Design to Deployment: Building Next Generation UAVs\",\"AUVSI / Regal Rexnord / Kollmorgen\",\"https://www.auvsi.org/\",\"Autonomous Systems\",\"Live webinar\",\"2027-01-20T15:00:00Z\",\"UTC\",\"2027-01-20T15:00:00.000Z\",\"2027-01-20T16:00:00.000Z\",\"https://auvsi.org/event/webinar-from-design-to-deployment-building-next-generation-uavs-through-innovative-and-resilient-supply-chain-partners\",\"https://auvsi.org/event/webinar-from-design-to-deployment-building-next-generation-uavs-through-innovative-and-resilient-supply-chain-partners\",\"Regal Rexnord and Kollmorgen discuss how motion component choices and supplier relationships affect drone manufacturing and long term support.\",\"unknown\",null]",
+      "note": "AUVSI shows January 20, 2027, 3:00 to 4:00 PM. Its Event JSON-LD gives 2027-01-20T15:00:00+00:00 and 2027-01-20T16:00:00+00:00. AUVSI calls this a webinar and routes registration through its Aville platform, which requires a login.",
+      "sourceUrls": [
+        "https://www.auvsi.org/event/webinar-from-design-to-deployment-building-next-generation-uavs-through-innovative-and-resilient-supply-chain-partners/"
+      ]
+    }
+  },
+  {
+    "id": "2df53d5c2cb255d5",
+    "officialTitle": "Talk to Your Solver: AI Agents That Build, Run and Fix CAD and Simulation Models Without Inventing Physics",
+    "displayTitle": "AI Agents for CAD and Simulation Workflows",
+    "organizer": "NAFEMS / RWTH Aachen University",
+    "organizerWebsite": "https://www.nafems.org/",
+    "category": "Simulation & Digital Twins",
+    "format": "Live webinar",
+    "originalStart": "2027-01-26T15:00:00Z",
+    "sourceTimezone": "Europe/London",
+    "startUtc": "2027-01-26T15:00:00.000Z",
+    "endUtc": null,
+    "url": "https://www.nafems.org/events/nafems/2027/talk-to-your-solver-ai-agents-that-build-run-and-fix-cad-and-simulation-models-without-inventing-physics/",
+    "sourceUrl": "https://www.nafems.org/events/nafems/2027/talk-to-your-solver-ai-agents-that-build-run-and-fix-cad-and-simulation-models-without-inventing-physics/",
+    "summary": "RWTH Aachen researchers show how AI agents can build and repair simulation models while engineering tools handle physics calculations.",
+    "cost": "free",
+    "price": null,
+    "score": 78,
+    "rationale": [
+      "Simulation & Digital Twins",
+      "Official organizer information reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-10T15:38:37.617Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "nafems rwth aachen university|talk to your solver ai agents that build run and fix cad and simulation models without inventing physics|2027-01-26",
+    "aliases": [],
+    "evidence": {
+      "title": "Talk to Your Solver: AI Agents That Build, Run and Fix CAD and Simulation Models Without Inventing Physics",
+      "schedule": "January 26, 2027 at 15:00 London time or 10:00 New York time.",
+      "attendance": "NAFEMS provides its free webinar booking form.",
+      "description": "RWTH Aachen researchers show how AI agents can build and repair simulation models while engineering tools handle physics calculations.",
+      "cost": "NAFEMS labels the event a free webinar."
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-10T15:38:37.617Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"Talk to Your Solver: AI Agents That Build, Run and Fix CAD and Simulation Models Without Inventing Physics\",\"AI Agents for CAD and Simulation Workflows\",\"NAFEMS / RWTH Aachen University\",\"https://www.nafems.org/\",\"Simulation & Digital Twins\",\"Live webinar\",\"2027-01-26T15:00:00Z\",\"Europe/London\",\"2027-01-26T15:00:00.000Z\",null,\"https://nafems.org/events/nafems/2027/talk-to-your-solver-ai-agents-that-build-run-and-fix-cad-and-simulation-models-without-inventing-physics\",\"https://nafems.org/events/nafems/2027/talk-to-your-solver-ai-agents-that-build-run-and-fix-cad-and-simulation-models-without-inventing-physics\",\"RWTH Aachen researchers show how AI agents can build and repair simulation models while engineering tools handle physics calculations.\",\"free\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-10T15:38:37.617Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-10T15:38:37.617Z",
+      "validUntil": "2027-01-09T15:38:37.617Z",
+      "fingerprint": "[\"Talk to Your Solver: AI Agents That Build, Run and Fix CAD and Simulation Models Without Inventing Physics\",\"AI Agents for CAD and Simulation Workflows\",\"NAFEMS / RWTH Aachen University\",\"https://www.nafems.org/\",\"Simulation & Digital Twins\",\"Live webinar\",\"2027-01-26T15:00:00Z\",\"Europe/London\",\"2027-01-26T15:00:00.000Z\",null,\"https://nafems.org/events/nafems/2027/talk-to-your-solver-ai-agents-that-build-run-and-fix-cad-and-simulation-models-without-inventing-physics\",\"https://nafems.org/events/nafems/2027/talk-to-your-solver-ai-agents-that-build-run-and-fix-cad-and-simulation-models-without-inventing-physics\",\"RWTH Aachen researchers show how AI agents can build and repair simulation models while engineering tools handle physics calculations.\",\"free\",null]",
+      "note": "January 26, 2027 at 15:00 London time or 10:00 New York time. NAFEMS provides its free webinar booking form.",
+      "sourceUrls": [
+        "https://www.nafems.org/events/nafems/2027/talk-to-your-solver-ai-agents-that-build-run-and-fix-cad-and-simulation-models-without-inventing-physics/"
+      ]
+    }
+  },
+  {
+    "id": "af266995ddaa8d50",
+    "officialTitle": "Predictions 2027: Industrial Transformation",
+    "displayTitle": "Predictions 2027: Industrial Transformation",
+    "organizer": "Verdantix",
+    "organizerWebsite": "https://www.verdantix.com/",
+    "category": "Industrial Automation",
+    "format": "Live webinar",
+    "originalStart": "2027-01-26T16:00:00Z",
+    "sourceTimezone": "Europe/London",
+    "startUtc": "2027-01-26T16:00:00.000Z",
+    "endUtc": null,
+    "url": "https://www.verdantix.com/expertise/webinars/predictions-2027--industrial-transformation",
+    "sourceUrl": "https://www.verdantix.com/expertise/webinars/predictions-2027--industrial-transformation",
+    "summary": "Verdantix discusses how manufacturers can use shared data, scenario planning and robotics to adapt production when conditions change.",
+    "cost": "unknown",
+    "price": null,
+    "score": 78,
+    "rationale": [
+      "Industrial Automation",
+      "Official organizer information reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-10T15:36:33.111Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "verdantix|predictions 2027 industrial transformation|2027-01-26",
+    "aliases": [],
+    "evidence": {
+      "title": "Predictions 2027: Industrial Transformation",
+      "schedule": "January 26, 2027 at 16:00 GMT.",
+      "attendance": "Verdantix labels the event live and provides a registration form.",
+      "description": "Verdantix discusses how manufacturers can use shared data, scenario planning and robotics to adapt production when conditions change.",
+      "cost": null
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-10T15:36:33.111Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"Predictions 2027: Industrial Transformation\",\"Predictions 2027: Industrial Transformation\",\"Verdantix\",\"https://www.verdantix.com/\",\"Industrial Automation\",\"Live webinar\",\"2027-01-26T16:00:00Z\",\"Europe/London\",\"2027-01-26T16:00:00.000Z\",null,\"https://verdantix.com/expertise/webinars/predictions-2027--industrial-transformation\",\"https://verdantix.com/expertise/webinars/predictions-2027--industrial-transformation\",\"Verdantix discusses how manufacturers can use shared data, scenario planning and robotics to adapt production when conditions change.\",\"unknown\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-10T15:36:33.111Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-10T15:36:33.111Z",
+      "validUntil": "2027-01-09T15:36:33.111Z",
+      "fingerprint": "[\"Predictions 2027: Industrial Transformation\",\"Predictions 2027: Industrial Transformation\",\"Verdantix\",\"https://www.verdantix.com/\",\"Industrial Automation\",\"Live webinar\",\"2027-01-26T16:00:00Z\",\"Europe/London\",\"2027-01-26T16:00:00.000Z\",null,\"https://verdantix.com/expertise/webinars/predictions-2027--industrial-transformation\",\"https://verdantix.com/expertise/webinars/predictions-2027--industrial-transformation\",\"Verdantix discusses how manufacturers can use shared data, scenario planning and robotics to adapt production when conditions change.\",\"unknown\",null]",
+      "note": "January 26, 2027 at 16:00 GMT. Verdantix labels the event live and provides a registration form.",
+      "sourceUrls": [
+        "https://www.verdantix.com/expertise/webinars/predictions-2027--industrial-transformation"
+      ]
+    }
+  },
+  {
+    "id": "897f85caff375513",
+    "officialTitle": "Hiring for Takeoff: The UAS Workforce in 2027",
+    "displayTitle": "Hiring for Takeoff: The Drone Workforce in 2027",
+    "organizer": "Commercial UAV News",
+    "organizerWebsite": "https://www.commercialuavnews.com/",
+    "category": "Autonomous Systems",
+    "format": "Live webinar",
+    "originalStart": "2027-01-26T13:00:00-05:00",
+    "sourceTimezone": "America/New_York",
+    "startUtc": "2027-01-26T18:00:00.000Z",
+    "endUtc": null,
+    "url": "https://www.commercialuavnews.com/webinars/hiring-for-takeoff-uas-workforce-in-2027/",
+    "sourceUrl": "https://www.commercialuavnews.com/webinars/hiring-for-takeoff-uas-workforce-in-2027/",
+    "summary": "Drone industry employers discuss the roles they are hiring for and the skills they expect to need in 2027.",
+    "cost": "free",
+    "price": null,
+    "score": 78,
+    "rationale": [
+      "Autonomous Systems",
+      "Official organizer information reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-10T15:36:33.111Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "commercial uav news|hiring for takeoff the uas workforce in 2027|2027-01-26",
+    "aliases": [],
+    "evidence": {
+      "title": "Hiring for Takeoff: The UAS Workforce in 2027",
+      "schedule": "January 26, 2027 at 10 a.m. PT or 1 p.m. ET. The page’s 6 p.m. UK equivalent is consistent with GMT in January.",
+      "attendance": "Commercial UAV News provides registration for the live webinar.",
+      "description": "Drone industry employers discuss the roles they are hiring for and the skills they expect to need in 2027.",
+      "cost": "Organizer labels it a free webinar."
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-10T15:36:33.111Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"Hiring for Takeoff: The UAS Workforce in 2027\",\"Hiring for Takeoff: The Drone Workforce in 2027\",\"Commercial UAV News\",\"https://www.commercialuavnews.com/\",\"Autonomous Systems\",\"Live webinar\",\"2027-01-26T13:00:00-05:00\",\"America/New_York\",\"2027-01-26T18:00:00.000Z\",null,\"https://commercialuavnews.com/webinars/hiring-for-takeoff-uas-workforce-in-2027\",\"https://commercialuavnews.com/webinars/hiring-for-takeoff-uas-workforce-in-2027\",\"Drone industry employers discuss the roles they are hiring for and the skills they expect to need in 2027.\",\"free\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-10T15:36:33.111Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-10T15:36:33.111Z",
+      "validUntil": "2027-01-09T15:36:33.111Z",
+      "fingerprint": "[\"Hiring for Takeoff: The UAS Workforce in 2027\",\"Hiring for Takeoff: The Drone Workforce in 2027\",\"Commercial UAV News\",\"https://www.commercialuavnews.com/\",\"Autonomous Systems\",\"Live webinar\",\"2027-01-26T13:00:00-05:00\",\"America/New_York\",\"2027-01-26T18:00:00.000Z\",null,\"https://commercialuavnews.com/webinars/hiring-for-takeoff-uas-workforce-in-2027\",\"https://commercialuavnews.com/webinars/hiring-for-takeoff-uas-workforce-in-2027\",\"Drone industry employers discuss the roles they are hiring for and the skills they expect to need in 2027.\",\"free\",null]",
+      "note": "January 26, 2027 at 10 a.m. PT or 1 p.m. ET. The page’s 6 p.m. UK equivalent is consistent with GMT in January. Commercial UAV News provides registration for the live webinar.",
+      "sourceUrls": [
+        "https://www.commercialuavnews.com/webinars/hiring-for-takeoff-uas-workforce-in-2027/"
+      ]
+    }
+  },
+  {
+    "id": "7ea68d5c84fe60a4",
+    "officialTitle": "The Hidden Knowledge Layer: Why Engineering Organisations Need More Than Data and Models in an AI-Enabled World",
+    "displayTitle": "The Knowledge AI Needs for Engineering Decisions",
+    "organizer": "NAFEMS",
+    "organizerWebsite": "https://www.nafems.org/",
+    "category": "Simulation & Digital Twins",
+    "format": "Live webinar",
+    "originalStart": "2027-01-28T15:00:00Z",
+    "sourceTimezone": "Europe/London",
+    "startUtc": "2027-01-28T15:00:00.000Z",
+    "endUtc": null,
+    "url": "https://www.nafems.org/events/nafems/2027/the-hidden-knowledge-layer-why-engineering-organizations-need-more-than-data-and-models-in-an-ai-enabled-world/",
+    "sourceUrl": "https://www.nafems.org/events/nafems/2027/the-hidden-knowledge-layer-why-engineering-organizations-need-more-than-data-and-models-in-an-ai-enabled-world/",
+    "summary": "Speakers discuss how engineering teams can capture assumptions and past decisions so they remain useful alongside models and data.",
+    "cost": "free",
+    "price": null,
+    "score": 78,
+    "rationale": [
+      "Simulation & Digital Twins",
+      "Official organizer information reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-10T15:38:37.617Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "nafems|the hidden knowledge layer why engineering organisations need more than data and models in an ai enabled world|2027-01-28",
+    "aliases": [],
+    "evidence": {
+      "title": "The Hidden Knowledge Layer: Why Engineering Organisations Need More Than Data and Models in an AI-Enabled World",
+      "schedule": "January 28, 2027 at 15:00 London time or 10:00 New York time.",
+      "attendance": "NAFEMS provides its free webinar booking form.",
+      "description": "Speakers discuss how engineering teams can capture assumptions and past decisions so they remain useful alongside models and data.",
+      "cost": "NAFEMS offers free registration."
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-10T15:38:37.617Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"The Hidden Knowledge Layer: Why Engineering Organisations Need More Than Data and Models in an AI-Enabled World\",\"The Knowledge AI Needs for Engineering Decisions\",\"NAFEMS\",\"https://www.nafems.org/\",\"Simulation & Digital Twins\",\"Live webinar\",\"2027-01-28T15:00:00Z\",\"Europe/London\",\"2027-01-28T15:00:00.000Z\",null,\"https://nafems.org/events/nafems/2027/the-hidden-knowledge-layer-why-engineering-organizations-need-more-than-data-and-models-in-an-ai-enabled-world\",\"https://nafems.org/events/nafems/2027/the-hidden-knowledge-layer-why-engineering-organizations-need-more-than-data-and-models-in-an-ai-enabled-world\",\"Speakers discuss how engineering teams can capture assumptions and past decisions so they remain useful alongside models and data.\",\"free\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-10T15:38:37.617Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-10T15:38:37.617Z",
+      "validUntil": "2027-01-09T15:38:37.617Z",
+      "fingerprint": "[\"The Hidden Knowledge Layer: Why Engineering Organisations Need More Than Data and Models in an AI-Enabled World\",\"The Knowledge AI Needs for Engineering Decisions\",\"NAFEMS\",\"https://www.nafems.org/\",\"Simulation & Digital Twins\",\"Live webinar\",\"2027-01-28T15:00:00Z\",\"Europe/London\",\"2027-01-28T15:00:00.000Z\",null,\"https://nafems.org/events/nafems/2027/the-hidden-knowledge-layer-why-engineering-organizations-need-more-than-data-and-models-in-an-ai-enabled-world\",\"https://nafems.org/events/nafems/2027/the-hidden-knowledge-layer-why-engineering-organizations-need-more-than-data-and-models-in-an-ai-enabled-world\",\"Speakers discuss how engineering teams can capture assumptions and past decisions so they remain useful alongside models and data.\",\"free\",null]",
+      "note": "January 28, 2027 at 15:00 London time or 10:00 New York time. NAFEMS provides its free webinar booking form.",
+      "sourceUrls": [
+        "https://www.nafems.org/events/nafems/2027/the-hidden-knowledge-layer-why-engineering-organizations-need-more-than-data-and-models-in-an-ai-enabled-world/"
+      ]
+    }
+  },
+  {
+    "id": "f9a687c0b3150e57",
+    "officialTitle": "System-Level Modeling with COMSOL Multiphysics",
+    "displayTitle": "System Modeling with COMSOL Multiphysics",
+    "organizer": "COMSOL",
+    "organizerWebsite": "https://www.comsol.com/",
+    "category": "Simulation & Digital Twins",
+    "format": "Live webinar",
+    "originalStart": "2027-02-02T16:00:00+01:00",
+    "sourceTimezone": "Europe/Stockholm",
+    "startUtc": "2027-02-02T15:00:00.000Z",
+    "endUtc": "2027-02-02T15:45:00.000Z",
+    "url": "https://www.comsol.com/events/webinar/system-level-modeling-with-comsol-multiphysics-140741",
+    "sourceUrl": "https://www.comsol.com/events/webinar/system-level-modeling-with-comsol-multiphysics-140741",
+    "summary": "COMSOL shows how its Systems add on connects models of circuits and processes to simulations of individual components.",
+    "cost": "unknown",
+    "price": null,
+    "score": 78,
+    "rationale": [
+      "Simulation & Digital Twins",
+      "Official organizer information reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-10T15:36:33.111Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "comsol|system level modeling with comsol multiphysics|2027-02-02",
+    "aliases": [],
+    "evidence": {
+      "title": "System-Level Modeling with COMSOL Multiphysics",
+      "schedule": "February 2, 2027 from 16:00 to 16:45 CET.",
+      "attendance": "COMSOL provides registration on the webinar page.",
+      "description": "COMSOL shows how its Systems add on connects models of circuits and processes to simulations of individual components.",
+      "cost": null
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-10T15:36:33.111Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"System-Level Modeling with COMSOL Multiphysics\",\"System Modeling with COMSOL Multiphysics\",\"COMSOL\",\"https://www.comsol.com/\",\"Simulation & Digital Twins\",\"Live webinar\",\"2027-02-02T16:00:00+01:00\",\"Europe/Stockholm\",\"2027-02-02T15:00:00.000Z\",\"2027-02-02T15:45:00.000Z\",\"https://comsol.com/events/webinar/system-level-modeling-with-comsol-multiphysics-140741\",\"https://comsol.com/events/webinar/system-level-modeling-with-comsol-multiphysics-140741\",\"COMSOL shows how its Systems add on connects models of circuits and processes to simulations of individual components.\",\"unknown\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-10T15:36:33.111Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-10T15:36:33.111Z",
+      "validUntil": "2027-01-09T15:36:33.111Z",
+      "fingerprint": "[\"System-Level Modeling with COMSOL Multiphysics\",\"System Modeling with COMSOL Multiphysics\",\"COMSOL\",\"https://www.comsol.com/\",\"Simulation & Digital Twins\",\"Live webinar\",\"2027-02-02T16:00:00+01:00\",\"Europe/Stockholm\",\"2027-02-02T15:00:00.000Z\",\"2027-02-02T15:45:00.000Z\",\"https://comsol.com/events/webinar/system-level-modeling-with-comsol-multiphysics-140741\",\"https://comsol.com/events/webinar/system-level-modeling-with-comsol-multiphysics-140741\",\"COMSOL shows how its Systems add on connects models of circuits and processes to simulations of individual components.\",\"unknown\",null]",
+      "note": "February 2, 2027 from 16:00 to 16:45 CET. COMSOL provides registration on the webinar page.",
+      "sourceUrls": [
+        "https://www.comsol.com/events/webinar/system-level-modeling-with-comsol-multiphysics-140741"
+      ]
+    }
+  },
+  {
+    "id": "f68111d18c9eee62",
+    "officialTitle": "Humanoid Robotics Webinar: Bringing AI, Programming and Robotics to Life",
+    "displayTitle": "Programming Humanoid Robots for Teaching and Research",
+    "organizer": "UK RAS STEPS / Booster Robotics / Axis53",
+    "organizerWebsite": "https://www.ukras-steps.org/",
+    "category": "Robotics & Humanoids",
+    "format": "Live webinar",
+    "originalStart": "2027-02-09T11:00:00Z",
+    "sourceTimezone": "Europe/London",
+    "startUtc": "2027-02-09T11:00:00.000Z",
+    "endUtc": "2027-02-09T12:00:00.000Z",
+    "url": "https://www.ukras-steps.org/news-events/event/humanoid-robotics-webinar-bringing-ai-programming-and-robotics-to-life/",
+    "sourceUrl": "https://www.ukras-steps.org/news-events/event/humanoid-robotics-webinar-bringing-ai-programming-and-robotics-to-life/",
+    "summary": "Booster Robotics demonstrates its K1 and T2 humanoids and shows how students can program their movements and experiment with AI.",
+    "cost": "unknown",
+    "price": null,
+    "score": 78,
+    "rationale": [
+      "Robotics & Humanoids",
+      "Official organizer information reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-10T15:36:33.111Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "uk ras steps booster robotics axis53|humanoid robotics webinar bringing ai programming and robotics to life|2027-02-09",
+    "aliases": [],
+    "evidence": {
+      "title": "Humanoid Robotics Webinar: Bringing AI, Programming and Robotics to Life",
+      "schedule": "The UK organizer lists February 9, 2027 at 11 a.m. for one hour. UK local time is GMT on that date.",
+      "attendance": "UK RAS STEPS calls it a live webinar with Q&A and provides Microsoft Forms registration.",
+      "description": "Booster Robotics demonstrates its K1 and T2 humanoids and shows how students can program their movements and experiment with AI.",
+      "cost": null
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-10T15:36:33.111Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"Humanoid Robotics Webinar: Bringing AI, Programming and Robotics to Life\",\"Programming Humanoid Robots for Teaching and Research\",\"UK RAS STEPS / Booster Robotics / Axis53\",\"https://www.ukras-steps.org/\",\"Robotics & Humanoids\",\"Live webinar\",\"2027-02-09T11:00:00Z\",\"Europe/London\",\"2027-02-09T11:00:00.000Z\",\"2027-02-09T12:00:00.000Z\",\"https://ukras-steps.org/news-events/event/humanoid-robotics-webinar-bringing-ai-programming-and-robotics-to-life\",\"https://ukras-steps.org/news-events/event/humanoid-robotics-webinar-bringing-ai-programming-and-robotics-to-life\",\"Booster Robotics demonstrates its K1 and T2 humanoids and shows how students can program their movements and experiment with AI.\",\"unknown\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-10T15:36:33.111Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-10T15:36:33.111Z",
+      "validUntil": "2027-01-09T15:36:33.111Z",
+      "fingerprint": "[\"Humanoid Robotics Webinar: Bringing AI, Programming and Robotics to Life\",\"Programming Humanoid Robots for Teaching and Research\",\"UK RAS STEPS / Booster Robotics / Axis53\",\"https://www.ukras-steps.org/\",\"Robotics & Humanoids\",\"Live webinar\",\"2027-02-09T11:00:00Z\",\"Europe/London\",\"2027-02-09T11:00:00.000Z\",\"2027-02-09T12:00:00.000Z\",\"https://ukras-steps.org/news-events/event/humanoid-robotics-webinar-bringing-ai-programming-and-robotics-to-life\",\"https://ukras-steps.org/news-events/event/humanoid-robotics-webinar-bringing-ai-programming-and-robotics-to-life\",\"Booster Robotics demonstrates its K1 and T2 humanoids and shows how students can program their movements and experiment with AI.\",\"unknown\",null]",
+      "note": "The UK organizer lists February 9, 2027 at 11 a.m. for one hour. UK local time is GMT on that date. UK RAS STEPS calls it a live webinar with Q&A and provides Microsoft Forms registration.",
+      "sourceUrls": [
+        "https://www.ukras-steps.org/news-events/event/humanoid-robotics-webinar-bringing-ai-programming-and-robotics-to-life/"
+      ]
+    }
+  },
+  {
+    "id": "da455aa211afbf77",
+    "officialTitle": "STM32H7P: Built for Real-Time Control, DSP, Edge AI Sensing, and Digital Power",
+    "displayTitle": "STM32H7P for Control, Signal Processing and Edge AI",
+    "organizer": "STMicroelectronics",
+    "organizerWebsite": "https://www.st.com/",
+    "category": "Edge AI",
+    "format": "Live webinar",
+    "originalStart": "2027-02-09T15:00:00+01:00",
+    "sourceTimezone": "Europe/Paris",
+    "startUtc": "2027-02-09T14:00:00.000Z",
+    "endUtc": "2027-02-09T15:00:00.000Z",
+    "additionalSessions": [
+      {
+        "startUtc": "2027-02-09T19:00:00.000Z",
+        "endUtc": "2027-02-09T20:00:00.000Z"
+      }
+    ],
+    "url": "https://content.st.com/stm32h7p.html",
+    "sourceUrl": "https://content.st.com/stm32h7p.html",
+    "summary": "STM32 engineers explain how hardware accelerators free up processor time for control, signal processing and AI sensing on the same chip.",
+    "cost": "unknown",
+    "price": null,
+    "score": 78,
+    "rationale": [
+      "Edge AI",
+      "Official organizer information reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-10T15:36:33.111Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "stmicroelectronics|stm32h7p built for real time control dsp edge ai sensing and digital power|2027-02-09",
+    "aliases": [],
+    "evidence": {
+      "title": "STM32H7P: Built for Real-Time Control, DSP, Edge AI Sensing, and Digital Power",
+      "schedule": "February 9, 2027 at 3 p.m. CET for EMEA and 2 p.m. EST for the Americas. Each session is one hour.",
+      "attendance": "STMicroelectronics provides a registration form with a session selector and lists live Q&A.",
+      "description": "STM32 engineers explain how hardware accelerators free up processor time for control, signal processing and AI sensing on the same chip.",
+      "cost": null
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-10T15:36:33.111Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"STM32H7P: Built for Real-Time Control, DSP, Edge AI Sensing, and Digital Power\",\"STM32H7P for Control, Signal Processing and Edge AI\",\"STMicroelectronics\",\"https://www.st.com/\",\"Edge AI\",\"Live webinar\",\"2027-02-09T15:00:00+01:00\",\"Europe/Paris\",\"2027-02-09T14:00:00.000Z\",\"2027-02-09T15:00:00.000Z\",\"https://content.st.com/stm32h7p.html\",\"https://content.st.com/stm32h7p.html\",\"STM32 engineers explain how hardware accelerators free up processor time for control, signal processing and AI sensing on the same chip.\",\"unknown\",null,[{\"startUtc\":\"2027-02-09T19:00:00.000Z\",\"endUtc\":\"2027-02-09T20:00:00.000Z\"}]]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-10T15:36:33.111Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-10T15:36:33.111Z",
+      "validUntil": "2027-01-09T15:36:33.111Z",
+      "fingerprint": "[\"STM32H7P: Built for Real-Time Control, DSP, Edge AI Sensing, and Digital Power\",\"STM32H7P for Control, Signal Processing and Edge AI\",\"STMicroelectronics\",\"https://www.st.com/\",\"Edge AI\",\"Live webinar\",\"2027-02-09T15:00:00+01:00\",\"Europe/Paris\",\"2027-02-09T14:00:00.000Z\",\"2027-02-09T15:00:00.000Z\",\"https://content.st.com/stm32h7p.html\",\"https://content.st.com/stm32h7p.html\",\"STM32 engineers explain how hardware accelerators free up processor time for control, signal processing and AI sensing on the same chip.\",\"unknown\",null,[{\"startUtc\":\"2027-02-09T19:00:00.000Z\",\"endUtc\":\"2027-02-09T20:00:00.000Z\"}]]",
+      "note": "February 9, 2027 at 3 p.m. CET for EMEA and 2 p.m. EST for the Americas. Each session is one hour. STMicroelectronics provides a registration form with a session selector and lists live Q&A.",
+      "sourceUrls": [
+        "https://content.st.com/stm32h7p.html"
+      ]
+    }
+  },
+  {
+    "id": "5b9d9ee83d31633f",
+    "officialTitle": "The Impact of Digital Twins on the Factory of the Future",
+    "displayTitle": "The Impact of Digital Twins on the Factory of the Future",
+    "organizer": "Association for Advancing Automation (A3)",
+    "organizerWebsite": "https://www.automate.org/",
+    "category": "Simulation & Digital Twins",
+    "format": "Live webinar",
+    "originalStart": "2027-02-09T12:00:00-05:00",
+    "sourceTimezone": "America/New_York",
+    "startUtc": "2027-02-09T17:00:00.000Z",
+    "endUtc": "2027-02-09T18:00:00.000Z",
+    "url": "https://www.automate.org/robotics/webinars/the-impact-of-digital-twins-on-the-factory-of-the-future",
+    "sourceUrl": "https://www.automate.org/robotics/webinars/the-impact-of-digital-twins-on-the-factory-of-the-future",
+    "summary": "A3 explores how factory teams use digital twins to test production changes and spot bottlenecks without stopping equipment.",
+    "cost": "unknown",
+    "price": null,
+    "score": 78,
+    "rationale": [
+      "Simulation & Digital Twins",
+      "Official organizer information reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-10T15:36:33.111Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "association for advancing automation a3|the impact of digital twins on the factory of the future|2027-02-09",
+    "aliases": [],
+    "evidence": {
+      "title": "The Impact of Digital Twins on the Factory of the Future",
+      "schedule": "February 9, 2027 from noon to 1:00 PM Eastern.",
+      "attendance": "A3 provides webinar registration on the event page.",
+      "description": "A3 explores how factory teams use digital twins to test production changes and spot bottlenecks without stopping equipment.",
+      "cost": null
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-10T15:36:33.111Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"The Impact of Digital Twins on the Factory of the Future\",\"The Impact of Digital Twins on the Factory of the Future\",\"Association for Advancing Automation (A3)\",\"https://www.automate.org/\",\"Simulation & Digital Twins\",\"Live webinar\",\"2027-02-09T12:00:00-05:00\",\"America/New_York\",\"2027-02-09T17:00:00.000Z\",\"2027-02-09T18:00:00.000Z\",\"https://automate.org/robotics/webinars/the-impact-of-digital-twins-on-the-factory-of-the-future\",\"https://automate.org/robotics/webinars/the-impact-of-digital-twins-on-the-factory-of-the-future\",\"A3 explores how factory teams use digital twins to test production changes and spot bottlenecks without stopping equipment.\",\"unknown\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-10T15:36:33.111Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-10T15:36:33.111Z",
+      "validUntil": "2027-01-09T15:36:33.111Z",
+      "fingerprint": "[\"The Impact of Digital Twins on the Factory of the Future\",\"The Impact of Digital Twins on the Factory of the Future\",\"Association for Advancing Automation (A3)\",\"https://www.automate.org/\",\"Simulation & Digital Twins\",\"Live webinar\",\"2027-02-09T12:00:00-05:00\",\"America/New_York\",\"2027-02-09T17:00:00.000Z\",\"2027-02-09T18:00:00.000Z\",\"https://automate.org/robotics/webinars/the-impact-of-digital-twins-on-the-factory-of-the-future\",\"https://automate.org/robotics/webinars/the-impact-of-digital-twins-on-the-factory-of-the-future\",\"A3 explores how factory teams use digital twins to test production changes and spot bottlenecks without stopping equipment.\",\"unknown\",null]",
+      "note": "February 9, 2027 from noon to 1:00 PM Eastern. A3 provides webinar registration on the event page.",
+      "sourceUrls": [
+        "https://www.automate.org/robotics/webinars/the-impact-of-digital-twins-on-the-factory-of-the-future"
+      ]
+    }
+  },
+  {
+    "id": "e1fd7c1869095128",
+    "officialTitle": "Physical AI, ML and Computer Vision Meetup: Robot Brains and Models - February 10, 2027",
+    "displayTitle": "Physical AI: Robot Brains and Models",
+    "organizer": "Voxel51",
+    "organizerWebsite": "https://voxel51.com/",
+    "category": "Robotics & Humanoids",
+    "format": "Live meetup",
+    "originalStart": "2027-02-10T09:00:00-08:00",
+    "sourceTimezone": "America/Los_Angeles",
+    "startUtc": "2027-02-10T17:00:00.000Z",
+    "endUtc": "2027-02-10T19:00:00.000Z",
+    "url": "https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-robot-brains-and-models-february-10-2027",
+    "sourceUrl": "https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-robot-brains-and-models-february-10-2027",
+    "summary": "Talks cover how robots use learned models to plan actions and how researchers evaluate those models under changing conditions.",
+    "cost": "unknown",
+    "price": null,
+    "score": 78,
+    "rationale": [
+      "Robotics & Humanoids",
+      "Official organizer information reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-10T15:36:33.111Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "voxel51|physical ai ml and computer vision meetup robot brains and models february 10 2027|2027-02-10",
+    "aliases": [],
+    "evidence": {
+      "title": "Physical AI, ML and Computer Vision Meetup: Robot Brains and Models - February 10, 2027",
+      "schedule": "February 10, 2027 from 9:00 to 11:00 AM PST.",
+      "attendance": "Voxel51 lists an online meetup and provides Zoom registration.",
+      "description": "Talks cover how robots use learned models to plan actions and how researchers evaluate those models under changing conditions.",
+      "cost": null
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-10T15:36:33.111Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"Physical AI, ML and Computer Vision Meetup: Robot Brains and Models - February 10, 2027\",\"Physical AI: Robot Brains and Models\",\"Voxel51\",\"https://voxel51.com/\",\"Robotics & Humanoids\",\"Live meetup\",\"2027-02-10T09:00:00-08:00\",\"America/Los_Angeles\",\"2027-02-10T17:00:00.000Z\",\"2027-02-10T19:00:00.000Z\",\"https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-robot-brains-and-models-february-10-2027\",\"https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-robot-brains-and-models-february-10-2027\",\"Talks cover how robots use learned models to plan actions and how researchers evaluate those models under changing conditions.\",\"unknown\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-10T15:36:33.111Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-10T15:36:33.111Z",
+      "validUntil": "2027-01-09T15:36:33.111Z",
+      "fingerprint": "[\"Physical AI, ML and Computer Vision Meetup: Robot Brains and Models - February 10, 2027\",\"Physical AI: Robot Brains and Models\",\"Voxel51\",\"https://voxel51.com/\",\"Robotics & Humanoids\",\"Live meetup\",\"2027-02-10T09:00:00-08:00\",\"America/Los_Angeles\",\"2027-02-10T17:00:00.000Z\",\"2027-02-10T19:00:00.000Z\",\"https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-robot-brains-and-models-february-10-2027\",\"https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-robot-brains-and-models-february-10-2027\",\"Talks cover how robots use learned models to plan actions and how researchers evaluate those models under changing conditions.\",\"unknown\",null]",
+      "note": "February 10, 2027 from 9:00 to 11:00 AM PST. Voxel51 lists an online meetup and provides Zoom registration.",
+      "sourceUrls": [
+        "https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-robot-brains-and-models-february-10-2027"
+      ]
+    }
+  },
+  {
+    "id": "23f1b4a564707956",
+    "officialTitle": "Building Safer Intelligent Robots with QNX and Intel",
+    "displayTitle": "Building Safer Intelligent Robots with QNX and Intel",
+    "organizer": "Intel / QNX / A3",
+    "organizerWebsite": "https://www.automate.org/",
+    "category": "Robotics & Humanoids",
+    "format": "Live webinar",
+    "originalStart": "2027-02-11T11:00:00-05:00",
+    "sourceTimezone": "America/New_York",
+    "startUtc": "2027-02-11T16:00:00.000Z",
+    "endUtc": "2027-02-11T17:00:00.000Z",
+    "url": "https://www.automate.org/ai/webinars/building-safer-intelligent-robots-with-qnx-and-intel",
+    "sourceUrl": "https://www.automate.org/ai/webinars/building-safer-intelligent-robots-with-qnx-and-intel",
+    "summary": "Intel and QNX discuss how computing and real time software support safety in robots that operate near people.",
+    "cost": "unknown",
+    "price": null,
+    "score": 78,
+    "rationale": [
+      "Robotics & Humanoids",
+      "Official organizer information reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-10T15:36:33.111Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "intel qnx a3|building safer intelligent robots with qnx and intel|2027-02-11",
+    "aliases": [],
+    "evidence": {
+      "title": "Building Safer Intelligent Robots with QNX and Intel",
+      "schedule": "February 11, 2027 from 11:00 AM to noon Eastern.",
+      "attendance": "A3 provides Zoom registration for the webinar.",
+      "description": "Intel and QNX discuss how computing and real time software support safety in robots that operate near people.",
+      "cost": null
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-10T15:36:33.111Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"Building Safer Intelligent Robots with QNX and Intel\",\"Building Safer Intelligent Robots with QNX and Intel\",\"Intel / QNX / A3\",\"https://www.automate.org/\",\"Robotics & Humanoids\",\"Live webinar\",\"2027-02-11T11:00:00-05:00\",\"America/New_York\",\"2027-02-11T16:00:00.000Z\",\"2027-02-11T17:00:00.000Z\",\"https://automate.org/ai/webinars/building-safer-intelligent-robots-with-qnx-and-intel\",\"https://automate.org/ai/webinars/building-safer-intelligent-robots-with-qnx-and-intel\",\"Intel and QNX discuss how computing and real time software support safety in robots that operate near people.\",\"unknown\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-10T15:36:33.111Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-10T15:36:33.111Z",
+      "validUntil": "2027-01-09T15:36:33.111Z",
+      "fingerprint": "[\"Building Safer Intelligent Robots with QNX and Intel\",\"Building Safer Intelligent Robots with QNX and Intel\",\"Intel / QNX / A3\",\"https://www.automate.org/\",\"Robotics & Humanoids\",\"Live webinar\",\"2027-02-11T11:00:00-05:00\",\"America/New_York\",\"2027-02-11T16:00:00.000Z\",\"2027-02-11T17:00:00.000Z\",\"https://automate.org/ai/webinars/building-safer-intelligent-robots-with-qnx-and-intel\",\"https://automate.org/ai/webinars/building-safer-intelligent-robots-with-qnx-and-intel\",\"Intel and QNX discuss how computing and real time software support safety in robots that operate near people.\",\"unknown\",null]",
+      "note": "February 11, 2027 from 11:00 AM to noon Eastern. A3 provides Zoom registration for the webinar.",
+      "sourceUrls": [
+        "https://www.automate.org/ai/webinars/building-safer-intelligent-robots-with-qnx-and-intel"
+      ]
+    }
+  },
+  {
+    "id": "6a80e36620f98739",
+    "officialTitle": "Optica Online Industry Meeting: Vision & Sensing",
+    "displayTitle": "Optica Online Industry Meeting: Vision & Sensing",
+    "organizer": "Optica",
+    "organizerWebsite": "https://www.optica.org/",
+    "category": "Machine Vision",
+    "format": "Live meetup",
+    "originalStart": "2027-02-23T10:00:00-05:00",
+    "sourceTimezone": "America/New_York",
+    "startUtc": "2027-02-23T15:00:00.000Z",
+    "endUtc": "2027-02-23T16:30:00.000Z",
+    "url": "https://www.optica.org/events/webinar/2027/february/vision_sensing/",
+    "sourceUrl": "https://www.optica.org/events/webinar/2027/february/vision_sensing/",
+    "summary": "Optica brings together industry speakers to discuss imaging and sensing technologies and how they are moving into commercial systems.",
+    "cost": "unknown",
+    "price": null,
+    "score": 78,
+    "rationale": [
+      "Machine Vision",
+      "Official organizer information reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-10T15:36:33.111Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "optica|optica online industry meeting vision sensing|2027-02-23",
+    "aliases": [],
+    "evidence": {
+      "title": "Optica Online Industry Meeting: Vision & Sensing",
+      "schedule": "February 23, 2027 from 10:00 to 11:30 a.m. Eastern (UTC−05:00).",
+      "attendance": "Optica identifies the meeting as online and provides registration.",
+      "description": "Optica brings together industry speakers to discuss imaging and sensing technologies and how they are moving into commercial systems.",
+      "cost": null
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-10T15:36:33.111Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"Optica Online Industry Meeting: Vision & Sensing\",\"Optica Online Industry Meeting: Vision & Sensing\",\"Optica\",\"https://www.optica.org/\",\"Machine Vision\",\"Live meetup\",\"2027-02-23T10:00:00-05:00\",\"America/New_York\",\"2027-02-23T15:00:00.000Z\",\"2027-02-23T16:30:00.000Z\",\"https://optica.org/events/webinar/2027/february/vision_sensing\",\"https://optica.org/events/webinar/2027/february/vision_sensing\",\"Optica brings together industry speakers to discuss imaging and sensing technologies and how they are moving into commercial systems.\",\"unknown\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-10T15:36:33.111Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-10T15:36:33.111Z",
+      "validUntil": "2027-01-09T15:36:33.111Z",
+      "fingerprint": "[\"Optica Online Industry Meeting: Vision & Sensing\",\"Optica Online Industry Meeting: Vision & Sensing\",\"Optica\",\"https://www.optica.org/\",\"Machine Vision\",\"Live meetup\",\"2027-02-23T10:00:00-05:00\",\"America/New_York\",\"2027-02-23T15:00:00.000Z\",\"2027-02-23T16:30:00.000Z\",\"https://optica.org/events/webinar/2027/february/vision_sensing\",\"https://optica.org/events/webinar/2027/february/vision_sensing\",\"Optica brings together industry speakers to discuss imaging and sensing technologies and how they are moving into commercial systems.\",\"unknown\",null]",
+      "note": "February 23, 2027 from 10:00 to 11:30 a.m. Eastern (UTC−05:00). Optica identifies the meeting as online and provides registration.",
+      "sourceUrls": [
+        "https://www.optica.org/events/webinar/2027/february/vision_sensing/"
+      ]
+    }
+  },
+  {
+    "id": "131d1f2f22b29540",
+    "officialTitle": "Physical AI, ML and Computer Vision Meetup: Robotic Data Collection - February 24, 2027",
+    "displayTitle": "Physical AI: Robotic Data Collection",
+    "organizer": "Voxel51",
+    "organizerWebsite": "https://voxel51.com/",
+    "category": "Robotics & Humanoids",
+    "format": "Live meetup",
+    "originalStart": "2027-02-24T09:00:00-08:00",
+    "sourceTimezone": "America/Los_Angeles",
+    "startUtc": "2027-02-24T17:00:00.000Z",
+    "endUtc": "2027-02-24T19:00:00.000Z",
+    "url": "https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-robotic-data-collection-february-24-2027",
+    "sourceUrl": "https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-robotic-data-collection-february-24-2027",
+    "summary": "Voxel51 hosts a meetup on collecting the data robots need to learn tasks and operate outside controlled settings.",
+    "cost": "unknown",
+    "price": null,
+    "score": 78,
+    "rationale": [
+      "Robotics & Humanoids",
+      "Official organizer information reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-10T15:36:33.111Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "voxel51|physical ai ml and computer vision meetup robotic data collection february 24 2027|2027-02-24",
+    "aliases": [],
+    "evidence": {
+      "title": "Physical AI, ML and Computer Vision Meetup: Robotic Data Collection - February 24, 2027",
+      "schedule": "February 24, 2027 from 9:00 to 11:00 AM PST.",
+      "attendance": "Voxel51 lists an online meetup and provides Zoom registration.",
+      "description": "Voxel51 hosts a meetup on collecting the data robots need to learn tasks and operate outside controlled settings.",
+      "cost": null
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-10T15:36:33.111Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"Physical AI, ML and Computer Vision Meetup: Robotic Data Collection - February 24, 2027\",\"Physical AI: Robotic Data Collection\",\"Voxel51\",\"https://voxel51.com/\",\"Robotics & Humanoids\",\"Live meetup\",\"2027-02-24T09:00:00-08:00\",\"America/Los_Angeles\",\"2027-02-24T17:00:00.000Z\",\"2027-02-24T19:00:00.000Z\",\"https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-robotic-data-collection-february-24-2027\",\"https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-robotic-data-collection-february-24-2027\",\"Voxel51 hosts a meetup on collecting the data robots need to learn tasks and operate outside controlled settings.\",\"unknown\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-10T15:36:33.111Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-10T15:36:33.111Z",
+      "validUntil": "2027-01-09T15:36:33.111Z",
+      "fingerprint": "[\"Physical AI, ML and Computer Vision Meetup: Robotic Data Collection - February 24, 2027\",\"Physical AI: Robotic Data Collection\",\"Voxel51\",\"https://voxel51.com/\",\"Robotics & Humanoids\",\"Live meetup\",\"2027-02-24T09:00:00-08:00\",\"America/Los_Angeles\",\"2027-02-24T17:00:00.000Z\",\"2027-02-24T19:00:00.000Z\",\"https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-robotic-data-collection-february-24-2027\",\"https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-robotic-data-collection-february-24-2027\",\"Voxel51 hosts a meetup on collecting the data robots need to learn tasks and operate outside controlled settings.\",\"unknown\",null]",
+      "note": "February 24, 2027 from 9:00 to 11:00 AM PST. Voxel51 lists an online meetup and provides Zoom registration.",
+      "sourceUrls": [
+        "https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-robotic-data-collection-february-24-2027"
+      ]
+    }
+  },
+  {
+    "id": "71958aae06b2e9eb",
+    "officialTitle": "Status of Data-Driven Engineering: From Emerging Methods to Production Reality",
+    "displayTitle": "From Engineering Data to Production",
+    "organizer": "NAFEMS",
+    "organizerWebsite": "https://www.nafems.org/",
+    "category": "Simulation & Digital Twins",
+    "format": "Online seminar",
+    "originalStart": "2027-02-24T15:00:00Z",
+    "sourceTimezone": "Europe/London",
+    "startUtc": "2027-02-24T15:00:00.000Z",
+    "endUtc": "2027-02-24T18:30:00.000Z",
+    "additionalSessions": [
+      {
+        "startUtc": "2027-02-25T15:00:00.000Z",
+        "endUtc": "2027-02-25T18:30:00.000Z"
+      }
+    ],
+    "url": "https://www.nafems.org/events/nafems/2027/status-of-data-driven-engineering/",
+    "sourceUrl": "https://www.nafems.org/events/nafems/2027/status-of-data-driven-engineering/",
+    "summary": "Engineers discuss how teams move data driven methods from experiments into production and validate them for practical use.",
+    "cost": "paid",
+    "price": "£200 nonmember",
+    "score": 78,
+    "rationale": [
+      "Simulation & Digital Twins",
+      "Official organizer information reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-10T15:38:37.617Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "nafems|status of data driven engineering from emerging methods to production reality|2027-02-24",
+    "aliases": [],
+    "evidence": {
+      "title": "Status of Data-Driven Engineering: From Emerging Methods to Production Reality",
+      "schedule": "February 24 and 25, 2027, at 15:00 London time, 10:00 New York time, for 3 hours 30 minutes each day.",
+      "attendance": "NAFEMS lists Google Meet attendance and provides its delegate booking control.",
+      "description": "Engineers discuss how teams move data driven methods from experiments into production and validate them for practical use.",
+      "cost": "NAFEMS lists £200 nonmember and £100 member prices, with a member credit option."
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-10T15:38:37.617Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"Status of Data-Driven Engineering: From Emerging Methods to Production Reality\",\"From Engineering Data to Production\",\"NAFEMS\",\"https://www.nafems.org/\",\"Simulation & Digital Twins\",\"Online seminar\",\"2027-02-24T15:00:00Z\",\"Europe/London\",\"2027-02-24T15:00:00.000Z\",\"2027-02-24T18:30:00.000Z\",\"https://nafems.org/events/nafems/2027/status-of-data-driven-engineering\",\"https://nafems.org/events/nafems/2027/status-of-data-driven-engineering\",\"Engineers discuss how teams move data driven methods from experiments into production and validate them for practical use.\",\"paid\",\"£200 nonmember\",[{\"startUtc\":\"2027-02-25T15:00:00.000Z\",\"endUtc\":\"2027-02-25T18:30:00.000Z\"}]]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-10T15:38:37.617Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-10T15:38:37.617Z",
+      "validUntil": "2027-01-09T15:38:37.617Z",
+      "fingerprint": "[\"Status of Data-Driven Engineering: From Emerging Methods to Production Reality\",\"From Engineering Data to Production\",\"NAFEMS\",\"https://www.nafems.org/\",\"Simulation & Digital Twins\",\"Online seminar\",\"2027-02-24T15:00:00Z\",\"Europe/London\",\"2027-02-24T15:00:00.000Z\",\"2027-02-24T18:30:00.000Z\",\"https://nafems.org/events/nafems/2027/status-of-data-driven-engineering\",\"https://nafems.org/events/nafems/2027/status-of-data-driven-engineering\",\"Engineers discuss how teams move data driven methods from experiments into production and validate them for practical use.\",\"paid\",\"£200 nonmember\",[{\"startUtc\":\"2027-02-25T15:00:00.000Z\",\"endUtc\":\"2027-02-25T18:30:00.000Z\"}]]",
+      "note": "February 24 and 25, 2027, at 15:00 London time, 10:00 New York time, for 3 hours 30 minutes each day. NAFEMS lists Google Meet attendance and provides its delegate booking control.",
+      "sourceUrls": [
+        "https://www.nafems.org/events/nafems/2027/status-of-data-driven-engineering/"
+      ]
+    }
+  },
+  {
+    "id": "921c0f1170d472ec",
+    "officialTitle": "Automating Complex Component Fabrication: Digital Metal and Glass Forming",
+    "displayTitle": "Automating Complex Component Fabrication: Digital Metal and Glass Forming",
+    "organizer": "SME / NAMRI",
+    "organizerWebsite": "https://www.sme.org/",
+    "category": "Industrial Automation",
+    "format": "Live webinar",
+    "originalStart": "2027-02-25T12:00:00-05:00",
+    "sourceTimezone": "America/New_York",
+    "startUtc": "2027-02-25T17:00:00.000Z",
+    "endUtc": "2027-02-25T18:00:00.000Z",
+    "url": "https://www.sme.org/education/manufacturing-research/namri--sme-manufacturing-edge-webinar-series/",
+    "sourceUrl": "https://www.sme.org/education/manufacturing-research/namri--sme-manufacturing-edge-webinar-series/",
+    "summary": "Manufacturing researchers present ways to automate the forming of complex metal and glass parts with digitally controlled processes.",
+    "cost": "unknown",
+    "price": null,
+    "score": 78,
+    "rationale": [
+      "Industrial Automation",
+      "Official organizer information reviewed."
+    ],
+    "status": "approved",
+    "firstDiscoveredAt": "2026-12-10T15:36:33.111Z",
+    "lastVerifiedAt": null,
+    "publishedAt": null,
+    "duplicateKey": "sme namri|automating complex component fabrication digital metal and glass forming|2027-02-25",
+    "aliases": [],
+    "evidence": {
+      "title": "Automating Complex Component Fabrication: Digital Metal and Glass Forming",
+      "schedule": "February 25, 2027 at noon Eastern for 60 minutes.",
+      "attendance": "SME includes individual webinar.net registration in the series schedule.",
+      "description": "Manufacturing researchers present ways to automate the forming of complex metal and glass parts with digitally controlled processes.",
+      "cost": null
+    },
+    "verification": {
+      "official": false,
+      "online": false,
+      "schedule": false,
+      "registration": false,
+      "live": false,
+      "checkedAt": "2026-12-10T15:36:33.111Z",
+      "error": null
+    },
+    "approvedFingerprint": "[\"Automating Complex Component Fabrication: Digital Metal and Glass Forming\",\"Automating Complex Component Fabrication: Digital Metal and Glass Forming\",\"SME / NAMRI\",\"https://www.sme.org/\",\"Industrial Automation\",\"Live webinar\",\"2027-02-25T12:00:00-05:00\",\"America/New_York\",\"2027-02-25T17:00:00.000Z\",\"2027-02-25T18:00:00.000Z\",\"https://sme.org/education/manufacturing-research/namri--sme-manufacturing-edge-webinar-series\",\"https://sme.org/education/manufacturing-research/namri--sme-manufacturing-edge-webinar-series\",\"Manufacturing researchers present ways to automate the forming of complex metal and glass parts with digitally controlled processes.\",\"unknown\",null]",
+    "reviewedBy": "Rodolfo Garcia Calderoni",
+    "reviewedAt": "2026-12-10T15:36:33.111Z",
+    "overrideReason": null,
+    "reviewNotifiedFingerprint": null,
+    "changes": [],
+    "manualVerification": {
+      "reviewer": "Black Scarab editorial review (Codex)",
+      "reviewedAt": "2026-12-10T15:36:33.111Z",
+      "validUntil": "2027-01-09T15:36:33.111Z",
+      "fingerprint": "[\"Automating Complex Component Fabrication: Digital Metal and Glass Forming\",\"Automating Complex Component Fabrication: Digital Metal and Glass Forming\",\"SME / NAMRI\",\"https://www.sme.org/\",\"Industrial Automation\",\"Live webinar\",\"2027-02-25T12:00:00-05:00\",\"America/New_York\",\"2027-02-25T17:00:00.000Z\",\"2027-02-25T18:00:00.000Z\",\"https://sme.org/education/manufacturing-research/namri--sme-manufacturing-edge-webinar-series\",\"https://sme.org/education/manufacturing-research/namri--sme-manufacturing-edge-webinar-series\",\"Manufacturing researchers present ways to automate the forming of complex metal and glass parts with digitally controlled processes.\",\"unknown\",null]",
+      "note": "February 25, 2027 at noon Eastern for 60 minutes. SME includes individual webinar.net registration in the series schedule.",
+      "sourceUrls": [
+        "https://www.sme.org/education/manufacturing-research/namri--sme-manufacturing-edge-webinar-series/"
+      ]
+    }
   }
 ]

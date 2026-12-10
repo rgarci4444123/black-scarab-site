@@ -10,7 +10,7 @@ Only explicitly approved records with unchanged approval fingerprints pass the p
 
 The calendar is prerendered and cached, with five-minute regeneration to advance the attendance window. Regeneration reads local records only. Request headers are read only for the development preview. A route loading state keeps the shared layout and tabs responsive during uncached navigation.
 
-The next 30 days are shown, limited to 20 events, in chronological order. Both tabs use the same monthly groups, event rows, typography and action buttons. Server HTML uses explicit UTC dates and times; the browser converts month groups, dates and times to its local IANA zone. Open pages remove started events every 30 seconds and when visibility changes. Since the directory is for upcoming attendance, events leave the public list at their start; internal expiration uses a confirmed end when available and otherwise the start. End times are never fabricated.
+All approved upcoming events are shown in chronological order, grouped by month. Both tabs use the same monthly groups, event rows, typography and action buttons. Server HTML uses explicit UTC dates and times; the browser converts month groups, dates and times to its local IANA zone. Open pages remove started sessions every 30 seconds and when visibility changes. An event with multiple sessions remains in a single listing until its final session starts. Internal expiration uses the final session’s confirmed end when available and otherwise its start. End times are never fabricated.
 
 Metadata includes a canonical URL and social description, the sitemap includes the route, and eligible visible listings receive Event JSON-LD. Existing Vercel Analytics records `Virtual Events Visit` and `Virtual Event Registration Click` with event ID and organizer.
 
@@ -46,7 +46,7 @@ Review batches contain at most 20 new or materially changed candidates. Their no
 
 ## Approving, rejecting and editing
 
-After activation, open **GitHub → Actions → Virtual events discovery and review → Run workflow**. Choose `review` to prepare a batch, or `approve`/`reject` with an event ID from the batch. The optional summary and display-title inputs edit those fields before approval. Your GitHub identity is recorded as reviewer. Approval reruns live verification and checks a 12–24 word editorial description before setting an approval fingerprint. Descriptions use one short sentence; official titles remain complete. The user's Very High curated priorities use the same red Priority badge as in-person anchor events.
+After activation, open **GitHub → Actions → Virtual events discovery and review → Run workflow**. Choose `review` to prepare a batch, or `approve`/`reject` with an event ID from the batch. The optional summary and display-title inputs edit those fields before approval. Your GitHub identity is recorded as reviewer. Approval reruns live verification and checks a 12–24 word editorial description before setting an approval fingerprint. Descriptions use one short sentence; official titles remain complete. Listings marked Priority use the same red badge as in-person anchor events.
 
 For factual edits beyond title/summary, check out the review branch and edit the JSON, then use the commands below. Match every field to the linked authoritative source and rerun approval. Directly changing approved content invalidates its fingerprint and hides it.
 
