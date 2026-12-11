@@ -154,8 +154,8 @@ export default function HomePage() {
     },
     {
       eyebrow: "Latest podcast",
-      title: "Claude Enters Manufacturing + Runway Opens Praxis + Hadrian’s Submarine Foundry",
-      href: "https://open.spotify.com/episode/5rGgJH3TphHAXt9kAvvdIQ",
+      title: "TerraFirma’s $290M Raise + Cognex Buys RealSense + Mitsubishi Connects Robots to Elevators",
+      href: "https://open.spotify.com/episode/1ocEA5VoLtMiq4dhMCxrJ2",
       image: "/images/podcast/black-scarab-physical-ai-weekly-homepage.jpg",
       imageAlt: "Black Scarab Physical AI Weekly podcast cover",
       cta: "Listen on Spotify",

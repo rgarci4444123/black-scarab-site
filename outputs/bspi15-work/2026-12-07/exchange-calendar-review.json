@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-07",
+  "verifiedAt": "2026-12-08T12:34:40.900505+00:00",
+  "markets": [
+    {
+      "mic": "XJPX",
+      "timeZone": "Asia/Tokyo",
+      "sourceUrl": "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/index.html",
+      "evidence": "Official 2026 calendar lists December 71 as the December market holiday. December 7 is a normal Monday.",
+      "session": "open",
+      "carryForward": false
+    },
+    {
+      "mic": "XSHE",
+      "timeZone": "Asia/Shanghai",
+      "sourceUrl": "https://www.szse.cn/disclosure/notice/general/t20251222_618087.html",
+      "evidence": "The official 2026 annual holiday notice retrieved December 1 lists no December holiday. Recheck inaccessible December 8; both December 7 Shenzhen closes received.",
+      "session": "open",
+      "carryForward": false,
+      "priorCalendarReview": "outputs/bspi15-work/2026-11-30/exchange-calendar-review.json",
+      "sourceAvailability": "inaccessible-on-recheck"
+    },
+    {
+      "mic": "XNAS",
+      "timeZone": "America/New_York",
+      "sourceUrl": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+      "evidence": "Official 2026 US calendars list December 24 early close and December 25 closure. December 7 is a normal Monday; requested-date closes received.",
+      "session": "open",
+      "carryForward": false
+    },
+    {
+      "mic": "XNYS",
+      "timeZone": "America/New_York",
+      "sourceUrl": "https://www.nyse.com/trade/hours-calendars",
+      "evidence": "Official 2026 US calendars list December 24 early close and December 25 closure. December 7 is a normal Monday; requested-date closes received.",
+      "session": "open",
+      "carryForward": false
+    },
+    {
+      "mic": "XETR",
+      "timeZone": "Europe/Berlin",
+      "sourceUrl": "https://www.cashmarket.deutsche-boerse.com/cash-en/trading/trading-calendar-and-trading-hours",
+      "evidence": "Official regular schedule is Monday-Monday. Current holiday table covers 2027 onward; retained official 2026 review lists no December 7 closure. Requested-date close received.",
+      "session": "open",
+      "carryForward": false,
+      "priorCalendarReview": "outputs/bspi15-work/2026-11-30/exchange-calendar-review.json"
+    },
+    {
+      "mic": "XSTO",
+      "timeZone": "Europe/Stockholm",
+      "sourceUrl": "https://www.nasdaq.com/european-market-activity/trading-hours",
+      "evidence": "Official Stockholm 2026 closure and half-day lists have no December 7 exception.",
+      "session": "open",
+      "carryForward": false
+    },
+    {
+      "mic": "INDX",
+      "timeZone": "America/New_York",
+      "sourceUrl": "https://www.nyse.com/trade/hours-calendars",
+      "additionalSourceUrl": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+      "session": "open",
+      "carryForward": false,
+      "evidence": "Official 2026 US calendars list December 24 early close and December 25 closure. December 7 is a normal Monday; requested-date closes received."
+    }
+  ],
+  "requiredDateObservationsReceived": 17,
+  "verifiedClosureCarries": 0
+}

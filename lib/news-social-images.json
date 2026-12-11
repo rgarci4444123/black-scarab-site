@@ -1,4 +1,40 @@
 {
+  "/images/news/black-forest-labs-mimic.png": {
+    "path": "/images/news/social/black-forest-labs-mimic.jpg",
+    "width": 1200,
+    "height": 675,
+    "bytes": 56506
+  },
+  "/images/news/agibot-g2-nanjing-chip-testing.png": {
+    "path": "/images/news/social/agibot-g2-nanjing-chip-testing.jpg",
+    "width": 1200,
+    "height": 675,
+    "bytes": 108569
+  },
+  "/images/news/daedong-rt100-orchard-weeding.png": {
+    "path": "/images/news/social/daedong-rt100-orchard-weeding.jpg",
+    "width": 1200,
+    "height": 675,
+    "bytes": 212052
+  },
+  "/images/news/terrafirma-robotic-earthworks-series-b.png": {
+    "path": "/images/news/social/terrafirma-robotic-earthworks-series-b.jpg",
+    "width": 1200,
+    "height": 675,
+    "bytes": 154232
+  },
+  "/images/news/mitsubishi-service-robot-elevator-access.png": {
+    "path": "/images/news/social/mitsubishi-service-robot-elevator-access.jpg",
+    "width": 1200,
+    "height": 675,
+    "bytes": 157722
+  },
+  "/images/news/cognex-completes-500-million-realsense-acquisition.png": {
+    "path": "/images/news/social/cognex-completes-500-million-realsense-acquisition.jpg",
+    "width": 1200,
+    "height": 675,
+    "bytes": 112909
+  },
   "/images/news/china-robot-export-licensing.png": {
     "path": "/images/news/social/china-robot-export-licensing.jpg",
     "width": 1200,

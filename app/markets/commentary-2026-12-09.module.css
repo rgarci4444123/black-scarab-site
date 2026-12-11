@@ -1,0 +1,46 @@
+.scope :global(.article-header .hero.weekly-cover > img) {
+  aspect-ratio: 73 / 28;
+  object-fit: cover;
+  object-position: center 49%;
+}
+
+.scope :global(.issue-eight-figure) {
+  margin: 34px 0 16px;
+  overflow: hidden;
+  border: 1px solid #e9edf0;
+  border-radius: 18px;
+  background: #fff;
+  scroll-margin-top: 80px;
+  break-inside: avoid;
+}
+
+.scope :global(.issue-eight-figure picture),
+.scope :global(.issue-eight-figure img) {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.scope :global(.issue-eight-figure + p) {
+  color: #606d78;
+  font-size: 0.875em;
+}
+
+.scope :global(.article-section > ul) {
+  padding-inline-start: 1.25em;
+}
+
+.scope :global(.article-section > ul > li) {
+  margin-block: 0.7em;
+}
+
+@media (max-width: 640px) {
+  .scope :global(.article-header .hero.weekly-cover > img) {
+    aspect-ratio: 1672 / 941;
+  }
+
+  .scope :global(.issue-eight-figure) {
+    margin: 28px -10px 14px;
+    border-radius: 15px;
+  }
+}

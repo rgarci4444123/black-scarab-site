@@ -39,6 +39,640 @@ export type NewsUpdate = {
 export const newsUpdates: NewsUpdate[] = [
 {
   "taxonomy": {
+    "primaryIndustry": "manufacturing",
+    "technologies": [
+      "foundation-models",
+      "manipulation",
+      "robot-software"
+    ],
+    "applications": [
+      "assembly",
+      "material-handling"
+    ]
+  },
+  "slug": "black-forest-labs-mimic",
+  "title": "Black Forest Labs buys mimic to bring its AI models onto factory floors",
+  "summary": "The company behind the FLUX tools for making images and videos will install robots in factories. Its new team builds on work with Audi and will offer software to other robot makers.",
+  "category": "Companies",
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "readingTime": "3 min read",
+  "image": "/images/news/black-forest-labs-mimic.png",
+  "imageAlt": "A robotic gripper clips a cable into place, with blue arcs showing the cable’s motion.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "keyPoints": [
+    "Black Forest Labs said it acquired Zurich’s mimic robotics in a deal it described as worth nine figures.",
+    "More than 60 people from mimic will form Black Forest Labs Robotics. The new team plans to install robots in factories and offer control software to robot makers.",
+    "Audi had already tested and put to work robots that use the software the two companies built together."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Black Forest Labs said December 10 that it had bought Swiss startup mimic robotics in a deal it described as worth nine figures, or hundreds of millions. The German company makes FLUX, a family of AI tools that can create images and videos. More than 60 people from mimic will form its new robotics team. Zurich joins Freiburg and San Francisco as the company’s third hub.",
+        "The two companies introduced a version of FLUX that controls robots in July. Audi’s Production Lab said at the time that it had been testing robots that use the software and putting them to work handling soft materials. The deal brings the team that makes the robot hands and installs the equipment into the company that builds the software."
+      ]
+    },
+    {
+      "heading": "Why cables are hard to automate",
+      "paragraphs": [
+        "A robot fitting a cable along a car door has to adjust as the cable bends. A metal bracket keeps its shape, so the same grip can work again and again if the bracket arrives in the same place. Black Forest Labs points to another problem. A plant that makes several versions of a car may need to reprogram a conventional system for each version. That can make a job too costly to automate even if a robot can do it once.",
+        "FLUX uses what it learned about motion from video to work out how a robot should move. In training, the software learns to predict both the next movements of the robot and how the scene will change. On the factory floor, the robot can use that training to act on what its cameras see without making a video. The same research that helps FLUX make a clip look real can give the robot a starting point for handling a new part.",
+        "mimic brought its own robotic hands and tools for filming people at work. In a study with BMW Group, researchers recorded nearly 296 hours across 31 jobs using car parts. They used footage from cameras worn by people to help the model learn what the jobs looked like. They also recorded people steering robots so the software could learn the actual movements of each machine. The researchers trained their two robot setups separately, one with hands and the other with grippers."
+      ]
+    },
+    {
+      "heading": "From a lab test to a factory shift",
+      "paragraphs": [
+        "In a mimic and BMW Group lab test, a robot sorted soft foam covers into slots on 38 of 40 attempts after training on eight hours of recordings that showed the robot’s movements. That was eight hours of training for the foam job, on top of the much larger set of videos the model had already learned from. The researchers also tested jobs such as fitting wires along a car door.",
+        "Audi’s team reported that robots handled soft materials in real production settings. The BMW test counted completed attempts on one task. A factory also needs to know how long those attempts take, including the ones that need a second try. Even a robot that gets the part into place can hold up the line if it keeps the next station waiting."
+      ]
+    },
+    {
+      "heading": "Selling the model and installing the robots",
+      "paragraphs": [
+        "Black Forest Labs Robotics plans to install complete systems for factories and take responsibility for how they work on the line. It will also offer software to companies that make their own robots. Those builders will be able to run copies of the software themselves or connect their robots to a service run by Black Forest Labs. The lab also plans to offer businesses access to models it keeps private.",
+        "As WIRED reported, putting robots to work gives Black Forest Labs a way to collect examples of what happens in factories. A demo shows how a job usually goes. A record of a cable slipping free or a part arriving sideways can show where the software needs more practice. If those examples help a robot get back on track at another factory, the work at one site could make the next setup easier.",
+        "The next test is whether a robot can keep up through full shifts, then do the same job on another line. If the team can get the second line running with less work, it will have a better idea of how quickly it can bring the robots to more factories.\n"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Black Forest Labs acquisition announcement",
+      "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+    },
+    {
+      "label": "Black Forest Labs press release with the deal scale and timing",
+      "url": "https://www.globenewswire.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment.html"
+    },
+    {
+      "label": "July technical announcement and Audi Production Lab statement",
+      "url": "https://bfl.ai/blog/flux-3-mimic"
+    },
+    {
+      "label": "mimic and BMW Group study on industrial robot handling",
+      "url": "https://www.mimicrobotics.com/blog/video-action-models-for-data-efficient-industrial-manipulation"
+    },
+    {
+      "label": "Black Forest Labs Robotics offering",
+      "url": "https://bfl.ai/robotics"
+    },
+    {
+      "label": "WIRED reporting on the acquisition and factory data",
+      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"
+    },
+    {
+      "label": "Handelsblatt interview with Black Forest Labs CEO Robin Rombach",
+      "url": "https://www.handelsblatt.com/technik/ki/ki-mega-uebernahme-fuer-black-forest-labs-ki-firma-baut-roboterproduktion-aus/100274869.html"
+    }
+  ],
+  "publishedDate": "2026-12-10",
+  "publishedAt": "2026-12-10T09:32:29-05:00",
+  "publishedLabel": "December 10, 2026"
+},
+{
+  "taxonomy": {
+    "primaryIndustry": "manufacturing",
+    "technologies": [
+      "humanoid-robotics",
+      "manipulation",
+      "robot-software"
+    ],
+    "applications": [
+      "machine-tending",
+      "material-handling"
+    ]
+  },
+  "slug": "agibot-g2-nanjing-chip-testing",
+  "title": "AGIBOT puts its G2 robots to work on a chip testing line in Nanjing",
+  "summary": "At Huatian Technology’s Nanjing plant, wheeled G2 robots load and unload trays while guided vehicles and factory software keep supplies moving between test cycles.",
+  "category": "Deployment",
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "readingTime": "3 min read",
+  "image": "/images/news/agibot-g2-nanjing-chip-testing.png",
+  "imageAlt": "Illustration from inside a blue and white test machine as a metal gripper guides a stack of chip trays into its opening.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "keyPoints": [
+    "AGIBOT says its first group of G2 robots is handling chip trays on an operating test line at Huatian Technology’s Nanjing plant.",
+    "The company reports six kinds of tray handling across 72 ports, with a pick and place cycle of up to 25 seconds per stack.",
+    "Huazhi Tiancheng integrated the robots and guided vehicles with Huatian’s existing factory software. AGIBOT says the line layout stayed largely the same."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "AGIBOT said December 8 that its first group of G2 robots had joined an operating chip testing line at Huatian Technology’s factory in Nanjing, China. The wheeled robots load trays of chips waiting to be tested, supply empty trays and remove stacks once testing is complete. The Chinese robotics company says they do this at the pace of the existing line.",
+        "Huatian packages and tests semiconductors. A chip package protects the tiny piece of silicon inside and gives it electrical connections so it can work in a device. On the test line, the equipment checks how the packaged chips perform and separates passing chips from rejected ones. The G2 moves the trays that carry those chips through the process."
+      ]
+    },
+    {
+      "heading": "Three parts to one tray handoff",
+      "paragraphs": [
+        "Guided vehicles bring racks of trays to the testing machines. A G2 picks up a stack of trays containing untested chips and lowers it into the machine’s input port. It supplies empty trays at the other end so the machine has somewhere to put the chips it has tested. The robot then lifts the finished stacks out and places them on racks for passing or rejected material, following the work instructions it receives from the scheduling system. The guided vehicles carry those racks away.",
+        "Huatian provided the line and its process expertise. AGIBOT supplied the robots and the tools used to train and configure them. Huazhi Tiancheng designed the installation and supplied the scheduling software, called OneRDS, that connects the robots and guided vehicles to Huatian’s existing OneIT factory system. As the test machines work through trays, the software decides which rack delivery or tray move should come next.",
+        "That timing matters. If a machine finishes a batch while the next rack is still on its way, the robot can have a clear path and still have nothing to load. If a rack arrives early, it has to go somewhere while it waits. Coordinating the moves lets the factory fit the new equipment around a process that already has its own rhythm.",
+        "The same scheduling system also has to keep track of what each port needs. An input port needs a stack of untested chips. An output port needs empty trays until testing fills them, and then it needs those trays taken away. The G2 may make similar motions at both ports, but a late delivery and a late pickup cause different delays."
+      ]
+    },
+    {
+      "heading": "Less than a millimeter to spare",
+      "paragraphs": [
+        "AGIBOT says the clearance for seating trays in the tester is less than 0.7 millimeters. Racks and machines can also shift slightly, so the robot needs to adjust where it places the stack. The team designed a gripper for the shape of the trays and the factory’s rules for protecting chips from static electricity.",
+        "The placement routine has a second chance built in. AGIBOT says that when a tray fails to seat and the test machine raises an alarm, the robot can lift it out and try again. On a busy line, recovery time matters because every extra second can delay the next test. Automatic recovery gives the line a way to handle a small placement error before a person has to step in."
+      ]
+    },
+    {
+      "heading": "What 25 seconds measures",
+      "paragraphs": [
+        "AGIBOT says the setup covers six kinds of tray handling across 72 loading and unloading ports. It reports up to 25 seconds for a robot to pick and place one stack. That figure measures the movement at the machine. The number of chips the factory can test in a shift also depends on the test cycles, rack deliveries and interruptions.",
+        "The plant’s test workshop runs around the clock. AGIBOT describes 99.9% as the starting reliability requirement and 99.999% as the eventual target for the task. Those thresholds show how quickly an occasional miss can become a problem when a movement repeats through two shifts every day.",
+        "The partners say they plan to extend the setup to more machines and stages of packaging and testing. The Nanjing installation gives them a starting point because it uses equipment already on the factory floor. The next test is whether another station can use the same scheduling and tray handling setup with little custom work, and whether the robots can keep machines supplied through full shifts with fewer interruptions."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "AGIBOT’s December 8 announcement and Nanjing workflow",
+      "url": "https://www.agibot.com.cn/news/company/article-nbf38d"
+    },
+    {
+      "label": "AGIBOT G2 user manual and robot design",
+      "url": "https://www.agibot.com/DOCS/OS/g2-user-manual"
+    },
+    {
+      "label": "Securities Daily reporting on the Nanjing installation",
+      "url": "https://finance.eastmoney.com/a/202612083950209721.html"
+    },
+    {
+      "label": "China Fund News reporting on the division of work and expansion plans",
+      "url": "https://www.chnfund.com/article/AR5386b1b6-cf3e-9e0e-4591-3a25679c7b0c"
+    },
+    {
+      "label": "Huatian Technology’s packaging and testing services",
+      "url": "https://en.ht-tech.com/index.php"
+    }
+  ],
+  "publishedDate": "2026-12-09",
+  "publishedAt": "2026-12-09T09:14:33-05:00",
+  "publishedLabel": "December 9, 2026"
+},
+{
+  "taxonomy": {
+    "primaryIndustry": "agriculture",
+    "technologies": [
+      "autonomous-mobile-robots",
+      "drones"
+    ],
+    "applications": [
+      "material-handling",
+      "agricultural-spraying"
+    ]
+  },
+  "slug": "daedong-rt100-orchard-weeding",
+  "title": "Daedong tests a hauling robot as an orchard weeder in South Korea",
+  "summary": "Daedong fitted its RT100 farm cart with a weed cutting kit and tested it between fruit trees. The company is pursuing an agreement to supply 13 robots and kits for a county project in 2027.",
+  "category": "Deployment",
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "readingTime": "3 min read",
+  "image": "/images/news/daedong-rt100-orchard-weeding.png",
+  "imageAlt": "Oil painted illustration of a blue farm cart cutting a strip through tall grass between rows of orchard trees.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "keyPoints": [
+    "Daedong tested the RT100’s driving and weeding in a Geochang orchard on December 2 and 3.",
+    "The self driving cart was built to carry produce and supplies. Daedong rates it for loads of up to 300 kilograms, about 660 pounds.",
+    "Daedong is pursuing a supply agreement for 13 robots and weeding kits for the Uiseong project in 2027."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Daedong said December 7 that it had tested whether its RT100 hauling robot could cut weeds in a South Korean orchard. The farm equipment maker fitted the cart with a weeding kit and checked how it drove and cut between fruit trees in Geochang County on December 2 and 3. The trial followed demonstrations in Uiseong and Suncheon. In Uiseong, Daedong says it is working on a supply agreement for 13 robots and weeding kits, with deliveries targeted for 2027."
+      ]
+    },
+    {
+      "heading": "Three stops, three different jobs",
+      "paragraphs": [
+        "At the first stop, in Uiseong on November 20, Daedong showed the cart cutting weeds and a DJI agricultural drone spraying for crop protection. South Korea’s Rural Development Administration runs the outdoor smart farming program associated with the demonstrations. North Gyeongsang Province says Uiseong was selected for an apple project in 2026. The program gives the county a way to put equipment in front of growers and see how it fits the work already being done on local farms.",
+        "The November 26 stop in Suncheon was a larger demonstration. Daedong says about 200 people attended, including farmers and local agricultural staff. The company showed the robot and drone at work, offered drives in a compact tractor, and asked growers what they wanted from the equipment ahead of Suncheon’s planned 2027 project.",
+        "In Geochang, Daedong tested the equipment in an orchard where each fruit tree is trained to grow several upright stems. The team checked how the cart drove and weeded with the kit fitted. It also looked at whether airflow from the drone’s propellers could carry spray to the underside of the leaves. The cart worked along the orchard floor while the drone addressed a separate problem higher up in the trees.",
+        "Daedong sees a role for the drone when spray is hard to direct into the tops of trees or wet ground makes it difficult to bring in a sprayer."
+      ]
+    },
+    {
+      "heading": "What changes when a cart cuts weeds",
+      "paragraphs": [
+        "Daedong already sells the RT100 as a carrier for produce and supplies. Its product page for the self driving version shows how a grower can guide the cart to map a route and then send it to a saved destination. That can take a repeated trip off someone’s hands when picked fruit needs to go from the trees to a collection point. Daedong rates the cart for up to 300 kilograms, or about 660 pounds, of cargo.",
+        "A hauling trip ends when the load reaches its destination. For weeding, the work happens along the whole route. The cart needs to hold a line and a working pace beside trunks and supports as the ground changes under its wheels. A missed patch can mean another pass or a return with a hand tool. That makes time spent cutting and time spent finishing the row separate parts of the same job.",
+        "The appeal of the attachment is seasonal. Growers may need the cart for repeated trips during harvest and for cutting weeds at other points in the year. Giving the same powered vehicle more work could spread its cost across those jobs. Switching between them also takes time, and a single cart can only do one job at once. How those jobs fit into an orchard’s calendar will shape how often the extra kit gets used."
+      ]
+    },
+    {
+      "heading": "From a demonstration to a season’s work",
+      "paragraphs": [
+        "Daedong is using the trials to expand a smart farming business that has concentrated on rice. It plans to use feedback from orchard growers to refine how the equipment works. The company has already trained dealers on the transport cart, including battery care, repairs and route mapping. That service network gives it a practical way to support the vehicle that growers would use for both jobs.",
+        "For Uiseong, the next milestone is a signed agreement for the 13 sets. The next test in the orchard takes longer. By tracking the time to cut a row, the patches that need a second pass, and the times a worker has to step in, growers could see whether the cart takes weeding off the day’s work as reliably as it takes a load of fruit to the collection point."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Daedong’s December 7 orchard trial announcement",
+      "url": "https://ko.daedong.co.kr/news/daedongnews/2407"
+    },
+    {
+      "label": "Daedong’s autonomous RT100 product page",
+      "url": "https://ko.daedong.co.kr/product/491"
+    },
+    {
+      "label": "Daedong’s RT100 dealer training announcement",
+      "url": "https://ko.daedong.co.kr/news/daedongnews/1776"
+    },
+    {
+      "label": "Rural Development Administration notice on Uiseong’s apple project",
+      "url": "https://www.rda.go.kr/board/board.do?boardId=farmlcltinfo&dataNo=100000806972&mode=updateCnt&prgId=day_farmlcltinfoEntry"
+    },
+    {
+      "label": "Yonhap coverage of the orchard trials",
+      "url": "https://www.yna.co.kr/view/AKR20261207078700030?section=industry%2Fagriculture"
+    },
+    {
+      "label": "ChosunBiz coverage of the RT100 and DJI demonstrations",
+      "url": "https://biz.chosun.com/industry/business-venture/2026/12/07/DDKGXG5ZKRFNJDWLRBCOMPLO54/"
+    }
+  ],
+  "publishedDate": "2026-12-08",
+  "publishedAt": "2026-12-08T12:28:36-05:00",
+  "publishedLabel": "December 8, 2026"
+},
+{
+  "taxonomy": {
+    "primaryIndustry": "construction",
+    "relevantIndustries": [
+      "energy-utilities"
+    ],
+    "technologies": [
+      "robotics",
+      "teleoperation",
+      "robot-software"
+    ],
+    "applications": [
+      "fleet-coordination",
+      "mapping"
+    ]
+  },
+  "slug": "terrafirma-robotic-earthworks-series-b",
+  "title": "TerraFirma raises $290 million to put more robot crews to work",
+  "summary": "Felicis led the round at a $2.9 billion valuation. The Austin company uses heavy machines and remote operators to get land ready for schools, homes and power projects.",
+  "category": "Capital",
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "readingTime": "4 min read",
+  "image": "/images/news/terrafirma-robotic-earthworks-series-b.png",
+  "imageAlt": "Overhead illustration of a yellow excavator shaping a red dirt bank beside a strip of cleared ground.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "keyPoints": [
+    "TerraFirma announced a $290 million Series B on December 1. Felicis led the round, which valued the company at $2.9 billion.",
+    "The company says its fleet has grown to 80 machines. A remote operator can watch over three or four at a time and take the controls when needed.",
+    "TerraFirma says it expects more than $90 million in revenue from construction work in 2026. It plans to add equipment and take on bigger jobs."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "TerraFirma raised $290 million in a funding round announced December 1. Felicis led the investment, which put a value of $2.9 billion on the company. It is TerraFirma’s second major funding round this year, following a $100 million round led by Kleiner Perkins in July. TerraFirma says it has now raised about $405 million in all.",
+        "TerraFirma starts with a job that comes before most of what people picture when they think of construction. Before crews can build a school or set up a power station, they have to get the ground ready. That can mean cutting into a slope, hauling the dirt to a low spot and pressing it down until it is firm. Builders call that work earthworks."
+      ]
+    },
+    {
+      "heading": "How the machines and people work together",
+      "paragraphs": [
+        "TerraFirma adds sensors, computers and software to regular construction machines such as excavators and bulldozers. Its software plans the order of the work and checks the height of the ground using lidar, a tool that measures distance with pulses of light. That helps the crew see where it still needs to remove soil or add more.",
+        "Leveling the ground can also mean giving it a slight slope so rain runs away from a building. The crew needs to know what the ground should look like when the job is done. TerraFirma says its planning software can turn a drawing into a model of the site and estimate how much soil needs to move before crews start digging.",
+        "The machines can do some repeat tasks on their own, like digging or pressing soil down. People TerraFirma calls robot pilots watch the machines from a control room in Texas. The company says a pilot can supervise three or four machines at once. If a machine runs into a problem it cannot handle, the pilot can take over from the control room.",
+        "Think of a crew leveling a site. It can have a machine press down one stretch of soil while an operator checks on work elsewhere. If two machines need help at the same time, the operator’s attention becomes the limit. How often that happens matters as much as how many machines the operator can watch."
+      ]
+    },
+    {
+      "heading": "Customers pay for the site work",
+      "paragraphs": [
+        "TerraFirma takes the construction contract for the earthworks. It brings its own crew, equipment and software, and it is responsible for getting its part of the job done. The builder pays for a site ready for the next crew. TerraFirma lists work on the building pads at Andrews Elementary School in North Austin and foundations at the Kohlenberg Power Substation as examples of work it has done.",
+        "Doing the work itself gives TerraFirma a way to see where time goes. An excavator might be ready to dig while the trucks that carry away the dirt are still on their way back. In that case, digging faster buys little. A better truck schedule could make a bigger difference. Because TerraFirma runs the crew, it can change both the plan and the software.",
+        "Running the work also means the company has to keep machines in good shape and crews available. TerraFirma says its remote setup makes it easier to staff night shifts where sites allow them. More hours can help a project finish sooner if the rest of the work can keep up.",
+        "That matters because site work has a place in a much longer schedule. If a building pad is ready early, the foundation crew can start sooner when its people and supplies are ready. If that crew is still weeks away, extra shifts could finish the earthworks faster without moving the building’s opening date."
+      ]
+    },
+    {
+      "heading": "What the money will pay for",
+      "paragraphs": [
+        "TerraFirma says it had 80 machines by the time of the announcement and that its staff grew from 53 in June to 166 in November. It expects to bring in more than $90 million from earthworks in 2026. Winning larger jobs would give the company more work for those machines, and each job would also put more of its crew and equipment on the same schedule.",
+        "TerraFirma plans to use the new money to expand the fleet and take on larger jobs. Felicis says the next machines TerraFirma plans to add include haul trucks and scrapers, which cut into the ground and carry soil away. Having those machines in the same system could help TerraFirma plan where the soil goes and when each crew needs it.",
+        "The next test is how well the larger fleet works across different sites. The numbers to watch are how much earth a crew can move in a shift, how often pilots have to take over and whether jobs finish on schedule. Together, those measures would show whether TerraFirma can get more work done as it adds machines."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "TerraFirma’s Series B announcement via Business Wire",
+      "url": "https://www.businesswire.com/news/home/20261201217174/en/TerraFirma-Raises-%24290-Million-Series-B-Led-by-Felicis-to-Grow-Its-Robotic-Construction-Operations"
+    },
+    {
+      "label": "Felicis on why it led the financing",
+      "url": "https://www.felicis.com/blog/breaking-ground-terrafirma-series-b-investment"
+    },
+    {
+      "label": "TerraFirma’s operating model and project examples",
+      "url": "https://terrafirma.inc/"
+    },
+    {
+      "label": "Wilson Sonsini’s transaction announcement",
+      "url": "https://www.wsgr.com/en/insights/wilson-sonsini-advises-terrafirma-on-dollar290-million-series-b-at-a-dollar29-billion-valuation.html"
+    },
+    {
+      "label": "Forbes reporting and interview with CEO Noah Schochet",
+      "url": "https://www.forbes.com/sites/annatong/2026/12/01/this-startup-turning-gamers-into-bulldozer-operators-raised-290-million/"
+    },
+    {
+      "label": "SiliconANGLE’s coverage of the round",
+      "url": "https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/"
+    }
+  ],
+  "publishedAt": "2026-12-04T20:16:09-05:00",
+  "publishedDate": "2026-12-04",
+  "publishedLabel": "December 4, 2026"
+},
+{
+  "taxonomy": {
+    "primaryIndustry": "hospitality-services",
+    "relevantIndustries": [
+      "healthcare-life-sciences",
+      "retail"
+    ],
+    "technologies": [
+      "autonomous-mobile-robots",
+      "robot-software"
+    ],
+    "applications": [
+      "autonomous-delivery"
+    ]
+  },
+  "slug": "mitsubishi-service-robot-elevator-access",
+  "title": "Mitsubishi gives delivery robots a way to call elevators",
+  "summary": "Mitsubishi Electric Building Solutions plans to start selling a system that lets delivery robots call elevators and choose a floor. It will launch in Malaysia, Singapore, Thailand and Taiwan in April 2027.",
+  "category": "Service Robotics",
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "readingTime": "3 min read",
+  "image": "/images/news/mitsubishi-service-robot-elevator-access.png",
+  "imageAlt": "Architectural cutaway of a small service robot crossing into an elevator midway up a building.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "keyPoints": [
+    "The service is set to launch in Malaysia, Singapore, Thailand and Taiwan in April 2027.",
+    "A KEENON delivery robot started using the existing elevators at an office in Kuala Lumpur in September.",
+    "With permission, robots can also pass through locked doors and security gates."
+  ],
+  "sections": [
+    {
+      "heading": "A robot takes the elevator",
+      "paragraphs": [
+        "The setup at Menara Chin Hin, an office building in Kuala Lumpur, started working in September. Mitsubishi Elevator Malaysia worked with DSC Malaysia and the building’s owner, Chin Hin Group Property. The robot was made by KEENON.",
+        "The robot asks the elevator for a ride and tells it which floor it needs. It gets out on that floor and finishes the delivery. The building kept its existing elevators and added a way for them to talk to the robot."
+      ]
+    },
+    {
+      "heading": "Doors and security gates",
+      "paragraphs": [
+        "The system can also let robots through locked doors and security gates when they have permission. Screens can tell people when a robot is getting on or off the elevator.",
+        "A building needs a Mitsubishi device called the One Beat Unit to use the service. It lets the robot and the building’s equipment send messages to each other. The price depends on the building and what it needs."
+      ]
+    },
+    {
+      "heading": "Why Mitsubishi is starting in Southeast Asia",
+      "paragraphs": [
+        "Mitsubishi Electric Building Solutions had already tested this idea in Japan. In November 2025, it started a trial in a building with 50 apartments in Fukuoka. The team connected a robot called Kachaka Pro, made by Preferred Robotics, to the elevator to test moving packages and carts between the lobby and apartment doors.",
+        "In a May presentation for investors, Mitsubishi Electric said it wants to bring building technology developed in Japan to Southeast Asia, where it already has an elevator business. The company reported about 1.2 million elevators and escalators under maintenance contracts around the world in its 2026 fiscal year. Its goal is 1.5 million by fiscal 2031. That network could help it offer robot access to customers it already serves.",
+        "Mitsubishi Electric wants to use what it learns from working with machines to build better AI tools. Selling this service in four markets could show it which parts of the setup work across different buildings and robot brands. If more of the setup can be reused, getting robots to work with the machines already in a building could become easier.",
+        "Mitsubishi Electric is also working on getting robots and machines to work together in factories. In October, it announced a system that uses physical AI to coordinate a humanoid robot and a machine tool. The robot is meant to help with jobs like setting up the machine and moving finished parts."
+      ]
+    },
+    {
+      "heading": "What Mitsubishi plans next",
+      "paragraphs": [
+        "Mitsubishi plans to offer the system to offices, hotels, hospitals and apartment buildings. It wants to connect robots from different companies, including robots that make deliveries and robots that clean.",
+        "In Singapore, a standard explains how robots, elevators and automatic doors should talk to each other during emergencies like fires and power cuts.",
+        "Mitsubishi plans to let building staff check on the robots from the same software they use to manage the building. It aims to add that feature during its 2027 fiscal year."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Mitsubishi Electric Building Solutions announcement",
+      "url": "https://www.mebs.co.jp/press/261203.html"
+    },
+    {
+      "label": "The Edge Malaysia on the Kuala Lumpur installation",
+      "url": "https://theedgemalaysia.com/node/828466"
+    },
+    {
+      "label": "SoyaCincau on how the delivery robot uses the elevator",
+      "url": "https://soyacincau.com/2026/12/04/chin-hin-group-property-keenon-robot-elevator-obu-kl/"
+    },
+    {
+      "label": "Singapore’s standard for robots, elevators and automatic doors",
+      "url": "https://www.singaporestandardseshop.sg/Product/SSPdtDetail/4bc72ff7-951f-4a5e-b85f-edafe36a8a3d"
+    },
+    {
+      "label": "Mitsubishi Electric Building Solutions on the Fukuoka apartment trial",
+      "url": "https://www.mebs.co.jp/press/251210.html"
+    },
+    {
+      "label": "Mitsubishi Electric May investor presentation on building solutions",
+      "url": "https://www.mitsubishielectric.com/en/pr/2026/pdf/0529_co4.pdf#page=8"
+    },
+    {
+      "label": "Mitsubishi Electric 2026 Integrated Report on elevator maintenance contracts",
+      "url": "https://www.mitsubishielectric.com/investors/library/integrated-report/pdf/2026/integrated-report2026-en.pdf#page=41"
+    },
+    {
+      "label": "Mitsubishi Electric announcement of its humanoid and machine tool system",
+      "url": "https://www.mitsubishielectric.com/en/pr/2026/1021_rd/"
+    },
+    {
+      "label": "Mitsubishi Electric May 2026 corporate strategy",
+      "url": "https://www.mitsubishielectric.com/en/pr/2026/pdf/0529_co1.pdf#page=12"
+    }
+  ],
+  "publishedAt": "2026-12-04T12:27:52-05:00",
+  "publishedDate": "2026-12-04",
+  "publishedLabel": "December 4, 2026"
+},
+{
+  "taxonomy": {
+    "primaryIndustry": "cross-industry",
+    "relevantIndustries": [
+      "manufacturing",
+      "warehousing-logistics"
+    ],
+    "technologies": [
+      "machine-vision",
+      "sensors",
+      "autonomous-mobile-robots",
+      "industrial-robotics"
+    ],
+    "applications": [
+      "inspection",
+      "mapping",
+      "material-handling"
+    ]
+  },
+  "slug": "cognex-completes-500-million-realsense-acquisition",
+  "title": "Cognex closes its $500 million RealSense acquisition",
+  "summary": "Cognex gains depth cameras and software for mobile robots and robotic arms. The two businesses plan to keep their sales and support channels separate through 2027.",
+  "category": "Sensors & Perception",
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "readingTime": "5 min read",
+  "image": "/images/news/cognex-completes-500-million-realsense-acquisition.png",
+  "imageAlt": "Two glass lenses beside a sphere, a prism and a stepped block rendered in translucent layers.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "keyPoints": [
+    "Cognex closed the purchase on December 1 for approximately $500 million, subject to customary adjustments, using cash and investments it already held.",
+    "Cognex projected $80 million to $90 million in 2026 revenue for RealSense when it announced the agreement in September.",
+    "RealSense’s facial authentication business separated ahead of the deal and now operates as RealSenseID."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Cognex has completed its acquisition of RealSense, bringing a supplier of robot depth cameras into one of the largest names in industrial machine vision. The deal closed December 1 and was disclosed December 2 in a securities filing. Cognex announced the agreement in September, about fourteen months after RealSense spun out of Intel.",
+        "For a warehouse, the connection is easy to picture. One camera reads a barcode as a parcel passes a fixed point. Another helps a mobile robot see how much room it has to pass a pallet left in the aisle. Both jobs depend on reliable vision, and they give Cognex two ways to sell into the same operation."
+      ]
+    },
+    {
+      "heading": "What the depth camera adds",
+      "paragraphs": [
+        "An inspection camera can work with a known distance, controlled lighting and a part presented in a predictable position. A robot often sees the same object from several positions as it moves. For an arm reaching into a bin, the location of a visible edge matters because the gripper needs room to approach it. For a mobile robot, distance to a pallet or a shelf matters because it affects where the machine can move.",
+        "A stereo depth camera estimates that distance by comparing two views taken a short distance apart. A nearby point shifts more between the views than a distant one. The camera’s processor uses those shifts to estimate distances across the scene and produces a depth image. Software on the robot can then combine that information with other sensor inputs for tasks such as mapping a route or selecting a grasp.",
+        "The work varies enough to justify different hardware. RealSense’s D450 family uses wider spacing between its two cameras to support depth sensing at longer distances. The D555 can receive power and carry data over a single Ethernet cable, which makes it useful in networked installations. RealSense also offers the D585 Pro, designed for demanding work that includes sensing close to a robot arm, and sells modules and processors that equipment makers can build into their own machines.",
+        "A depth image has limits. A plain wall gives the cameras fewer visual features to match. Some models project an infrared pattern to give the two views more detail to compare. What a robot does in those conditions depends on the rest of its sensing and control system. The value of the camera comes from delivering measurements that the rest of the machine can use consistently in its intended setting."
+      ]
+    },
+    {
+      "heading": "What the price buys",
+      "paragraphs": [
+        "When Cognex announced the agreement in September, it projected that RealSense would generate $80 million to $90 million in 2026 revenue, more than 50% above the prior year. The roughly $500 million price amounts to about 5.9 times the $85 million midpoint of that forecast. Cognex also outlined an employee retention package separately from the purchase price, with $56.5 million in targeted cash incentives over three years and approximately $50 million in planned restricted stock units.",
+        "Cognex estimated the robotic perception market at $600 million when it announced the deal and projected that it could reach roughly $1.6 billion by 2030. That is management’s estimate for the market it sees around this purchase. Its growth will depend in part on how many projects progress from prototypes and small deployments to repeat orders for production machines.",
+        "The business changing hands is narrower than the one that left Intel in July 2025 with a $50 million Series A. The deal excluded the facial authentication operation. That business says it now operates independently as RealSenseID and inherited the intellectual property for its products."
+      ]
+    },
+    {
+      "heading": "Why the developer tools matter",
+      "paragraphs": [
+        "The companies’ chief executives put the RealSense ecosystem at an estimated 20,000 developers and said it had sold more than one million cameras over the course of the business. RealSense provides an open source software development kit and a ROS 2 integration, giving robot developers familiar ways to bring camera data into their software.",
+        "The supplier’s case study on ANYbotics shows what that integration looks like. Its ANYmal inspection robot combines readings from six RealSense modules to build an elevation map, which the robot uses to negotiate terrain such as stairs.",
+        "A camera may stay with a robot for years once a design goes into production. Changing it can mean revising mounts, power and data connections, calibration, or the code that handles missing measurements. Engineers then have to test the revised machine under the conditions its customers actually encounter. That work makes the camera, software and support relationship commercially important alongside the sensor itself.",
+        "Robot makers also have alternatives. Orbbec sells its Gemini stereo cameras with its own development kit, Stereolabs pairs its ZED X cameras with software that can also estimate where the camera is moving, and Luxonis uses a processor inside its OAK cameras to compute depth. The overlap gives camera suppliers a reason to compete on how much work they can take off the robot developer’s plate, from processing depth on the device to maintaining the software that delivers it.",
+        "Cognex reports more than 30,000 customers and locations in over 30 countries. In time, that network could put RealSense in front of factory and logistics customers that already buy inspection tools from Cognex. Selling components also gives Cognex a way to participate across mobile robots, arms and humanoids while those platforms develop at different speeds."
+      ]
+    },
+    {
+      "heading": "What changes for customers in 2027",
+      "paragraphs": [
+        "In a joint letter, Cognex CEO Matt Moschner and RealSense CEO Nadav Orbach said the two businesses would operate separately through 2027. They said customers would continue using their existing teams, channels, products and support while the companies align internal systems and policies.",
+        "The agreement gives Cognex a product line and a developer community it would have taken time to build. The first test is whether RealSense keeps winning places in new robot designs while its existing customers move from development to larger production orders. Cognex’s reporting on RealSense’s contribution, and any products or sales programs the companies develop together, will show how much the combination adds."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cognex SEC filing confirming the December 1 close",
+      "url": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000092/cgnx-20261201.htm"
+    },
+    {
+      "label": "Cognex closing announcement",
+      "url": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000092/a12126-8kxexhibit991.htm"
+    },
+    {
+      "label": "Cognex September acquisition announcement",
+      "url": "https://investor.cognex.com/news/news-details/2026/Cognex-to-Acquire-RealSense-Expanding-Machine-Vision-Leadership-into-High-Growth-Robotic-Perception-Market/default.aspx"
+    },
+    {
+      "label": "Cognex and RealSense joint customer letter",
+      "url": "https://www.realsenseai.com/news-insights/news/a-letter-from-the-ceos-of-cognex-and-realsense/"
+    },
+    {
+      "label": "RealSense stereo depth camera portfolio",
+      "url": "https://www.realsenseai.com/products/?product_filter=stereo-depth-cameras"
+    },
+    {
+      "label": "RealSense D585 Pro and developer software announcement",
+      "url": "https://www.realsenseai.com/press-release/at-automate-2026-realsense-unveils-the-d585-pro-and-perception-studio/"
+    },
+    {
+      "label": "RealSense technical paper on stereo depth and infrared projection",
+      "url": "https://dev.realsenseai.com/download/41976/"
+    },
+    {
+      "label": "RealSense case study on depth sensing in the ANYmal inspection robot",
+      "url": "https://www.realsenseai.com/case-studies/realsense-helps-autonomous-mobile-robots-map-facilities-avoid-obstacles-climb-stairs-and-navigate-to-dynamic-docking-stations/"
+    },
+    {
+      "label": "RealSense software development kit",
+      "url": "https://github.com/realsenseai/librealsense"
+    },
+    {
+      "label": "RealSense ROS 2 camera integration",
+      "url": "https://github.com/realsenseai/realsense-ros"
+    },
+    {
+      "label": "RealSenseID announcement of its independent launch",
+      "url": "https://www.businesswire.com/news/home/20261202332727/en/RealSenseID-Launches-as-Independent-Company-With-up-to-%2419-Million-in-Funding"
+    },
+    {
+      "label": "RealSense announcement of its Intel spinout and Series A",
+      "url": "https://www.realsenseai.com/news-insights/news/realsense-completes-spin-out-from-intel-raises-50-million-to-accelerate-ai-powered-vision-for-robotics-and-biometrics/"
+    },
+    {
+      "label": "Reuters reporting on the Intel spinout",
+      "url": "https://www.investing.com/news/stock-market-news/realsense-spins-out-from-intel-secures-50-million-to-drive-ai-vision-in-robotics-4131607"
+    },
+    {
+      "label": "RobotsBeat reporting on the close and operating plans",
+      "url": "https://robotsbeat.com/cognex-realsense-500m-acquisition-robot-vision-completed/"
+    },
+    {
+      "label": "Orbbec Gemini 335 stereo camera and development kit",
+      "url": "https://www.orbbec.com/products/stereo-vision-camera/gemini-335/"
+    },
+    {
+      "label": "Stereolabs ZED X stereo camera and software",
+      "url": "https://www.stereolabs.com/store/products/zed-x-stereo-camera"
+    },
+    {
+      "label": "Luxonis DepthAI documentation on stereo perception",
+      "url": "https://docs.luxonis.com/hardware/platform/features/depth"
+    }
+  ],
+  "publishedAt": "2026-12-04T10:12:12-05:00",
+  "publishedDate": "2026-12-04",
+  "publishedLabel": "December 4, 2026"
+},
+{
+  "taxonomy": {
     "primaryIndustry": "cross-industry",
     "relevantIndustries": [],
     "technologies": [

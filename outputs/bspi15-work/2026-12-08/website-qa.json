@@ -1,0 +1,40 @@
+[
+  {
+    "viewport": {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000
+    },
+    "date": "2026-12-08",
+    "levelsVerified": true,
+    "weightsVerified": 15,
+    "holdingsVerified": true,
+    "targetAllocationUnchanged": true,
+    "horizontalOverflow": false,
+    "pageErrors": [],
+    "tradingObservations": 49,
+    "actualCloseHover": {
+      "datesVerified": 49
+    },
+    "seriesToggle": "passed"
+  },
+  {
+    "viewport": {
+      "name": "mobile",
+      "width": 390,
+      "height": 844
+    },
+    "date": "2026-12-08",
+    "levelsVerified": true,
+    "weightsVerified": 15,
+    "holdingsVerified": true,
+    "targetAllocationUnchanged": true,
+    "horizontalOverflow": false,
+    "pageErrors": [],
+    "tradingObservations": 49,
+    "actualCloseHover": {
+      "datesVerified": 49
+    },
+    "seriesToggle": "passed"
+  }
+]

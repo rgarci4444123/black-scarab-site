@@ -1314,7 +1314,7 @@
         }
       },
       "publishedAt": "2026-11-13T18:29:33.182Z",
-      "modifiedAt": null,
+      "modifiedAt": "2026-12-05T15:36:22.748Z",
       "relatedLinks": [
         {
           "label": "Autonomous Mobile Robot",
@@ -1332,7 +1332,8 @@
           "label": "Automation",
           "targetId": "BSG-022"
         }
-      ]
+      ],
+      "youtube_video_id": "VdGCg3SFUv8"
     },
     "BSG-014": {
       "status": "published",
@@ -1922,7 +1923,7 @@
         }
       },
       "publishedAt": "2026-11-13T18:29:33.182Z",
-      "modifiedAt": null,
+      "modifiedAt": "2026-12-05T15:36:22.748Z",
       "relatedLinks": [
         {
           "label": "Autonomy",
@@ -1940,7 +1941,8 @@
           "label": "Assembly Automation",
           "targetId": "BSG-021"
         }
-      ]
+      ],
+      "youtube_video_id": "LIqhSYfMO18"
     },
     "BSG-023": {
       "status": "published",
@@ -11479,7 +11481,7 @@
         }
       },
       "publishedAt": "2026-11-13T18:29:33.182Z",
-      "modifiedAt": null,
+      "modifiedAt": "2026-12-05T15:36:22.748Z",
       "relatedLinks": [
         {
           "label": "End Effector",
@@ -11505,7 +11507,8 @@
           "label": "Grasp Planning",
           "targetId": null
         }
-      ]
+      ],
+      "youtube_video_id": "56DII4MOThg"
     },
     "BSG-163": {
       "status": "published",
@@ -13312,7 +13315,7 @@
         }
       },
       "publishedAt": "2026-11-13T18:29:33.182Z",
-      "modifiedAt": null,
+      "modifiedAt": "2026-12-05T15:36:22.748Z",
       "relatedLinks": [
         {
           "label": "Inference",
@@ -13338,7 +13341,8 @@
           "label": "Runtime",
           "targetId": "BSG-345"
         }
-      ]
+      ],
+      "youtube_video_id": "jr69DHhwEpQ"
     },
     "BSG-189": {
       "status": "published",
@@ -19223,7 +19227,7 @@
         }
       },
       "publishedAt": "2026-11-13T18:29:33.182Z",
-      "modifiedAt": null,
+      "modifiedAt": "2026-12-05T15:36:22.748Z",
       "relatedLinks": [
         {
           "label": "Kalman Filter",
@@ -19249,7 +19253,8 @@
           "label": "SLAM",
           "targetId": "BSG-373"
         }
-      ]
+      ],
+      "youtube_video_id": "0spQqSn5ZP0"
     },
     "BSG-272": {
       "status": "published",

@@ -1,12 +1,11 @@
 "use client";
 
+import { track } from "@vercel/analytics/react";
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { availabilityOptions, specialties, type TalentProfile } from "./talent-data";
 import styles from "./talent.module.css";
-
-const exampleLabel = " · Fictional example";
 
 function Portrait({ profile }: { profile: TalentProfile }) {
   return (
@@ -43,7 +42,10 @@ function ProfileCard({ profile, onOpen }: { profile: TalentProfile; onOpen: () =
         </div>
       </div>
       <div className={styles.cardMeta}>
-        <p className={styles.location}>{profile.location} · {profile.workMode}{profile.sample && exampleLabel}</p>
+        <p className={styles.location}>
+          {profile.location} · {profile.workMode}
+          {profile.sample && <> · <strong className={styles.exampleLabel}>Fictional example</strong></>}
+        </p>
         <Availability value={profile.availability} />
       </div>
       <p className={styles.summary}>{profile.summary}</p>
@@ -78,6 +80,14 @@ export default function TalentDirectory({ profiles }: { profiles: TalentProfile[
     return keywords.every((word) => searchable.includes(word));
   });
   const hasFilters = Boolean(query || specialty || availability);
+
+  function openProfile(profile: TalentProfile) {
+    setActiveProfile(profile);
+    track("Talent Profile Click", {
+      profile_id: profile.id,
+      profile_name: profile.name,
+    });
+  }
 
   function clearFilters() {
     setQuery("");
@@ -116,7 +126,7 @@ export default function TalentDirectory({ profiles }: { profiles: TalentProfile[
       {filtered.length > 0 ? (
         <div className={styles.grid}>
           {filtered.map((profile) => (
-            <ProfileCard key={profile.id} profile={profile} onOpen={() => setActiveProfile(profile)} />
+            <ProfileCard key={profile.id} profile={profile} onOpen={() => openProfile(profile)} />
           ))}
         </div>
       ) : (
@@ -133,7 +143,10 @@ export default function TalentDirectory({ profiles }: { profiles: TalentProfile[
                 <p className={styles.role}>{activeProfile.headline}</p>
               </div>
             </div>
-            <p className={styles.location}>{activeProfile.location} · {activeProfile.workMode}{activeProfile.sample && exampleLabel}</p>
+            <p className={styles.location}>
+              {activeProfile.location} · {activeProfile.workMode}
+              {activeProfile.sample && <> · <strong className={styles.exampleLabel}>Fictional example</strong></>}
+            </p>
             <Availability value={activeProfile.availability} />
             <p className={styles.profileSummary}>{activeProfile.summary}</p>
             <p className={styles.location}>{[activeProfile.specialty, activeProfile.secondarySpecialty].filter(Boolean).join(" · ")}</p>

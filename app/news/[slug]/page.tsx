@@ -7,6 +7,7 @@ import AuthorLinkedIn from "@/components/author-linkedin";
 import EmailSignupCard from "@/components/email-signup-card";
 import SiteHeader from "@/components/site-header";
 import SiteFooter from "@/components/site-footer";
+import ModelHardwareStandardRelatedLink from "@/components/model-hardware-standard/related-link";
 import { PeerFinancials, MarketRevenue } from "@/components/agility-news-visuals";
 import {
   getNewsUpdateBySlug,
@@ -245,6 +246,8 @@ export default async function NewsArticlePage({ params }: Props) {
                   </Fragment>
                 ))}
               </div>
+
+              {update.slug === "claude-enters-factory-manufacturing" ? <ModelHardwareStandardRelatedLink /> : null}
 
               <section className="mt-12 border-y border-[#e8e3da] py-8">
                 <h2 className="text-xl font-semibold tracking-[-0.02em]">Sources and further reading</h2>

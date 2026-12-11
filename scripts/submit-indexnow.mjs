@@ -39,9 +39,10 @@ const roboticWeldingSource = await readFile(new URL("../lib/robotic-welding.ts",
 const roboticPalletizersSource = await readFile(new URL("../lib/robotic-palletizers.ts", import.meta.url), "utf8");
 const encordSource = await readFile(new URL("../lib/encord.ts", import.meta.url), "utf8");
 const robotGuideArticle = JSON.parse(await readFile(new URL("../data/nvidia-robot-guide/article.json", import.meta.url), "utf8"));
+const mhsSource = await readFile(new URL("../lib/model-hardware-standard.ts", import.meta.url), "utf8");
 const insightSlugs = new Set(
   Array.from(
-    `${roboticWeldingSource}\n${encordSource}\n${fccSource}\n${roboticPalletizersSource}\n${micro1Source}\n${grittSource}\n${vibeSource}\n${robotPoliciesSource}`.matchAll(/"?slug"?:\s*"([^"]+)"/g),
+    `${mhsSource}\n${roboticWeldingSource}\n${encordSource}\n${fccSource}\n${roboticPalletizersSource}\n${micro1Source}\n${grittSource}\n${vibeSource}\n${robotPoliciesSource}`.matchAll(/"?slug"?:\s*"([^"]+)"/g),
     (match) => match[1],
   ).concat(Array.from(
     `${insightsSource}\n${palladyneSource}\n${foxgloveSource}\n${plusOneSource}\n${antiochSource}\n${physicalAiFundsSource}\n${mexicoSource}\n${manufacturingSeriesSource}\n${manufacturingPlantSource}\n${manufacturingMachinesSource}\n${productManufacturingSource}\n${factoryBuildersSource}\n${manufacturingPlantDesignSource}\n${industrialAutomationSource}\n${physicalAiManufacturingSource}\n${manufacturingPlantBuildSource}\n${robotActuatorsSource}\n${whatIsPhysicalAiSource}\n${digitalTwinsSource}\n${roboticsDataCollectionSource}`.matchAll(

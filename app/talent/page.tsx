@@ -6,7 +6,6 @@ import SiteFooter from "@/components/site-footer";
 import { SitePage, SiteSurface } from "@/components/site-frame";
 import SiteHeader from "@/components/site-header";
 import TalentDirectory from "./talent-directory";
-import { sampleProfiles } from "./talent-data";
 import { approvedTalent } from "@/lib/directory-pilot/listings";
 import styles from "./talent.module.css";
 
@@ -39,8 +38,8 @@ export default function TalentPage() {
             <a href="#freelancers" aria-current="location">Talent Network</a>
             <Link href="/career-paths">Career Paths</Link>
           </nav>
-          <TalentDirectory profiles={[...approvedTalent, ...sampleProfiles]} />
-          <ListingOwnerContact listing="Talent profile" />
+          <TalentDirectory profiles={approvedTalent} />
+          <ListingOwnerContact />
         </div>
         <SiteFooter />
       </SiteSurface>

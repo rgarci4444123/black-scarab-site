@@ -30,6 +30,7 @@ import { roboticsDataCollectionDeepDive } from "@/lib/robotics-data-collection";
 import { micro1DeepDive } from "@/lib/micro1";
 import { grittAiDeepDive } from "@/lib/gritt-ai";
 import { vibeManufacturingDeepDive } from "@/lib/vibe-manufacturing";
+import { modelHardwareStandardDeepDive } from "@/lib/model-hardware-standard";
 
 export type CaseStudySection = {
   robotBody?: boolean;
@@ -16791,6 +16792,7 @@ const flockSafetyDeepDive = (): CaseStudyArticle => ({
 });
 
 export const caseStudies: CaseStudyArticle[] = [
+  modelHardwareStandardDeepDive,
   physicalAiWorkforceDeepDive(),
   roboticWeldingDeepDive(),
   nvidiaRobotGuideDeepDive(),

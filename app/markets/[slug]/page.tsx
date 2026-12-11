@@ -5,8 +5,9 @@ import { getMarketCommentary, marketCommentaries } from "@/lib/market-commentari
 import { authorLinkedInUrl } from "@/lib/site-author";
 import styles from "../commentary.module.css";
 import { MarketArticle } from "../market-article";
+import issueEightVisuals from "../commentary-2026-12-09.module.css";
 import issueSevenVisuals from "../commentary-2026-12-02.module.css";
-import issueSevenArticle from "../market-article.module.css";
+import articleStyles from "../market-article.module.css";
 import issueThreeVisuals from "../commentary-2026-11-04.module.css";
 import issueFourVisuals from "../commentary-2026-11-11.module.css";
 import issueFiveVisuals from "../commentary-2026-11-18.module.css";
@@ -28,7 +29,8 @@ export default async function CommentaryPage({ params }: Props) {
   const edition = getMarketCommentary((await params).slug);
   if (!edition) notFound();
   const schema = { "@context": "https://schema.org", "@type": "Article", headline: edition.title, description: edition.summary, datePublished: edition.publishedTime ?? edition.publishedAt, dateModified: edition.publishedTime ?? edition.publishedAt, image: `https://www.blackscarab.ai${edition.socialImage ?? edition.image}`, mainEntityOfPage: `https://www.blackscarab.ai/markets/${edition.slug}`, author: { "@type": "Person", name: "Rodolfo Garcia Calderoni", honorificSuffix: "CFA", url: "https://www.blackscarab.ai/about", sameAs: [authorLinkedInUrl] }, publisher: { "@type": "Organization", name: "Black Scarab", url: "https://www.blackscarab.ai", logo: { "@type": "ImageObject", url: "https://www.blackscarab.ai/icon.png" } } };
-  const issueStyle = edition.slug === "physical-ai-stocks-industrial-ai-commercialization" ? `${issueSevenArticle.edition} ${issueSevenVisuals.scope}`
+  const issueStyle = edition.slug === "physical-ai-economics-of-deployment" ? `${articleStyles.edition} ${issueEightVisuals.scope}`
+    : edition.slug === "physical-ai-stocks-industrial-ai-commercialization" ? `${articleStyles.edition} ${issueSevenVisuals.scope}`
     : edition.slug === "ai-boom-industrial-bottlenecks" ? issueFiveVisuals.scope
     : edition.slug === "us-factories-expand-china-slows" ? issueThreeVisuals.scope
     : edition.slug === "ai-selloff-factory-stocks-earnings" ? issueFourVisuals.scope : "";

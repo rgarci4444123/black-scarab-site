@@ -240,6 +240,66 @@
       "privacyStatus": "public",
       "embeddable": true,
       "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/tops"
+    },
+    "0spQqSn5ZP0": {
+      "youtube_video_id": "0spQqSn5ZP0",
+      "channel_id": "UCYoG0I-DRTh7L643YZeVRyQ",
+      "title": "Particle Filters: How a Robot Finds Its Location",
+      "description": "https://www.blackscarab.ai/resources/physical-ai-glossary/particle-filter\n\nA particle filter is a mathematical algorithm that estimates the state of a system by maintaining many possible explanations of where or how the system is operating.\n\nChapters\n00:00 Several possible locations at once\n00:24 Predict how possibilities move\n00:48 Weight the explanations by evidence\n01:12 Resample the likely states\n01:39 Why use a distribution of samples?\n02:06 Use the map and measurements together\n\nSources\nNav2 — AMCL Documentation\nhttps://docs.nav2.org/rolling/configuration_and_development/configuration_guide/others/configuring_amcl/",
+      "thumbnail_url": "https://i.ytimg.com/vi/0spQqSn5ZP0/maxresdefault.jpg",
+      "upload_date": "2026-12-03T07:00:32-08:00",
+      "duration_seconds": 155,
+      "privacyStatus": "public",
+      "embeddable": true,
+      "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/particle-filter"
+    },
+    "jr69DHhwEpQ": {
+      "youtube_video_id": "jr69DHhwEpQ",
+      "channel_id": "UCYoG0I-DRTh7L643YZeVRyQ",
+      "title": "Inference Engines: How a Trained AI Model Runs on a Robot",
+      "description": "https://www.blackscarab.ai/resources/physical-ai-glossary/inference-engine\n\nAn inference engine is software that executes a trained artificial intelligence model to produce outputs from input data.\n\nChapters\n00:00 Running the model on the robot\n00:22 Follow one image through execution\n00:48 Reduce unnecessary execution work\n01:16 Connect software to hardware support\n01:43 Measure the deployed result\n02:09 Model and execution work together\n\nSources\nNVIDIA — TensorRT Documentation\nhttps://docs.nvidia.com/deeplearning/tensorrt/latest/\nONNX Runtime — Execution Providers\nhttps://onnxruntime.ai/docs/execution-providers/",
+      "thumbnail_url": "https://i.ytimg.com/vi/jr69DHhwEpQ/maxresdefault.jpg",
+      "upload_date": "2026-12-03T12:00:36-08:00",
+      "duration_seconds": 156,
+      "privacyStatus": "public",
+      "embeddable": true,
+      "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/inference-engine"
+    },
+    "56DII4MOThg": {
+      "youtube_video_id": "56DII4MOThg",
+      "channel_id": "UCYoG0I-DRTh7L643YZeVRyQ",
+      "title": "Robot Grippers: Why the Right Contact Matters",
+      "description": "https://www.blackscarab.ai/resources/physical-ai-glossary/gripper\n\nA gripper is a robotic end effector designed to hold, move, or manipulate objects.\n\nChapters\n00:00 Making physical contact useful\n00:22 Approach, capture, transfer, release\n00:47 Four ways to hold an object\n01:16 The surface changes the choice\n01:40 Holding during movement\n02:02 Select around the object and the task\n\nSources\nOnRobot — Industrial Robot Grippers and End-of-Arm Tools\nhttps://onrobot.com/en/products",
+      "thumbnail_url": "https://i.ytimg.com/vi/56DII4MOThg/maxresdefault.jpg",
+      "upload_date": "2026-12-04T07:00:03-08:00",
+      "duration_seconds": 146,
+      "privacyStatus": "public",
+      "embeddable": true,
+      "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/gripper"
+    },
+    "VdGCg3SFUv8": {
+      "youtube_video_id": "VdGCg3SFUv8",
+      "channel_id": "UCYoG0I-DRTh7L643YZeVRyQ",
+      "title": "AGVs Explained: How Guided Vehicles Move Materials",
+      "description": "https://www.blackscarab.ai/resources/physical-ai-glossary/agv\n\nAn automated guided vehicle, or AGV, is a mobile machine designed to transport materials along predefined routes with limited direct human control.\n\nChapters\n00:00 Following a material delivery route\n00:22 From delivery task to guided movement\n00:47 Responding to a blocked route\n01:11 How route flexibility differs\n01:38 Stable routes can be useful\n02:00 Design the complete transport operation\n\nSources\nKUKA — AGV vs. AMR\nhttps://www.kuka.com/en-us/knowledge/agv-vs-amr",
+      "thumbnail_url": "https://i.ytimg.com/vi/VdGCg3SFUv8/maxresdefault.jpg",
+      "upload_date": "2026-12-04T12:00:00-08:00",
+      "duration_seconds": 148,
+      "privacyStatus": "public",
+      "embeddable": true,
+      "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/agv"
+    },
+    "LIqhSYfMO18": {
+      "youtube_video_id": "LIqhSYfMO18",
+      "channel_id": "UCYoG0I-DRTh7L643YZeVRyQ",
+      "title": "Automation Explained: Sensors, Logic and Physical Action",
+      "description": "https://www.blackscarab.ai/resources/physical-ai-glossary/automation\n\nAutomation is the use of machines, software, or control systems to perform tasks with reduced direct human intervention.\n\nChapters\n00:00 Making a task repeat automatically\n00:24 Information, control, and action\n00:49 Different ways to organize production\n01:18 Automation and autonomous decisions\n01:45 People support the operating system\n02:13 Start with the work being performed\n\nSources\nIBM — Intelligent Automation\nhttps://www.ibm.com/think/topics/intelligent-automation",
+      "thumbnail_url": "https://i.ytimg.com/vi/LIqhSYfMO18/maxresdefault.jpg",
+      "upload_date": "2026-12-05T07:00:00-08:00",
+      "duration_seconds": 159,
+      "privacyStatus": "public",
+      "embeddable": true,
+      "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/automation"
     }
   }
 }
