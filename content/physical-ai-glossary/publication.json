@@ -860,7 +860,7 @@
         }
       },
       "publishedAt": "2026-11-13T18:29:33.182Z",
-      "modifiedAt": null,
+      "modifiedAt": "2026-12-15T19:53:22.848Z",
       "relatedLinks": [
         {
           "label": "Condition Monitoring",
@@ -878,7 +878,8 @@
           "label": "Sensor Fusion",
           "targetId": "BSG-360"
         }
-      ]
+      ],
+      "youtube_video_id": "na6rwvrnwQU"
     },
     "BSG-007": {
       "status": "published",
@@ -1991,7 +1992,7 @@
         }
       },
       "publishedAt": "2026-11-13T18:29:33.182Z",
-      "modifiedAt": null,
+      "modifiedAt": "2026-12-15T19:53:22.848Z",
       "relatedLinks": [
         {
           "label": "Autonomy",
@@ -2009,7 +2010,8 @@
           "label": "Planning",
           "targetId": "BSG-286"
         }
-      ]
+      ],
+      "youtube_video_id": "EaMhkTRtAtY"
     },
     "BSG-024": {
       "status": "published",
@@ -2720,7 +2722,7 @@
         }
       },
       "publishedAt": "2026-11-13T18:29:33.182Z",
-      "modifiedAt": null,
+      "modifiedAt": "2026-12-15T19:53:22.848Z",
       "relatedLinks": [
         {
           "label": "Computer Vision",
@@ -2738,7 +2740,8 @@
           "label": "Sensor Fusion",
           "targetId": "BSG-360"
         }
-      ]
+      ],
+      "youtube_video_id": "mt_rR8D4zNY"
     },
     "BSG-035": {
       "status": "published",
@@ -4720,7 +4723,7 @@
         }
       },
       "publishedAt": "2026-11-13T18:29:33.182Z",
-      "modifiedAt": null,
+      "modifiedAt": "2026-12-15T19:53:22.848Z",
       "relatedLinks": [
         {
           "label": "Camera",
@@ -4742,7 +4745,8 @@
           "label": "Sensor Fusion",
           "targetId": "BSG-360"
         }
-      ]
+      ],
+      "youtube_video_id": "eA72GeiEIFM"
     },
     "BSG-065": {
       "status": "published",
@@ -6147,7 +6151,7 @@
         }
       },
       "publishedAt": "2026-11-13T18:29:33.182Z",
-      "modifiedAt": null,
+      "modifiedAt": "2026-12-15T19:53:22.848Z",
       "relatedLinks": [
         {
           "label": "Palletizing",
@@ -6169,7 +6173,8 @@
           "label": "Grasp Planning",
           "targetId": null
         }
-      ]
+      ],
+      "youtube_video_id": "Na5O57GQIE8"
     },
     "BSG-086": {
       "status": "published",
@@ -7760,7 +7765,7 @@
         }
       },
       "publishedAt": "2026-11-13T18:29:33.182Z",
-      "modifiedAt": null,
+      "modifiedAt": "2026-12-15T19:53:22.848Z",
       "relatedLinks": [
         {
           "label": "Edge Computing",
@@ -7782,7 +7787,8 @@
           "label": "Robotics Perception",
           "targetId": "BSG-276"
         }
-      ]
+      ],
+      "youtube_video_id": "iCZN9IHHKw0"
     },
     "BSG-109": {
       "status": "published",
@@ -9733,7 +9739,7 @@
         }
       },
       "publishedAt": "2026-11-13T18:29:33.182Z",
-      "modifiedAt": null,
+      "modifiedAt": "2026-12-15T19:53:22.848Z",
       "relatedLinks": [
         {
           "label": "Camera",
@@ -9755,7 +9761,8 @@
           "label": "Computer Vision",
           "targetId": "BSG-064"
         }
-      ]
+      ],
+      "youtube_video_id": "3el7YE6wU7w"
     },
     "BSG-138": {
       "status": "published",
@@ -10855,7 +10862,7 @@
         }
       },
       "publishedAt": "2026-11-13T18:29:33.182Z",
-      "modifiedAt": null,
+      "modifiedAt": "2026-12-15T19:53:22.848Z",
       "relatedLinks": [
         {
           "label": "Gear Ratio",
@@ -10877,7 +10884,8 @@
           "label": "Direct Drive",
           "targetId": "BSG-095"
         }
-      ]
+      ],
+      "youtube_video_id": "Ngpp8p6f-n0"
     },
     "BSG-154": {
       "status": "published",
@@ -13085,7 +13093,7 @@
         }
       },
       "publishedAt": "2026-11-13T18:29:33.182Z",
-      "modifiedAt": null,
+      "modifiedAt": "2026-12-15T19:53:22.848Z",
       "relatedLinks": [
         {
           "label": "Absolute Encoder",
@@ -13107,7 +13115,8 @@
           "label": "Position Control",
           "targetId": "BSG-292"
         }
-      ]
+      ],
+      "youtube_video_id": "YgdeHX4f1bM"
     },
     "BSG-186": {
       "status": "published",
@@ -18068,7 +18077,7 @@
         }
       },
       "publishedAt": "2026-11-13T18:29:33.182Z",
-      "modifiedAt": null,
+      "modifiedAt": "2026-12-15T19:53:22.848Z",
       "relatedLinks": [
         {
           "label": "Image Classification",
@@ -18094,7 +18103,8 @@
           "label": "Grasp Planning",
           "targetId": null
         }
-      ]
+      ],
+      "youtube_video_id": "isjUhE5__sA"
     },
     "BSG-256": {
       "status": "published",
@@ -23728,7 +23738,7 @@
         }
       },
       "publishedAt": "2026-11-13T18:29:33.182Z",
-      "modifiedAt": null,
+      "modifiedAt": "2026-12-15T19:53:22.848Z",
       "relatedLinks": [
         {
           "label": "Robot",
@@ -23754,7 +23764,8 @@
           "label": "Autonomous System",
           "targetId": "BSG-023"
         }
-      ]
+      ],
+      "youtube_video_id": "3n9q-irAIHc"
     },
     "BSG-330": {
       "status": "published",
@@ -30909,7 +30920,7 @@
         }
       },
       "publishedAt": "2026-11-13T18:29:33.182Z",
-      "modifiedAt": null,
+      "modifiedAt": "2026-12-15T19:53:22.848Z",
       "relatedLinks": [
         {
           "label": "Memory Hierarchy",
@@ -30939,7 +30950,8 @@
           "label": "System-on-Chip",
           "targetId": "BSG-374"
         }
-      ]
+      ],
+      "youtube_video_id": "3ZRvwmQ_XtU"
     },
     "BSG-426": {
       "status": "published",
@@ -31430,7 +31442,7 @@
         }
       },
       "publishedAt": "2026-11-13T18:29:33.182Z",
-      "modifiedAt": null,
+      "modifiedAt": "2026-12-15T19:53:22.848Z",
       "relatedLinks": [
         {
           "label": "Vision-Language Model",
@@ -31456,7 +31468,8 @@
           "label": "Imitation Learning",
           "targetId": "BSG-182"
         }
-      ]
+      ],
+      "youtube_video_id": "lhekw2zMv48"
     },
     "BSG-433": {
       "status": "published",
