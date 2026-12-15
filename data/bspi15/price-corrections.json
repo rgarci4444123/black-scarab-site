@@ -28,6 +28,34 @@
         "record": "User approved the recommended Keyence November 18 verified price exception, 5-for-1 split handling, pending-date catch-up and recurring automation in this chat.",
         "quote": "correct lets update that and set it up so that it becomes smooth automation moving forward"
       }
+    },
+    {
+      "id": "nxpi-2026-12-08-unadjusted-close",
+      "ticker": "NXPI",
+      "date": "2026-12-08",
+      "sourceSymbol": "NXPI",
+      "sourceName": "NXP Semiconductors NV",
+      "mic": "XNAS",
+      "currency": "USD",
+      "sourceApi": "v2",
+      "providerClose": 254.0661,
+      "providerAdjustedClose": 253.0521,
+      "providerSplitFactor": 1,
+      "correctedClose": 255.08,
+      "sourceUrl": "https://nxpsemiconductors.gcs-web.com/stocks-and-Bonds/stock-quote/",
+      "secondarySourceUrl": "https://finance.yahoo.com/quote/NXPI/history/",
+      "receipt": "data/bspi15/raw/marketstack/2026-12-15T18-43-16-227Z/constituents-v2.json",
+      "receiptSha256": "61a075517785c350dacdf78223ecb58430445e2612c06cddc0a5b31f3b9b2b15",
+      "originalReceipt": "data/bspi15/raw/marketstack/2026-12-09T12-28-15-165Z/constituents-v2.json",
+      "originalReceiptSha256": "9601f30d4c43f6c301261595966fc0bcca961ded851654350f84e17d17f0dfab",
+      "reason": "The initial Marketstack raw field contained a dividend-adjusted value. The revised Marketstack close agrees with the issuer price lookup and the independently reported closing price.",
+      "approvedAt": "2026-12-15T19:00:29.065375+00:00",
+      "authorization": {
+        "date": "2026-12-15",
+        "by": "Rodolfo Garcia Calderoni",
+        "record": "Approved one-time restatement of the published NXPI close and catch-up through December 14.",
+        "quote": "yes go ahead and correct the december 8 NXP close to $255.08, keep the original receipts, and catch up through december 14. push it once all the checks pass"
+      }
     }
   ]
 }

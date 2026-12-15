@@ -1,0 +1,312 @@
+{
+  "status": "verified-for-publication",
+  "methodology": "1.0",
+  "historyCorrection": {
+    "date": "2026-12-08",
+    "ticker": "NXPI",
+    "currency": "USD",
+    "previousClose": 254.0661,
+    "verifiedClose": 255.08,
+    "retainedOriginalReceipt": "data/bspi15/raw/marketstack/2026-12-09T12-28-15-165Z/constituents-v2.json",
+    "issuerPriceSource": "https://nxpsemiconductors.gcs-web.com/stocks-and-Bonds/stock-quote/",
+    "crossCheck": "https://finance.yahoo.com/quote/NXPI/history/"
+  },
+  "cashDividends": [
+    {
+      "id": "NXPI-2026-12-09-cash-dividend",
+      "ticker": "NXPI",
+      "date": "2026-12-09",
+      "sourceSymbol": "NXPI",
+      "expectedMic": "XNAS",
+      "currency": "USD",
+      "sourceApi": "v2",
+      "dividend": 1.014,
+      "splitFactor": 1,
+      "kind": "cash-dividend",
+      "treatment": "exclude-cash-dividend",
+      "methodologyVersion": "1.0",
+      "sourceUrl": "https://investors.nxp.com/news-releases/news-release-details/nxp-semiconductors-announces-quarterly-dividend-25",
+      "reviewedAt": "2026-12-15T18:58:34.910347+00:00",
+      "evidence": "Issuer confirms 1.014 USD per ordinary share, December 9 record date, January 7 payment. Nasdaq normal ex-date rule and observed December 9 flag agree."
+    },
+    {
+      "id": "300124-2026-12-09-cash-dividend",
+      "ticker": "300124",
+      "date": "2026-12-09",
+      "sourceSymbol": "300124.SZ",
+      "expectedMic": "XSHE",
+      "currency": "CNY",
+      "sourceApi": "v2",
+      "dividend": 0.26,
+      "splitFactor": 1,
+      "kind": "cash-dividend",
+      "treatment": "exclude-cash-dividend",
+      "methodologyVersion": "1.0",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225699251.PDF",
+      "reviewedAt": "2026-12-15T18:58:34.910505+00:00",
+      "evidence": "Issuer filing confirms CNY 2.60 per ten shares, December 8 record date and December 9 ex-date."
+    }
+  ],
+  "original": {
+    "date": "2026-12-08",
+    "level": 874.6362804569395,
+    "dailyReturn": 0.013554577279704327,
+    "sinceLaunch": -0.12536371954306047
+  },
+  "corrected": {
+    "date": "2026-12-08",
+    "level": 874.9188730959852,
+    "dailyReturn": 0.01388205404828824,
+    "sinceLaunch": -0.12508112690401485
+  },
+  "catchUp": [
+    {
+      "date": "2026-12-09",
+      "level": 879.5409057040583,
+      "dailyReturn": 0.005282812784364266,
+      "sinceLaunch": -0.1204590942959417
+    },
+    {
+      "date": "2026-12-10",
+      "level": 861.6998029422863,
+      "dailyReturn": -0.020284562828252417,
+      "sinceLaunch": -0.13830019705771368
+    },
+    {
+      "date": "2026-12-11",
+      "level": 856.5890933398762,
+      "dailyReturn": -0.005930962946677609,
+      "sinceLaunch": -0.1434109066601238
+    },
+    {
+      "date": "2026-12-14",
+      "level": 856.0718911610384,
+      "dailyReturn": -0.0006037926268955829,
+      "sinceLaunch": -0.14392810883896168
+    }
+  ],
+  "earlierObservationsVerifiedUnchanged": 48,
+  "priceCorrection": {
+    "id": "nxpi-2026-12-08-unadjusted-close",
+    "ticker": "NXPI",
+    "date": "2026-12-08",
+    "sourceSymbol": "NXPI",
+    "sourceName": "NXP Semiconductors NV",
+    "mic": "XNAS",
+    "currency": "USD",
+    "sourceApi": "v2",
+    "providerClose": 254.0661,
+    "providerAdjustedClose": 253.0521,
+    "providerSplitFactor": 1,
+    "correctedClose": 255.08,
+    "sourceUrl": "https://nxpsemiconductors.gcs-web.com/stocks-and-Bonds/stock-quote/",
+    "secondarySourceUrl": "https://finance.yahoo.com/quote/NXPI/history/",
+    "receipt": "data/bspi15/raw/marketstack/2026-12-15T18-43-16-227Z/constituents-v2.json",
+    "receiptSha256": "61a075517785c350dacdf78223ecb58430445e2612c06cddc0a5b31f3b9b2b15",
+    "originalReceipt": "data/bspi15/raw/marketstack/2026-12-09T12-28-15-165Z/constituents-v2.json",
+    "originalReceiptSha256": "9601f30d4c43f6c301261595966fc0bcca961ded851654350f84e17d17f0dfab",
+    "reason": "The initial Marketstack raw field contained a dividend-adjusted value. The revised Marketstack close agrees with the issuer price lookup and the independently reported closing price.",
+    "approvedAt": "2026-12-15T19:00:29.065375+00:00",
+    "authorization": {
+      "date": "2026-12-15",
+      "by": "Rodolfo Garcia Calderoni",
+      "record": "Approved one-time restatement of the published NXPI close and catch-up through December 14.",
+      "quote": "yes go ahead and correct the december 8 NXP close to $255.08, keep the original receipts, and catch up through december 14. push it once all the checks pass"
+    }
+  },
+  "retainedAuditReceiptFiles": [
+    "data/bspi15/raw/marketstack/2026-12-09T12-28-15-165Z/constituents-v2.json",
+    "data/bspi15/raw/marketstack/2026-12-10T14-15-33-551Z/benchmarks-v1.json",
+    "data/bspi15/raw/marketstack/2026-12-10T14-15-33-551Z/constituents-v2.json",
+    "data/bspi15/raw/marketstack/2026-12-11T12-38-29-752Z/benchmarks-v1.json",
+    "data/bspi15/raw/marketstack/2026-12-11T12-38-29-752Z/constituents-v2.json",
+    "data/bspi15/raw/marketstack/2026-12-15T18-43-16-227Z/benchmarks-v1.json",
+    "data/bspi15/raw/marketstack/2026-12-15T18-43-16-227Z/constituents-v2.json"
+  ],
+  "strictAudits": [
+    {
+      "date": "2026-12-09",
+      "auditPath": "outputs/bspi15-work/2026-12-09/audit.json",
+      "counts": {
+        "instruments": 17,
+        "sourceObservations": 968,
+        "comparedObservations": 800,
+        "matches": 800,
+        "mismatches": 0,
+        "identityErrors": 0,
+        "approvedProviderMicObservations": 59,
+        "missingSourceObservations": 0,
+        "verifiedClosureObservations": 33,
+        "requiredDateObservations": 17,
+        "missingRequiredObservations": 0,
+        "invalidObservations": 0,
+        "duplicateObservations": 0,
+        "paginationErrors": 0,
+        "priceValidationErrors": 0,
+        "corporateActionErrors": 0,
+        "approvedPriceCorrections": 1
+      },
+      "retrievedAtUTC": "2026-12-15T19:00:32.232Z",
+      "rawReceipts": [
+        "data/bspi15/raw/marketstack/2026-12-15T19-00-32-232Z/benchmarks-v1.json",
+        "data/bspi15/raw/marketstack/2026-12-15T19-00-32-232Z/constituents-v2.json"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "auditPath": "outputs/bspi15-work/2026-12-10/audit.json",
+      "counts": {
+        "instruments": 17,
+        "sourceObservations": 985,
+        "comparedObservations": 817,
+        "matches": 817,
+        "mismatches": 0,
+        "identityErrors": 0,
+        "approvedProviderMicObservations": 60,
+        "missingSourceObservations": 0,
+        "verifiedClosureObservations": 33,
+        "requiredDateObservations": 17,
+        "missingRequiredObservations": 0,
+        "invalidObservations": 0,
+        "duplicateObservations": 0,
+        "paginationErrors": 0,
+        "priceValidationErrors": 0,
+        "corporateActionErrors": 0,
+        "approvedPriceCorrections": 1
+      },
+      "retrievedAtUTC": "2026-12-15T19:00:34.557Z",
+      "rawReceipts": [
+        "data/bspi15/raw/marketstack/2026-12-15T19-00-34-557Z/benchmarks-v1.json",
+        "data/bspi15/raw/marketstack/2026-12-15T19-00-34-557Z/constituents-v2.json"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "auditPath": "outputs/bspi15-work/2026-12-11/audit.json",
+      "counts": {
+        "instruments": 17,
+        "sourceObservations": 1002,
+        "comparedObservations": 834,
+        "matches": 834,
+        "mismatches": 0,
+        "identityErrors": 0,
+        "approvedProviderMicObservations": 61,
+        "missingSourceObservations": 0,
+        "verifiedClosureObservations": 33,
+        "requiredDateObservations": 17,
+        "missingRequiredObservations": 0,
+        "invalidObservations": 0,
+        "duplicateObservations": 0,
+        "paginationErrors": 0,
+        "priceValidationErrors": 0,
+        "corporateActionErrors": 0,
+        "approvedPriceCorrections": 1
+      },
+      "retrievedAtUTC": "2026-12-15T19:00:36.847Z",
+      "rawReceipts": [
+        "data/bspi15/raw/marketstack/2026-12-15T19-00-36-847Z/benchmarks-v1.json",
+        "data/bspi15/raw/marketstack/2026-12-15T19-00-36-847Z/constituents-v2.json"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "auditPath": "outputs/bspi15-work/2026-12-14/audit.json",
+      "counts": {
+        "instruments": 17,
+        "sourceObservations": 1019,
+        "comparedObservations": 851,
+        "matches": 851,
+        "mismatches": 0,
+        "identityErrors": 0,
+        "approvedProviderMicObservations": 62,
+        "missingSourceObservations": 0,
+        "verifiedClosureObservations": 33,
+        "requiredDateObservations": 17,
+        "missingRequiredObservations": 0,
+        "invalidObservations": 0,
+        "duplicateObservations": 0,
+        "paginationErrors": 0,
+        "priceValidationErrors": 0,
+        "corporateActionErrors": 0,
+        "approvedPriceCorrections": 1
+      },
+      "retrievedAtUTC": "2026-12-15T19:00:38.904Z",
+      "rawReceipts": [
+        "data/bspi15/raw/marketstack/2026-12-15T19-00-38-904Z/benchmarks-v1.json",
+        "data/bspi15/raw/marketstack/2026-12-15T19-00-38-904Z/constituents-v2.json"
+      ]
+    }
+  ],
+  "verifiedAt": "2026-12-15T19:04:53.036752+00:00",
+  "validatedParent": "cc2ab57f808c0abb77c0edebd85eb13d19a27e2a",
+  "localPreview": "http://127.0.0.1:50230/indices/physical-ai-adoption-15#performance",
+  "checks": {
+    "workbook": {
+      "dates": 53,
+      "savedWorkbookRecalculation": "passed",
+      "historyCorrection": "verified",
+      "reviewedDividends": "verified",
+      "splitContinuity": "verified",
+      "missingAndZeroInputChecks": "passed",
+      "formulaErrors": 0
+    },
+    "desktopAndMobile": [
+      {
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "dates": 53,
+        "holdings": 15,
+        "mobileOverflow": false,
+        "errors": []
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "dates": 53,
+        "holdings": 15,
+        "mobileOverflow": false,
+        "errors": []
+      }
+    ],
+    "typecheck": "passed",
+    "productionBuild": {
+      "articlePreviews": 207
+    },
+    "tests": {
+      "passed": 21,
+      "failed": 0
+    },
+    "bspi15Lint": "passed",
+    "isolatedRepositoryLint": {
+      "knownUnrelatedErrors": 4
+    },
+    "sharedRepositoryLint": {
+      "knownUnrelatedErrors": 40,
+      "warnings": 5093
+    },
+    "benchmarks": "All 53 dates reconciled to both benchmark series",
+    "index": "Direct and daily contribution calculations reconcile across 53 dates",
+    "holdings": "All 15 weights and the Nasdaq mapping for OUST verified"
+  },
+  "receiptSha256": {
+    "data/bspi15/raw/marketstack/2026-12-09T12-28-15-165Z/constituents-v2.json": "9601f30d4c43f6c301261595966fc0bcca961ded851654350f84e17d17f0dfab",
+    "data/bspi15/raw/marketstack/2026-12-10T14-15-33-551Z/benchmarks-v1.json": "a510eb0929cf6e2715040eb37193d94915395f0a101d222b10ed606e6e181d2e",
+    "data/bspi15/raw/marketstack/2026-12-10T14-15-33-551Z/constituents-v2.json": "2ad9b3b0450888db9df17cb1a2deb51f226bdb3d9186a28619cddcc35489a57e",
+    "data/bspi15/raw/marketstack/2026-12-11T12-38-29-752Z/benchmarks-v1.json": "a510eb0929cf6e2715040eb37193d94915395f0a101d222b10ed606e6e181d2e",
+    "data/bspi15/raw/marketstack/2026-12-11T12-38-29-752Z/constituents-v2.json": "0e379ef903373247eb9670e5f24184a9b0caaa952d2f2dc5a99d815c61fa3a2f",
+    "data/bspi15/raw/marketstack/2026-12-15T18-43-16-227Z/benchmarks-v1.json": "a510eb0929cf6e2715040eb37193d94915395f0a101d222b10ed606e6e181d2e",
+    "data/bspi15/raw/marketstack/2026-12-15T18-43-16-227Z/constituents-v2.json": "61a075517785c350dacdf78223ecb58430445e2612c06cddc0a5b31f3b9b2b15",
+    "data/bspi15/raw/marketstack/2026-12-15T19-00-32-232Z/benchmarks-v1.json": "a510eb0929cf6e2715040eb37193d94915395f0a101d222b10ed606e6e181d2e",
+    "data/bspi15/raw/marketstack/2026-12-15T19-00-32-232Z/constituents-v2.json": "61a075517785c350dacdf78223ecb58430445e2612c06cddc0a5b31f3b9b2b15",
+    "data/bspi15/raw/marketstack/2026-12-15T19-00-34-557Z/benchmarks-v1.json": "825aae19d9ca7d97a6ac8dda904815dd2e3f81dcc1b580bc0447be65e3ea28ab",
+    "data/bspi15/raw/marketstack/2026-12-15T19-00-34-557Z/constituents-v2.json": "36a879fe191d9ae86b4e06267a9e5666e1cd1feddb0c8d2be8557b494b7982a5",
+    "data/bspi15/raw/marketstack/2026-12-15T19-00-36-847Z/benchmarks-v1.json": "fd83c6d6e3599fcc2afcbe80aeeb1dfb8b20bfdd79f092793323471a967a5799",
+    "data/bspi15/raw/marketstack/2026-12-15T19-00-36-847Z/constituents-v2.json": "d7e5deac6148e3286dafdbfa5315ebdeff01b31de8d6b806b65368dbeb478351",
+    "data/bspi15/raw/marketstack/2026-12-15T19-00-38-904Z/benchmarks-v1.json": "9a11f2ef918d2068c7bae9831d7a8f23d211b42275d7b8e09cd47c426baac9e9",
+    "data/bspi15/raw/marketstack/2026-12-15T19-00-38-904Z/constituents-v2.json": "63277bc3bd6bc7fdf0231695549e8823fb0aefc46f34b38ad025ac6514ba532e"
+  }
+}

@@ -1,0 +1,525 @@
+{
+  "date": "2026-12-14",
+  "status": "verified-update-ready-for-automatic-push",
+  "updatedAt": "2026-12-15T19:04:53.036752+00:00",
+  "latestCompletedDate": "2026-12-14",
+  "pendingDates": [],
+  "metrics": {
+    "date": "2026-12-14",
+    "baseDate": "2026-10-01",
+    "previousDate": "2026-12-11",
+    "level": 856.0718911610384,
+    "previousLevel": 856.5890933398762,
+    "dailyReturn": -0.0006037926268955829,
+    "sinceLaunch": -0.14392810883896168,
+    "benchmarks": {
+      "S&P 500": {
+        "close": 6984.58,
+        "rebased": 911.057921202121,
+        "dailyReturn": -0.011546566244514334,
+        "sinceLaunch": -0.08894207879787908
+      },
+      "Nasdaq Composite": {
+        "close": 23308.75,
+        "rebased": 867.4122020971013,
+        "dailyReturn": -0.01183700876831617,
+        "sinceLaunch": -0.13258779790289865
+      }
+    },
+    "excessReturns": {
+      "S&P 500": {
+        "daily": 0.01094277361761875,
+        "sinceLaunch": -0.0549860300410826
+      },
+      "Nasdaq Composite": {
+        "daily": 0.011233216141420588,
+        "sinceLaunch": -0.011340310936063025
+      }
+    },
+    "constituents": [
+      {
+        "ticker": "6954",
+        "baseClose": 6127,
+        "previousClose": 5426,
+        "close": 5528,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.06892362481150065,
+        "dailyReturn": 0.01879837817913743,
+        "contribution": 0.001295652364683569,
+        "weight": 0.07026170067300372,
+        "sinceLaunch": -0.09776399543006364,
+        "company": "FANUC",
+        "sourceDate": "2026-12-14",
+        "carriedForward": false
+      },
+      {
+        "ticker": "6506",
+        "baseClose": 4779,
+        "previousClose": 3678,
+        "close": 3694,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.05989780325134672,
+        "dailyReturn": 0.004350190320826508,
+        "contribution": 0.00026056684394277905,
+        "weight": 0.060194715220517725,
+        "sinceLaunch": -0.2270349445490688,
+        "company": "Yaskawa Electric",
+        "sourceDate": "2026-12-14",
+        "carriedForward": false
+      },
+      {
+        "ticker": "002747",
+        "baseClose": 28.22,
+        "previousClose": 27.22,
+        "close": 27.58,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.0750701549053273,
+        "dailyReturn": 0.013225569434239581,
+        "contribution": 0.0009928455461395273,
+        "weight": 0.07610895447702078,
+        "sinceLaunch": -0.0226789510985117,
+        "company": "Estun Automation",
+        "sourceDate": "2026-12-14",
+        "carriedForward": false
+      },
+      {
+        "ticker": "TER",
+        "baseClose": 415.79,
+        "previousClose": 225.77,
+        "close": 220.03,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.04225989303643659,
+        "dailyReturn": -0.025424104176817175,
+        "contribution": -0.0010744199230595145,
+        "weight": 0.04121035562225353,
+        "sinceLaunch": -0.47081459390557734,
+        "company": "Teradyne",
+        "sourceDate": "2026-12-14",
+        "carriedForward": false
+      },
+      {
+        "ticker": "6268",
+        "baseClose": 4975,
+        "previousClose": 3664,
+        "close": 3726,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.05731899676570527,
+        "dailyReturn": 0.016921397379912717,
+        "contribution": 0.0009699175216904306,
+        "weight": 0.058324129967039895,
+        "sinceLaunch": -0.2510552763819095,
+        "company": "Nabtesco",
+        "sourceDate": "2026-12-14",
+        "carriedForward": false
+      },
+      {
+        "ticker": "300124",
+        "baseClose": 51.9,
+        "previousClose": 55.1,
+        "close": 57.1,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.08262670639554485,
+        "dailyReturn": 0.0362976406533575,
+        "contribution": 0.002999154497115963,
+        "weight": 0.08567759239123682,
+        "sinceLaunch": 0.10019267822736033,
+        "company": "Inovance",
+        "sourceDate": "2026-12-14",
+        "carriedForward": false
+      },
+      {
+        "ticker": "6861",
+        "baseClose": 81200,
+        "previousClose": 14700,
+        "close": 14900,
+        "cumulativeSplitFactor": 5,
+        "previousWeight": 0.07044781220704076,
+        "dailyReturn": 0.013605442176870763,
+        "contribution": 0.0009584736354699433,
+        "weight": 0.0714494264794149,
+        "sinceLaunch": -0.08251231527093594,
+        "company": "Keyence",
+        "sourceDate": "2026-12-14",
+        "carriedForward": false
+      },
+      {
+        "ticker": "CGNX",
+        "baseClose": 62.22,
+        "previousClose": 46.76,
+        "close": 45.79,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.058489875413041605,
+        "dailyReturn": -0.020744225834046115,
+        "contribution": -0.0012133271845733563,
+        "weight": 0.057311152279653596,
+        "sinceLaunch": -0.2640630022500804,
+        "company": "Cognex",
+        "sourceDate": "2026-12-14",
+        "carriedForward": false
+      },
+      {
+        "ticker": "OUST",
+        "baseClose": 40.87,
+        "previousClose": 27.84,
+        "close": 25.73,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.05301524756869183,
+        "dailyReturn": -0.07579022988505746,
+        "contribution": -0.004018037800644387,
+        "weight": 0.049026811795529784,
+        "sinceLaunch": -0.37044286762906775,
+        "company": "Ouster",
+        "sourceDate": "2026-12-14",
+        "carriedForward": false
+      },
+      {
+        "ticker": "HSAI",
+        "baseClose": 15.93,
+        "previousClose": 13.31,
+        "close": 13.64,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.06502771299147021,
+        "dailyReturn": 0.024793388429751984,
+        "contribution": 0.0016122573468959503,
+        "weight": 0.06668023137042732,
+        "sinceLaunch": -0.1437539234149403,
+        "company": "Hesai",
+        "sourceDate": "2026-12-14",
+        "carriedForward": false
+      },
+      {
+        "ticker": "ROK",
+        "baseClose": 442.45,
+        "previousClose": 386.16,
+        "close": 382.8,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.06792650772004412,
+        "dailyReturn": -0.008701056556867703,
+        "contribution": -0.0005910323853826145,
+        "weight": 0.06737615656122174,
+        "sinceLaunch": -0.1348174935020906,
+        "company": "Rockwell Automation",
+        "sourceDate": "2026-12-14",
+        "carriedForward": false
+      },
+      {
+        "ticker": "SIE",
+        "baseClose": 271.9,
+        "previousClose": 260.1,
+        "close": 259.95,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.07445045310026273,
+        "dailyReturn": -0.0005767012687428741,
+        "contribution": -4.293567076140336e-05,
+        "weight": 0.074452471282716,
+        "sinceLaunch": -0.04394998161088637,
+        "company": "Siemens",
+        "sourceDate": "2026-12-14",
+        "carriedForward": false
+      },
+      {
+        "ticker": "NXPI",
+        "baseClose": 239.19,
+        "previousClose": 252,
+        "close": 240.55,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.08199619933291587,
+        "dailyReturn": -0.045436507936507886,
+        "contribution": -0.0037256209617535143,
+        "weight": 0.07831786612128058,
+        "sinceLaunch": 0.005685856432125158,
+        "company": "NXP Semiconductors",
+        "sourceDate": "2026-12-14",
+        "carriedForward": false
+      },
+      {
+        "ticker": "6383",
+        "baseClose": 5832,
+        "previousClose": 4424,
+        "close": 4491,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.0590382945647299,
+        "dailyReturn": 0.015144665461121143,
+        "contribution": 0.000894115220577961,
+        "weight": 0.05996861839493984,
+        "sinceLaunch": -0.2299382716049383,
+        "company": "Daifuku",
+        "sourceDate": "2026-12-14",
+        "carriedForward": false
+      },
+      {
+        "ticker": "HEXA B",
+        "baseClose": 99.02,
+        "previousClose": 106.25,
+        "close": 106.35,
+        "cumulativeSplitFactor": 1,
+        "previousWeight": 0.0835107179359415,
+        "dailyReturn": 0.0009411764705882231,
+        "contribution": 7.859832276323805e-05,
+        "weight": 0.08363981736374386,
+        "sinceLaunch": 0.07402544940416078,
+        "company": "Hexagon",
+        "sourceDate": "2026-12-14",
+        "carriedForward": false
+      }
+    ],
+    "weightTotal": 1.0000000000000002,
+    "contributionTotal": -0.0006037926268954301,
+    "reconciliationDifference": 1.5276408610320757e-16,
+    "receiptPath": "data/bspi15/raw/marketstack/2026-12-15T19-00-38-904Z",
+    "auditStatus": "passed",
+    "marketHolidays": [],
+    "carriedForward": [],
+    "approvedProviderMicExceptions": [
+      {
+        "date": "2026-12-14",
+        "ticker": "OUST",
+        "sourceSymbol": "OUST",
+        "sourceName": "Ouster Inc - Class A",
+        "sourceCurrency": "USD",
+        "expectedMic": "XNAS",
+        "receivedMic": "XNYS",
+        "sourceApi": "v2",
+        "exceptionId": "ouster-marketstack-legacy-nyse-tag",
+        "approvalRecord": "data/bspi15/provider-mic-exceptions.json",
+        "status": "approved-provider-MIC-exception"
+      }
+    ],
+    "approvedPriceCorrections": [],
+    "corporateActions": {
+      "providerDividends": 0,
+      "providerSplitFlags": 0,
+      "effectiveSplits": [],
+      "upcomingEvents": [
+        {
+          "ticker": "CGNX",
+          "type": "cash-dividend",
+          "amountPerShare": 0.09,
+          "currency": "USD",
+          "announcementDate": "2026-11-04",
+          "recordDate": "2026-11-19",
+          "paymentDate": "2026-12-03",
+          "exchangeExDate": null,
+          "currentDateImpact": "none",
+          "treatment": "Cash dividends excluded from the price-return index.",
+          "source": "https://www.prnewswire.com/news-releases/cognex-reports-third-quarter-2026-results-302929644.html"
+        },
+        {
+          "ticker": "TER",
+          "type": "cash-dividend",
+          "amountPerShare": 0.13,
+          "currency": "USD",
+          "announcementDate": "2026-11-09",
+          "recordDate": "2026-11-23",
+          "paymentDate": "2026-12-16",
+          "exchangeExDate": null,
+          "currentDateImpact": "none",
+          "treatment": "Cash dividends excluded from the price-return index.",
+          "source": "https://investors.teradyne.com/news-events/press-releases/detail/457/teradyne-declares-quarterly-cash-dividend"
+        },
+        {
+          "ticker": "SIE",
+          "type": "planned-spin-off",
+          "announcementDate": "2026-11-12",
+          "plannedPeriod": "fiscal 2027",
+          "distributionRatio": "one Siemens Healthineers share per two Siemens shares",
+          "stakeToBeTransferredPercent": 34.1,
+          "exchangeExDate": null,
+          "currentDateImpact": "none",
+          "status": "future-spin-off-awaiting-effective-date-and-methodology-treatment",
+          "treatment": "No November 12 index adjustment. Verify approvals, ex-date and methodology continuity before the distribution takes effect.",
+          "source": "https://press.siemens.com/global/en/pressrelease/outstanding-fiscal-2026-performance-industrial-ai-drive-future-growth"
+        },
+        {
+          "ticker": "SIE",
+          "type": "proposed-cash-dividend",
+          "amountPerShare": 5.5,
+          "currency": "EUR",
+          "announcementDate": "2026-11-12",
+          "exchangeExDate": null,
+          "currentDateImpact": "none",
+          "treatment": "Proposed for shareholder approval. Cash dividends excluded from the price-return index.",
+          "source": "https://press.siemens.com/global/en/pressrelease/outstanding-fiscal-2026-performance-industrial-ai-drive-future-growth"
+        }
+      ],
+      "review": "Reviewed split records and exact price corrections applied. Raw provider receipts retained; cash dividends excluded."
+    }
+  },
+  "restatementReport": "outputs/bspi15-restatement-2026-12-08.json",
+  "verificationAudit": {
+    "date": "2026-12-14",
+    "auditPath": "outputs/bspi15-work/2026-12-14/audit.json",
+    "counts": {
+      "instruments": 17,
+      "sourceObservations": 1019,
+      "comparedObservations": 851,
+      "matches": 851,
+      "mismatches": 0,
+      "identityErrors": 0,
+      "approvedProviderMicObservations": 62,
+      "missingSourceObservations": 0,
+      "verifiedClosureObservations": 33,
+      "requiredDateObservations": 17,
+      "missingRequiredObservations": 0,
+      "invalidObservations": 0,
+      "duplicateObservations": 0,
+      "paginationErrors": 0,
+      "priceValidationErrors": 0,
+      "corporateActionErrors": 0,
+      "approvedPriceCorrections": 1
+    },
+    "retrievedAtUTC": "2026-12-15T19:00:38.904Z",
+    "rawReceipts": [
+      "data/bspi15/raw/marketstack/2026-12-15T19-00-38-904Z/benchmarks-v1.json",
+      "data/bspi15/raw/marketstack/2026-12-15T19-00-38-904Z/constituents-v2.json"
+    ]
+  },
+  "previousStatus": {
+    "date": "2026-12-14",
+    "updatedAt": "2026-12-15T18:44:00.675621+00:00",
+    "status": "blocked-by-earlier-required-date",
+    "latestCompletedDate": "2026-12-08",
+    "pendingDates": [
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14"
+    ],
+    "audit": {
+      "scriptStatus": "failed",
+      "lastSavedAuditPeriod": {
+        "from": "2026-10-01",
+        "through": "2026-12-09",
+        "sourceFrom": "2026-09-17"
+      },
+      "counts": {
+        "instruments": 17,
+        "sourceObservations": 968,
+        "comparedObservations": 800,
+        "matches": 799,
+        "mismatches": 1,
+        "identityErrors": 0,
+        "approvedProviderMicObservations": 59,
+        "missingSourceObservations": 0,
+        "verifiedClosureObservations": 33,
+        "requiredDateObservations": 17,
+        "missingRequiredObservations": 0,
+        "invalidObservations": 0,
+        "duplicateObservations": 0,
+        "paginationErrors": 0,
+        "priceValidationErrors": 0,
+        "corporateActionErrors": 2,
+        "approvedPriceCorrections": 1
+      },
+      "receiptPath": "data/bspi15/raw/marketstack/2026-12-15T18-43-16-227Z",
+      "unresolvedIssues": [
+        {
+          "reason": "Audit command failed",
+          "exitCode": 1,
+          "error": ""
+        },
+        {
+          "date": "2026-12-08",
+          "ticker": "NXPI",
+          "sourceSymbol": "NXPI",
+          "recordedClose": 254.0661,
+          "marketstackClose": 255.08,
+          "validatedClose": 255.08,
+          "priceCorrectionId": null,
+          "difference": 1.0139000000000067,
+          "status": "mismatch"
+        },
+        {
+          "date": "2026-12-09",
+          "ticker": "300124",
+          "reason": "Unreviewed cash dividend",
+          "dividend": 0.26
+        },
+        {
+          "date": "2026-12-09",
+          "ticker": "NXPI",
+          "reason": "Unreviewed cash dividend",
+          "dividend": 1.014
+        }
+      ]
+    },
+    "canonicalUpdated": false,
+    "pushed": false,
+    "retrievedAtUTC": "2026-12-15T18:43:16.227Z",
+    "requestedThrough": "2026-12-14",
+    "auditedThrough": "2026-12-09",
+    "blockedDate": "2026-12-09",
+    "priceDateConvention": "Exchange-local trading dates; UTC retrieval timestamps",
+    "rawReceipts": [
+      "data/bspi15/raw/marketstack/2026-12-15T18-43-16-227Z/benchmarks-v1.json",
+      "data/bspi15/raw/marketstack/2026-12-15T18-43-16-227Z/constituents-v2.json"
+    ],
+    "rawReceiptSha256": {
+      "data/bspi15/raw/marketstack/2026-12-15T18-43-16-227Z/benchmarks-v1.json": "a510eb0929cf6e2715040eb37193d94915395f0a101d222b10ed606e6e181d2e",
+      "data/bspi15/raw/marketstack/2026-12-15T18-43-16-227Z/constituents-v2.json": "61a075517785c350dacdf78223ecb58430445e2612c06cddc0a5b31f3b9b2b15"
+    },
+    "preservedFiles": {
+      "data/bspi15/daily-closes.csv": {
+        "unchanged": true,
+        "sha256": "12c7f1249070fc2e7b5bbe4dfcaa7148b87d589fb12e485f557cd4a0d3d4ee60"
+      },
+      "data/bspi15/review-history.json": {
+        "unchanged": true,
+        "sha256": "3b4943a35e64cd1428787b6d4c109cf59ac56005628eb603fbbc8847f6ce9f7e"
+      },
+      "public/data/bspi15-performance.json": {
+        "unchanged": true,
+        "sha256": "15fbec036e9254c589f9ec68d04836f42ed60502bd51d09c2b6905f16e9d9fe6"
+      },
+      "outputs/bspi15-daily-review.xlsx": {
+        "unchanged": true,
+        "sha256": "63376d4439cd02cded2b9ae39f60807246b50596f77e09b87ba4b6b723268c90"
+      }
+    },
+    "priorAttempts": [
+      {
+        "retrievedAtUTC": "2026-12-10T14:15:33.551Z",
+        "rawReceipts": [
+          "data/bspi15/raw/marketstack/2026-12-10T14-15-33-551Z/benchmarks-v1.json",
+          "data/bspi15/raw/marketstack/2026-12-10T14-15-33-551Z/constituents-v2.json"
+        ],
+        "status": "blocked-strict-audit"
+      },
+      {
+        "retrievedAtUTC": "2026-12-11T12:38:29.752Z",
+        "rawReceipts": [
+          "data/bspi15/raw/marketstack/2026-12-11T12-38-29-752Z/benchmarks-v1.json",
+          "data/bspi15/raw/marketstack/2026-12-11T12-38-29-752Z/constituents-v2.json"
+        ],
+        "status": "blocked-strict-audit"
+      }
+    ],
+    "blockingConditionChanged": false,
+    "sourceDetailsChanged": true,
+    "sourceDetailChanges": [
+      {
+        "previous": {
+          "date": "2026-12-09",
+          "ticker": "NXPI",
+          "reason": "Unreviewed cash dividend",
+          "dividend": 1.01
+        },
+        "current": {
+          "date": "2026-12-09",
+          "ticker": "NXPI",
+          "reason": "Unreviewed cash dividend",
+          "dividend": 1.014
+        }
+      }
+    ],
+    "publication": {
+      "status": "blocked",
+      "lastVerifiedCommit": "ebe60f9baaf7d1649324c1fdde2d9d4b752a6830",
+      "lastPublishedDate": "2026-12-08",
+      "commitOrPushAttempted": false
+    },
+    "nextStep": "Retry the earliest pending date on the next scheduled run. December 10, 11 and 14 have not been audited or skipped. NXPI historical-price mismatch and the same two unreviewed dividend flags persist; latest NXPI dividend field is 1.014 rather than 1.01. No new blocking category or security.",
+    "earliestPendingStatus": "outputs/bspi15-daily-status-2026-12-09.json"
+  },
+  "publicationReceipt": "outputs/bspi15-push-2026-12-15.json"
+}

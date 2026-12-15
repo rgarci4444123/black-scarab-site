@@ -52,6 +52,40 @@
       "sourceUrl": "https://investors.teradyne.com/news-events/press-releases/detail/457/teradyne-declares-quarterly-cash-dividend",
       "reviewedAt": "2026-11-24T12:35:22.369108+00:00",
       "evidence": "Issuer declared USD 0.13 per common share, November 23 record date, payable December 16, 2026. Marketstack flags USD 0.13 on November 23. Use the raw close and exclude cash under methodology 1.0; no index-unit adjustment."
+    },
+    {
+      "id": "NXPI-2026-12-09-cash-dividend",
+      "ticker": "NXPI",
+      "date": "2026-12-09",
+      "sourceSymbol": "NXPI",
+      "expectedMic": "XNAS",
+      "currency": "USD",
+      "sourceApi": "v2",
+      "dividend": 1.014,
+      "splitFactor": 1,
+      "kind": "cash-dividend",
+      "treatment": "exclude-cash-dividend",
+      "methodologyVersion": "1.0",
+      "sourceUrl": "https://investors.nxp.com/news-releases/news-release-details/nxp-semiconductors-announces-quarterly-dividend-25",
+      "reviewedAt": "2026-12-15T18:58:34.910347+00:00",
+      "evidence": "Issuer confirms 1.014 USD per ordinary share, December 9 record date, January 7 payment. Nasdaq normal ex-date rule and observed December 9 flag agree."
+    },
+    {
+      "id": "300124-2026-12-09-cash-dividend",
+      "ticker": "300124",
+      "date": "2026-12-09",
+      "sourceSymbol": "300124.SZ",
+      "expectedMic": "XSHE",
+      "currency": "CNY",
+      "sourceApi": "v2",
+      "dividend": 0.26,
+      "splitFactor": 1,
+      "kind": "cash-dividend",
+      "treatment": "exclude-cash-dividend",
+      "methodologyVersion": "1.0",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225699251.PDF",
+      "reviewedAt": "2026-12-15T18:58:34.910505+00:00",
+      "evidence": "Issuer filing confirms CNY 2.60 per ten shares, December 8 record date and December 9 ex-date."
     }
   ]
 }
