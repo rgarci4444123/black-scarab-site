@@ -38,6 +38,94 @@ export type NewsUpdate = {
 
 export const newsUpdates: NewsUpdate[] = [
 {
+  "slug": "inpex-naoetsu-robot-inspection",
+  "title": "INPEX tests an autonomous inspection route at a Japanese LNG terminal",
+  "summary": "INPEX says a four legged robot completed a round at its Naoetsu terminal and returned to charge on its own. The trial runs through April 2027 to test how reliably it can repeat the job and whether its readings help maintenance crews.",
+  "category": "Deployment",
+  "publishedDate": "2026-12-15",
+  "publishedAt": "2026-12-15T14:17:31-05:00",
+  "publishedLabel": "December 15, 2026",
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "image": "/images/news/inpex-naoetsu-robot-inspection.png",
+  "imageAlt": "A four legged inspection robot follows an orange path beside a storage tank and steel stairs.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "readingTime": "3 min read",
+  "keyPoints": [
+    "INPEX disclosed the trial on December 14. Testing began in October at the Naoetsu LNG Terminal in Joetsu, Japan.",
+    "The robot is an ANYmal D from Swiss manufacturer ANYbotics. INPEX says it completed an indoor inspection loop on its own and separately demonstrated that it could climb and descend the stairs on an LNG tank.",
+    "Yokogawa Electric and Yokogawa Solution Service are taking part in the trial, which will assess navigation, sensor accuracy and how the readings could be used for maintenance."
+  ],
+  "sections": [
+    {
+      "heading": "An inspection round that starts and ends at the charger",
+      "paragraphs": [
+        "Japanese energy company INPEX is testing a robot on a routine inspection route at its Naoetsu liquefied natural gas terminal. In its December 14 announcement, INPEX said the robot had completed a round from its charging station through an equipment room and back on its own. The trial began in October and is scheduled to run through April 2027.",
+        "Naoetsu, in Joetsu on Japan’s Sea of Japan coast, receives liquefied natural gas, or LNG, from overseas. The terminal warms the liquid back into gas and adjusts how much heat it gives off when burned before supplying it through a pipeline network. Staff make daily rounds to check the condition of equipment, including the systems that warm the LNG and send the gas onward, as well as the storage tanks.",
+        "The round INPEX described took the robot up and down indoor stairs and through the room containing the equipment that adjusts the gas’s heat output. Staff had already mapped the area and set the route. INPEX also says the robot climbed and descended stairs on an LNG tank in a separate check. From the office, staff could start a round, watch live video and review what the robot collected."
+      ]
+    },
+    {
+      "heading": "Why the robot stops in the same spot",
+      "paragraphs": [
+        "The machine, an ANYmal D, is built by Switzerland’s ANYbotics. Its four legs let it use stairs and cross gravel on routes laid out for people. It carries a regular camera, a thermal camera that shows differences in surface temperature, a sensor that listens for sound and a gas detector. INPEX says it can take readings from the same spot and viewing angle on successive visits.",
+        "That consistency matters when the job is to spot what changed. If a thermal image shows a warmer patch on a piece of equipment than it did on the previous round, a person reviewing the images can compare the same part from the same angle. The image can give the maintenance team a place to investigate. Whether the robot can reliably flag changes that deserve that attention is part of what INPEX plans to test.",
+        "Returning to the charger and collecting a usable reading at every stop are two different measures. A round can be complete on the map even if a camera view is blocked or a reading needs to be taken again. Tracking both would show which checks can be done remotely and which still send someone back out to the equipment.",
+        "The economics also depend on what happens back in the office. INPEX wants to reduce the staff time needed for routine checks. A round can save walking time while still creating work for the people who have to review the readings, follow up on alerts or repeat a check the robot missed. The relevant measure is the time it takes to get a usable inspection, including the work after the robot docks."
+      ]
+    },
+    {
+      "heading": "What INPEX will test through winter",
+      "paragraphs": [
+        "INPEX is running the trial with Yokogawa Electric, a Japanese industrial automation company, and its subsidiary Yokogawa Solution Service. In February, Yokogawa Electric and ANYbotics announced an agreement to connect the robot maker’s software to Yokogawa’s robot management system. That partnership shows where the suppliers see a business opportunity. Plants need a way to manage the rounds and get the readings to the people responsible for the equipment.",
+        "Through winter, INPEX plans to track how steadily the robot navigates, how accurate its readings are and how well it spots unusual conditions. Outdoor routes are part of the trial, so the company can test them as site conditions change. INPEX is also working out how to use the readings in maintenance and who would handle the robot in day to day operations.",
+        "INPEX says it will consider robots designed for areas where flammable gas could be present as it weighs use at other sites in Japan and overseas. That matters because the areas a robot is cleared to enter determine how much of a human patrol it can cover. As the trial approaches April, the most telling results will be how often the robot finishes a round without help and whether its readings give maintenance crews enough information to act."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "INPEX announcement in English, December 14, 2026",
+      "url": "https://www.inpex.com/english/news/upload/20261214.pdf"
+    },
+    {
+      "label": "INPEX announcement in Japanese, December 14, 2026",
+      "url": "https://www.inpex.com/news/2026/20261214.html"
+    },
+    {
+      "label": "INPEX overview of the Naoetsu LNG Terminal",
+      "url": "https://www.inpex.com/english/business/project/naoetsu.html"
+    },
+    {
+      "label": "Yokogawa and ANYbotics partnership announcement, February 10, 2026",
+      "url": "https://www.yokogawa.com/sg/news/press-releases/2026/2026-02-10/"
+    },
+    {
+      "label": "Yokogawa Solution Service company overview",
+      "url": "https://www.yokogawa.com/yjp/about/overview/"
+    },
+    {
+      "label": "Offshore Energy coverage, December 14, 2026",
+      "url": "https://www.offshore-energy.biz/2026/12/14/inpex-puts-robotic-inspection-technology-to-the-test-at-japans-lng-terminal"
+    },
+    {
+      "label": "Offshore Engineer coverage, December 15, 2026",
+      "url": "https://www.oedigital.com/news/545069-inpex-turns-to-anybotics-robots-for-autonomous-lng-terminal-inspections"
+    }
+  ],
+  "taxonomy": {
+    "primaryIndustry": "energy-utilities",
+    "technologies": [
+      "quadruped-robotics"
+    ],
+    "applications": [
+      "inspection"
+    ]
+  }
+},
+{
   "taxonomy": {
     "primaryIndustry": "manufacturing",
     "technologies": [
