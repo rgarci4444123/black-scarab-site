@@ -38,6 +38,99 @@ export type NewsUpdate = {
 
 export const newsUpdates: NewsUpdate[] = [
 {
+  "slug": "daimon-robotics-tactile-funding",
+  "title": "Daimon raises fresh capital to teach robots what touch means",
+  "summary": "The Shenzhen robotics company raised several hundred million yuan. It plans to build a larger training model that uses touch to help a robot adjust its grip or feel when a part is seated.",
+  "category": "Capital",
+  "publishedDate": "2026-12-15",
+  "publishedAt": "2026-12-15T15:27:10-05:00",
+  "publishedLabel": "December 15, 2026",
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "image": "/images/news/daimon-robotics-tactile-funding.png",
+  "imageAlt": "A ribbed coral ceramic form presses an imprint into translucent green gel.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "readingTime": "3 min read",
+  "keyPoints": [
+    "Daimon announced a strategic round of several hundred million yuan on December 14. Securities Times put its fundraising over the past six months at 1 billion yuan across multiple rounds.",
+    "The Shenzhen company plans to develop a larger model trained on touch data, expand the systems that collect and process that data, and grow internationally.",
+    "In a study led by Daimon, adding touch improved average success across three tasks and three robot designs. The gains were especially large when robots had to sort bottles using what they felt as they grasped them."
+  ],
+  "sections": [
+    {
+      "heading": "The round backs more than a sensor",
+      "paragraphs": [
+        "Daimon Robotics said on December 14 that it had raised several hundred million yuan in a strategic funding round to develop software that helps robots act on what they feel. Securities Times reported that the Shenzhen company has raised 1 billion yuan across several rounds in six months, including this one.",
+        "Daimon named Kunpeng Capital, Hunan Energy Group, Guosen Capital and Tianqi Capital as participants. An optical module maker also took part, and existing investor Guozhong Capital put more money into the company. The company plans to spend the proceeds on tactile models, the systems that collect and prepare training data, and international expansion.",
+        "Daimon reported a 100 million yuan Series A in June and another strategic round in August. The company makes touch sensors for robot grippers. The new round backs the work of turning those readings into decisions a robot can use as it moves. That matters when a camera can locate a part and line up the gripper, but the robot still needs to feel whether the part has seated or is catching on an edge."
+      ]
+    },
+    {
+      "heading": "What a robot can learn from a squeeze",
+      "paragraphs": [
+        "Pick up two identical sealed plastic bottles, one empty and one full. A squeeze tells you which gives more easily, even if they look the same. A robot can use a similar clue if its gripper measures how the bottle and the contact surface change under pressure.",
+        "Daimon uses a small camera inside its sensor to watch a soft surface deform as an object presses against it. The resulting readings describe where contact happens and how force is distributed. When a robot wipes a curved vase, for example, that feedback can help it keep the cloth against the surface as the angle changes.",
+        "To collect examples, Daimon built a handheld gripper that records touch, video and motion together while a person does a task. A person can carry the tool to the work. A robotics team can then use the recording to train a machine without bringing that particular robot to every place where demonstrations are gathered. Daimon’s researchers report that the portion of the dataset they describe in their October paper contains more than 10,000 hours of demonstrations.",
+        "The same paper compared two robot control models with and without touch on cup stacking, bottle sorting and vase wiping across three robot designs. For one model, average success rose from 50% to 74%. The biggest gain for that model was in bottle sorting, up about 45 percentage points. The test asked the robot to tell the bottles apart using what it felt as it picked them up.",
+        "For Daimon, the appeal of collecting demonstrations this way is that the same recording might help train several types of machine. That would spread the work of gathering examples across more robots. The economics depend on how much of that work carries over when the gripper changes shape or the software reads contact differently."
+      ]
+    },
+    {
+      "heading": "Where touch earns its place",
+      "paragraphs": [
+        "In a separate December preprint, a university team used a sensor provided by Daimon to test six tasks, including inserting a plug and fitting a gear. The team showed the touch readings on a small display that the robot’s own camera could see. Its best version succeeded in 68% of attempts on average, compared with 38% for its camera only baseline. Success varied by task. That version seated a USB plug in five of 20 attempts and inserted a peg in 18 of 20.",
+        "That gap is where the commercial test sits. A factory may run the same assembly thousands of times, with slightly different parts or a fixture that moves during a shift. Touch has more value if it helps the robot finish the job anyway, or recover on its own when a part catches. A single completion rate across several tasks can hide which jobs are ready for that kind of repetition.",
+        "Daimon says it plans to release a larger model trained on more touch data, alongside software for fine manipulation that also uses a general purpose AI model. The next tests to watch are comparative trials on the same job, with the same robot, as parts and fixtures vary. A result worth tracking is how often touch lets the robot recover from bad contact and finish without a person stepping in."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Daimon Robotics announces its December strategic financing",
+      "url": "https://www.dmrobot.com/news/267.html"
+    },
+    {
+      "label": "Securities Times reports on the round and the six month funding total",
+      "url": "https://stcn.com/article/detail/4379409.html"
+    },
+    {
+      "label": "36Kr reports on the financing and its backers",
+      "url": "https://eu.36kr.com/zh/newsflashes/4111596194285313"
+    },
+    {
+      "label": "Daimon’s August funding announcement and earlier Series A",
+      "url": "https://www.dmrobot.com/en/news/34.html"
+    },
+    {
+      "label": "Daimon documents its optical touch sensor",
+      "url": "https://www.dmrobot.com/en/devices/dm-tac-w2.html"
+    },
+    {
+      "label": "Daimon product launch explains the camera inside the touch sensor",
+      "url": "https://www.prnewswire.com/news-releases/daimon-robotics-product-line-offically-launched-accelerating-the-industrialization-of-embodied-intelligence-302428994.html"
+    },
+    {
+      "label": "TacClaw Infinity research paper and robot evaluation",
+      "url": "https://arxiv.org/html/2610.20320v1"
+    },
+    {
+      "label": "SeeingTouch preprint and six task evaluation",
+      "url": "https://arxiv.org/html/2612.06044v1"
+    }
+  ],
+  "taxonomy": {
+    "primaryIndustry": "cross-industry",
+    "technologies": [
+      "sensors",
+      "manipulation",
+      "robot-software"
+    ],
+    "applications": []
+  }
+},
+{
   "slug": "inpex-naoetsu-robot-inspection",
   "title": "INPEX tests an autonomous inspection route at a Japanese LNG terminal",
   "summary": "INPEX says a four legged robot completed a round at its Naoetsu terminal and returned to charge on its own. The trial runs through April 2027 to test how reliably it can repeat the job and whether its readings help maintenance crews.",
