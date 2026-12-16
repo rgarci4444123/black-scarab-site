@@ -38,6 +38,116 @@ export type NewsUpdate = {
 
 export const newsUpdates: NewsUpdate[] = [
 {
+  "slug": "drone-volt-power-line-splice-order",
+  "title": "Drone Volt wins an order to inspect more than 150 power line joints",
+  "summary": "The French drone maker will measure resistance in the metal sleeves that join overhead wires. Its LineDrone is built to take those readings while compatible lines stay in service.",
+  "category": "Deployment",
+  "publishedDate": "2026-12-16",
+  "publishedAt": "2026-12-16T14:15:05-05:00",
+  "publishedLabel": "December 16, 2026",
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "image": "/images/news/drone-volt-power-line-splice-order.png",
+  "imageAlt": "A metal sleeve joins two lengths of an overhead cable above distant transmission towers.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "readingTime": "3 min read",
+  "keyPoints": [
+    "Drone Volt announced an order on December 15 to inspect more than 150 joints on overhead power lines.",
+    "A sensor called LineOhm will measure how easily electricity passes through each joint. The company says the drone that carries it can work on compatible live lines up to 315,000 volts.",
+    "Drone Volt sells the work as an inspection service through its Powerline business. It previously reported a separate sensor installation assignment along nearly 100 kilometers of the European grid."
+  ],
+  "sections": [
+    {
+      "heading": "The joint is the unit of work",
+      "paragraphs": [
+        "French drone maker Drone Volt said on December 15 that it had won an order to inspect more than 150 joints on overhead power lines. The order covers a campaign using its LineDrone aircraft and a sensor called LineOhm. Each of the joints in the order is a metal sleeve squeezed onto the ends of two lengths of wire to connect them. Utilities call that connection a compression splice.",
+        "A long line may contain many of these sleeves. Each has to hold the wire together while letting electricity pass through. Age, vibration and repeated heating and cooling can degrade a joint. If it starts offering more resistance to the current, more heat can build up at that spot. That makes a small part of a long line worth checking on its own."
+      ]
+    },
+    {
+      "heading": "What a reading can tell the utility",
+      "paragraphs": [
+        "An inspection photo can show where a joint sits and what it looks like. A thermal camera can flag a hot spot if the joint is giving off enough heat when it passes. The Electric Power Research Institute lists both thermal inspection and direct resistance measurements among the ways utilities assess these connections.",
+        "LineOhm measures resistance at the splice. Sensor maker Nucleom says the tool compares that reading with an equal length of the wire itself. A joint that offers unusually high resistance can move up the list for a closer check. The reading helps the utility decide where to look next. Its value comes from being able to identify a particular joint again and compare it with other joints or with its own earlier readings.",
+        "The aircraft brings the sensor to a spot a worker would otherwise need to reach. LineDrone can land on a wire and roll along it to reach a joint. Drone Volt says its current system can operate on compatible live lines up to 315,000 volts. The company lists a single wire as the supported layout for rolling and fine weather as a condition for flight. Those limits matter on a route where operators encounter different line designs or have to wait for a clear day."
+      ]
+    },
+    {
+      "heading": "From a field inspection to a service order",
+      "paragraphs": [
+        "LineDrone grew out of research at Hydro-Québec, which worked with Drone Volt to bring the aircraft to market. The utility also partnered with Nucleom to commercialize LineOhm. In its 2022 activity report, the utility’s research center said an earlier LineDrone with the probe measured 95 joints on a transmission corridor in Québec. The team reached some joints that were difficult to inspect with its usual equipment.",
+        "Drone Volt says LineDrone has since been used with customers in Europe, North America and Oceania, including New Caledonia. In October it reported a separate European assignment to install monitoring sensors along nearly 100 kilometers of network. Installing a sensor that stays on a line is different work from taking a resistance reading from a joint and moving on. The two jobs show how the same aircraft can support different services.",
+        "The December order comes through Powerline, the business that sells grid work as a service. Drone Volt supplies the field crew and gathers the readings. That lets a utility commission a campaign across part of its network, much as it would hire a crew for other specialist tests. The service has to cover the time and logistics of bringing the aircraft to each stretch of line and returning results the utility can use."
+      ]
+    },
+    {
+      "heading": "What would make the work repeatable",
+      "paragraphs": [
+        "An electrical network gives a utility plenty of places to start. It might first inspect joints on a heavily used line or revisit sleeves that crews flagged on a previous round. The harder commercial test is whether the utility can get comparable measurements across the route and use them to plan maintenance.",
+        "Drone Volt is also developing a version for lines up to 735,000 volts and for lines that carry several wires in a bundle. It aims to reach that capability in 2027. For this order, the next meaningful result is a completed inspection campaign. Repeat work would show whether customers see enough value in the readings to make them part of routine maintenance."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Drone Volt’s December 15 order announcement",
+      "url": "https://www.webdisclosure.com/press-release/drone-volt-epa-aldrv-drone-volt-wins-a-new-order-to-inspect-over-150-electrical-connectors-RrLubX4b1vi"
+    },
+    {
+      "label": "Euronext disclosure timestamp",
+      "url": "https://live.euronext.com/en/listview/company-press-release/214084"
+    },
+    {
+      "label": "Drone Volt’s LineDrone documentation",
+      "url": "https://www.dronevolt.com/en/linedrone-for-power-lines-inspection/"
+    },
+    {
+      "label": "Nucleom’s description of the LineOhm resistance comparison",
+      "url": "https://nucleom.ca/powerline-inspection-cigre-2026/"
+    },
+    {
+      "label": "Electric Power Research Institute on methods for assessing line splices",
+      "url": "https://distribution.epri.com/wildfire/public/wildfire-tech-database/asset-condition-monitoring/line-splice-sensor/"
+    },
+    {
+      "label": "Hydro Québec research center activity report, 2022, page 22",
+      "url": "https://www.hydroquebec.com/data/innovation/pdf/crhq-bilan-annuel-des-activites-2022.pdf#page=22"
+    },
+    {
+      "label": "Hydro Québec on its commercial agreements with Nucleom and Drone Volt",
+      "url": "https://nouvelles.hydroquebec.com/nouvelles/communiques/tout-quebec/hydro-quebec-signe-une-entente-avec-nucleom-pour-la-commercialisation-des-sondes-dinspection-de-lignes-electriques-linecore-et-lineohm.html"
+    },
+    {
+      "label": "Drone Volt’s October European sensor installation assignment",
+      "url": "https://www.webdisclosure.fr/press-release/drone-volt-epa-aldrv-drone-volt-is-rolling-out-its-powerline-business-in-europe-across-nearly-100-km-of-high-voltage-power-lines-NHG3ruDovNJ"
+    },
+    {
+      "label": "Drone Volt’s December 10 Powerline update and 2027 development target",
+      "url": "https://www.actusnews.com/en/download/dronevolt/2026/12/10/101756-aldrv_ambitions-powerline-linedrone_fr_vdef.pdf#page=2"
+    },
+    {
+      "label": "Entreprisma reporting on the order and campaign scope",
+      "url": "https://entreprisma.fr/actualites/entreprises/article/tendances-actualites/drone-volt-decroche-une-mission-sur-plus-de-150-jonctions-electriques"
+    },
+    {
+      "label": "Idéal Investisseur reporting on the Powerline order",
+      "url": "https://www.ideal-investisseur.fr/en/stock-news/drone-volt-wins-an-order-to-analyze-more-than-150-electrical-sleeves/31675.html"
+    }
+  ],
+  "taxonomy": {
+    "primaryIndustry": "energy-utilities",
+    "technologies": [
+      "drones",
+      "sensors"
+    ],
+    "applications": [
+      "inspection"
+    ]
+  }
+},
+{
   "slug": "veho-spot-doorstep-delivery",
   "title": "Veho tests a four legged robot for doorstep deliveries around Boston",
   "summary": "Boston Dynamics’ Spot follows a path mapped by a person. The parcel carrier wants to see if its drivers can make another drop while the robot takes a package to the door.",
