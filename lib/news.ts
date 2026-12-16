@@ -38,6 +38,97 @@ export type NewsUpdate = {
 
 export const newsUpdates: NewsUpdate[] = [
 {
+  "slug": "veho-spot-doorstep-delivery",
+  "title": "Veho tests a four legged robot for doorstep deliveries around Boston",
+  "summary": "Boston Dynamics’ Spot follows a path mapped by a person. The parcel carrier wants to see if its drivers can make another drop while the robot takes a package to the door.",
+  "category": "Deployment",
+  "publishedDate": "2026-12-16",
+  "publishedAt": "2026-12-16T12:05:33-05:00",
+  "publishedLabel": "December 16, 2026",
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "image": "/images/news/veho-spot-doorstep-delivery.png",
+  "imageAlt": "A four legged robot carries a parcel up a front stoop with a delivery van at the curb.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "readingTime": "3 min read",
+  "keyPoints": [
+    "Veho and Boston Dynamics are testing Spot in residential neighborhoods around Boston. The robot carries parcels from the delivery vehicle to the door.",
+    "A person maps the path first. Veho says customers can still choose where a package goes or ask for delivery by a person.",
+    "The partners expect to start training Veho drivers in early 2027 and anticipate a wider rollout later in the year."
+  ],
+  "sections": [
+    {
+      "heading": "The walk after the van parks",
+      "paragraphs": [
+        "Veho is testing Boston Dynamics’ four legged Spot robot to carry packages from delivery vehicles to front doors in neighborhoods around Boston. The companies announced the partnership on December 15 and said the trial was already underway. They want to see whether a driver can deliver one parcel while Spot takes another to a nearby door.",
+        "Veho delivers online orders for retailers. The driver still takes the packages through the neighborhood. Spot comes into the picture once the vehicle parks, when a few yards of sidewalk, a narrow front path or a flight of porch steps can stand between a package and its drop point.",
+        "Boston Dynamics already sells Spot for jobs such as inspecting factories. In its July delivery demonstration, Spot crouched to unload packages close to the ground. The company says it tested the prototype with a carton of eggs as it worked on a gentler drop.",
+        "The Boston Globe reported that, in the Boston trial, a driver loads the robot’s tray and the robot tips the parcel onto the doorstep. The driver still handles the parcel at the van, even when Spot does the walking."
+      ]
+    },
+    {
+      "heading": "A person shows Spot where to walk",
+      "paragraphs": [
+        "Boston Dynamics says a human operator maps the path before Spot follows it on its own. That route can keep the robot on the walkway and out of a flower bed. The company says Spot can also go up stairs and move around obstacles it encounters on the way, such as a trash bin. It plans to use Orbit, its robot management software, to coordinate the work between the robot and the driver.",
+        "The place where a parcel belongs is part of the job. A customer might want a package at a side door or under a covered porch. The partners say customers keep control over where the package is placed and can ask for a person to deliver it. A driver and a robot sharing a stop therefore need a way to make sure each box goes to the right place under the right instructions.",
+        "Mapping adds a wrinkle. Imagine two houses served from the same parking spot. If Spot already has a usable path to one door, the driver could head to the other while the robot walks its route. If the path has to be set up during the stop or the drop point changes, some of that overlap may disappear. The value of a mapped path depends in part on how often it can be used again."
+      ]
+    },
+    {
+      "heading": "A second test for Veho",
+      "paragraphs": [
+        "Veho has tried sharing deliveries between drivers and robots before. In May 2025 it announced a trial in Austin with Swiss robotics company RIVR, whose machine had wheels on the ends of its legs. Amazon acquired RIVR earlier in 2026, according to Amazon, and on December 7 disclosed its own small field test in Austin. Amazon said the robot could make one delivery while a driver makes another. It could also take a package to the door while the driver sorts parcels for the next stop.",
+        "That second example matters because plenty of stops give a driver only one door to visit. A robot still might save time if it frees the driver to do something that would otherwise hold up the route. But if getting the robot out, loading it and bringing it back keeps the driver at the curb just as long, the walk has changed hands without making the route faster."
+      ]
+    },
+    {
+      "heading": "What will count on a full route",
+      "paragraphs": [
+        "Boston Dynamics says the Boston trial will guide changes to Spot’s hardware and software. It expects driver training to begin in early 2027 and anticipates broader deployment later in the year.",
+        "A useful measure will be how many parcels a driver can deliver over a whole route with Spot aboard. That includes the stops where the robot can help, the time it spends getting back to the van and the calls a driver has to make when a path or a drop point changes. If the trial shows that the robot consistently gives drivers time back across a real shift, Veho will have a reason to make room for it in more vehicles."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Boston Dynamics and Veho partnership announcement",
+      "url": "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/"
+    },
+    {
+      "label": "The Boston Globe on the residential tests and Spot’s parcel platform",
+      "url": "https://www.bostonglobe.com/2026/12/15/business/boston-dynamics-spot-delivery/"
+    },
+    {
+      "label": "Boston Dynamics on the delivery prototype and parcel handling",
+      "url": "https://bostondynamics.com/blog/bridging-the-porch-gap/"
+    },
+    {
+      "label": "Yonhap News Agency on the partnership and rollout plans",
+      "url": "https://en.yna.co.kr/view/AEN20261216006700320"
+    },
+    {
+      "label": "Veho’s announcement of the Austin trial with RIVR",
+      "url": "https://www.shipveho.com/blog/veho-x-rivr-bringing-ai-powered-robots-to-parcel-delivery"
+    },
+    {
+      "label": "Amazon’s December field test in Austin",
+      "url": "https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation"
+    }
+  ],
+  "taxonomy": {
+    "primaryIndustry": "warehousing-logistics",
+    "technologies": [
+      "quadruped-robotics",
+      "robot-software"
+    ],
+    "applications": [
+      "autonomous-delivery"
+    ]
+  }
+},
+{
   "slug": "daimon-robotics-tactile-funding",
   "title": "Daimon raises fresh capital to teach robots what touch means",
   "summary": "The Shenzhen robotics company raised several hundred million yuan. It plans to build a larger training model that uses touch to help a robot adjust its grip or feel when a part is seated.",
