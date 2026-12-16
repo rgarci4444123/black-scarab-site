@@ -1,0 +1,46 @@
+.scope :global(.article-header .hero.weekly-cover > img) {
+  aspect-ratio: 73 / 34;
+  object-fit: cover;
+  object-position: center 15%;
+}
+
+.scope :global(.issue-nine-figure) {
+  margin: 34px 0 16px;
+  overflow: hidden;
+  border: 1px solid #e9edf0;
+  border-radius: 18px;
+  background: #fff;
+  scroll-margin-top: 80px;
+  break-inside: avoid;
+}
+
+.scope :global(.issue-nine-figure picture),
+.scope :global(.issue-nine-figure img) {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+
+.scope :global(.article-section > ul) {
+  padding-inline-start: 1.25em;
+}
+
+.scope :global(.article-section > ul > li) {
+  margin-block: 0.7em;
+}
+
+@media (max-width: 640px) {
+  .scope :global(.article-header .hero.weekly-cover > img) {
+    aspect-ratio: 1672 / 941;
+  }
+
+  .scope :global(.issue-nine-figure) {
+    margin: 28px -10px 14px;
+    border-radius: 15px;
+  }
+}
+.scope :global(.article-section a) { color:#006f96; text-decoration:underline; text-decoration-color:#9ac3d3; text-underline-offset:3px }
+.scope :global(.issue-nine-figure) { margin-bottom:30px }
+.scope :global(.article-body .sources p) {font-size:14px;line-height:1.58;color:#58616a;margin-bottom:12px}
+.scope :global(.article-body .sources a) {display:inline}
