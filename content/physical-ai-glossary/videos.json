@@ -456,6 +456,18 @@
       "upload_date": "2026-12-05T12:00:21-08:00",
       "duration_seconds": 162,
       "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/robotics"
+    },
+    "1yOOS-iSax0": {
+      "youtube_video_id": "1yOOS-iSax0",
+      "channel_id": "UCYoG0I-DRTh7L643YZeVRyQ",
+      "privacyStatus": "public",
+      "embeddable": true,
+      "title": "How Accelerometers Turn Motion Into Measurements",
+      "description": "https://www.blackscarab.ai/resources/physical-ai-glossary/accelerometer\n\nAn accelerometer is a sensor that measures acceleration, helping a machine detect changes in movement, vibration, impacts, and orientation relative to gravity.\n\nChapters\n00:00 Measuring acceleration\n00:33 A tiny moving mass\n01:05 Gravity and tilt\n01:33 Combine the sensors\n02:08 Vibration as evidence\n\nSources\nAnalog Devices — Accelerometers and Gyroscopes\nhttps://www.analog.com/en/resources/product-faqs/adis16260.html\nPCB Piezotronics: Introduction to MEMS Accelerometers\nhttps://www.pcb.com/resources/technical-information/mems-accelerometers\nAnalog Devices: ADXL203\nhttps://www.analog.com/en/products/adxl203.html\nNXP: Tilt Sensing Using a Three-Axis Accelerometer\nhttps://www.nxp.com.cn/docs/en/application-note/AN3461.pdf",
+      "thumbnail_url": "https://i.ytimg.com/vi/1yOOS-iSax0/maxresdefault.jpg",
+      "upload_date": "2026-12-16T07:00:38-08:00",
+      "duration_seconds": 167,
+      "glossary_url": "https://www.blackscarab.ai/resources/physical-ai-glossary/accelerometer"
     }
   }
 }

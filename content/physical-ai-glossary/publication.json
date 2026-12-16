@@ -663,7 +663,7 @@
         }
       },
       "publishedAt": "2026-11-13T18:29:33.182Z",
-      "modifiedAt": null,
+      "modifiedAt": "2026-12-16T17:07:44.654Z",
       "relatedLinks": [
         {
           "label": "Gyroscope",
@@ -681,7 +681,8 @@
           "label": "Condition Monitoring",
           "targetId": "BSG-047"
         }
-      ]
+      ],
+      "youtube_video_id": "1yOOS-iSax0"
     },
     "BSG-004": {
       "status": "published",
