@@ -56,7 +56,7 @@ export default function NewsPage() {
                     href={`/news/${update.slug}`}
                     className={
                       update.image
-                        ? "group relative aspect-[4/3] overflow-hidden rounded-[18px] bg-[#dde7d7]"
+                        ? `group relative overflow-hidden rounded-[18px] bg-[#dde7d7] ${update.cardImageAspect === "wide" ? "aspect-video" : "aspect-[4/3]"}`
                         : "group flex aspect-[4/3] flex-col justify-between overflow-hidden rounded-[18px] bg-[#111810] p-6 text-white"
                     }
                     aria-label={`Read ${update.title}`}

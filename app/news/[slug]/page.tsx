@@ -12,6 +12,7 @@ import { PeerFinancials, MarketRevenue } from "@/components/agility-news-visuals
 import {
   getNewsUpdateBySlug,
   newsUpdates,
+  type NewsComparisonTable,
   type NewsUpdate,
 } from "@/lib/news";
 import { authorLinkedInUrl, authorPortraitSrc } from "@/lib/site-author";
@@ -46,6 +47,29 @@ function renderParagraph(paragraph: string): ReactNode {
   if (cursor === 0) return paragraph;
   parts.push(paragraph.slice(cursor));
   return parts;
+}
+
+function ComparisonTable({ table, heading }: { table: NewsComparisonTable; heading: string }) {
+  return (
+    <div className="overflow-hidden rounded-2xl border border-[#d9e4d3]">
+      <table aria-label={heading} className="w-full table-fixed border-collapse text-left text-sm leading-5 text-[#374235] sm:text-base">
+        <thead className="bg-[#eef4ea] text-[#253927]">
+          <tr>
+            <th scope="col" className="w-1/2 px-3 py-3 font-semibold sm:px-4">{table.headers[0]}</th>
+            <th scope="col" className="px-3 py-3 text-right font-semibold sm:px-4">{table.headers[1]}</th>
+          </tr>
+        </thead>
+        <tbody className="divide-y divide-[#d9e4d3]">
+          {table.rows.map(([label, value]) => (
+            <tr key={label}>
+              <th scope="row" className="px-3 py-3 font-medium sm:px-4">{label}</th>
+              <td className="whitespace-nowrap px-3 py-3 text-right tabular-nums sm:px-4">{value}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
 }
 
 function getFallbackSocialImage() {
@@ -225,6 +249,7 @@ export default async function NewsArticlePage({ params }: Props) {
                         {section.paragraphs.map((paragraph, paragraphIndex) => (
                           <Fragment key={paragraph}>
                             <p>{renderParagraph(paragraph)}</p>
+                            {section.table?.afterParagraph === paragraphIndex ? <ComparisonTable table={section.table} heading={section.heading} /> : null}
                             {paragraphIndex === section.visualAfterParagraph && section.visual === "agility-financials" ? <PeerFinancials /> : null}
                             {paragraphIndex === section.visualAfterParagraph && section.visual === "agility-revenue-applications" ? <MarketRevenue /> : null}
                           </Fragment>

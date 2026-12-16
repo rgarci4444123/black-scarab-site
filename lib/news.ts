@@ -4,12 +4,19 @@ export type NewsSource = {
   url: string;
 };
 
+export type NewsComparisonTable = {
+  afterParagraph: number;
+  headers: [string, string];
+  rows: [string, string][];
+};
+
 export type NewsSection = {
   heading: string;
   paragraphs: string[];
   image?: { src: string; alt: string; caption: string; width: number; height: number; };
   visual?: "agility-financials" | "agility-revenue-applications";
   visualAfterParagraph?: number;
+  table?: NewsComparisonTable;
 };
 
 export type NewsUpdate = {
@@ -30,6 +37,7 @@ export type NewsUpdate = {
   image?: string;
   imageAlt?: string;
   imageCaption?: string;
+  cardImageAspect?: "wide";
   readingTime: string;
   keyPoints: string[];
   sections: NewsSection[];
@@ -37,6 +45,170 @@ export type NewsUpdate = {
 };
 
 export const newsUpdates: NewsUpdate[] = [
+{
+  "slug": "physical-intelligence-pi1",
+  "title": "Physical Intelligence unveils π₁ for longer robot tasks",
+  "summary": "Physical Intelligence's latest AI model brings robots closer to performing complex physical tasks through written instructions, much like we use AI assistants today.",
+  "category": "Technology",
+  "publishedDate": "2026-12-16",
+  "publishedLabel": "December 16, 2026",
+  "publishedAt": "2026-12-16T16:13:42-05:00",
+  "taxonomy": {
+    "primaryIndustry": "cross-industry",
+    "technologies": [
+      "foundation-models",
+      "embodied-ai",
+      "manipulation"
+    ],
+    "applications": [
+      "assembly",
+      "packaging",
+      "household-tasks"
+    ]
+  },
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "image": "/images/news/physical-intelligence-pi1.png",
+  "imageAlt": "An illustration of a robot pouring olive oil over vegetables beside a recipe prompt and a checklist.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "cardImageAspect": "wide",
+  "readingTime": "3 min read",
+  "keyPoints": [
+    "Physical Intelligence introduced π₁ (Pi-1) on December 16, allowing robots to follow longer and more detailed instructions.",
+    "The model learns from actual robot movements alongside text, images and video.",
+    "After additional training, robots prepared meals, assembled electrical components and packed hardware kits. The kit packing experiment ran for approximately five consecutive hours."
+  ],
+  "sections": [
+    {
+      "heading": "What if programming a robot was as simple as writing a prompt?",
+      "paragraphs": [
+        "AI coding assistants have changed how people build software. Instead of writing every line of code, users can describe what they want to build and let AI figure out how to do it.",
+        "Physical Intelligence wants to bring that same experience to the physical world.",
+        "In one of its [latest demonstrations](https://www.pi.website/blog/pi1), a robot receives a written recipe for preparing a roasted vegetable dish. It cuts the ingredients, mixes them, adds seasoning and places them in the oven.",
+        "The robot performs the task in an unfamiliar kitchen, using cookware and a combination of ingredients it had not encountered during training.",
+        "Rather than programming each individual movement, the user describes the desired outcome. The robot works out the steps needed to achieve it."
+      ]
+    },
+    {
+      "heading": "How much better is Pi-1?",
+      "paragraphs": [
+        "Physical Intelligence evaluated its models using more than 300 instructions and conducted over 10,000 trials.",
+        "To measure improvement, the company used the time it takes an expert human to complete a task while controlling the same robot.",
+        "Longer tasks generally involve more steps, decisions and opportunities to make mistakes.",
+        "Eight months ago, Physical Intelligence's best model could complete approximately half the steps of a task that took an expert 39 seconds. Its latest model reaches that same level of progress on tasks that take an expert nearly seven minutes.",
+        "This represents a more than tenfold improvement in the measured task horizon, not an increase in the time the robot takes to perform its work."
+      ],
+      "table": {
+        "afterParagraph": 2,
+        "headers": [
+          "Model",
+          "Task duration at 50% progress"
+        ],
+        "rows": [
+          [
+            "π₀.₅",
+            "8 seconds"
+          ],
+          [
+            "π₀.₇",
+            "39 seconds"
+          ],
+          [
+            "π₁ (early version)",
+            "1 min 11 sec"
+          ],
+          [
+            "π₁ (second version)",
+            "2 min 10 sec"
+          ],
+          [
+            "π₁ (latest version)",
+            "6 min 53 sec"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Why physical experience matters",
+      "paragraphs": [
+        "Reading a book about swimming is different from learning how to swim. The same principle applies to robots.",
+        "An AI model can understand how to assemble an electronic component without knowing how to physically handle the wires, position the tools or recover from a mistake.",
+        "Unlike approaches that adapt existing language and vision models to control robots, Physical Intelligence trains π₁ with robot movements from the beginning.",
+        "The company also tested two leading general-purpose AI models.",
+        "Although the general-purpose models understood the instructions, they struggled with precise physical movements.",
+        "This suggests that real-world physical experience could become one of the most valuable resources in the Physical AI industry."
+      ],
+      "table": {
+        "afterParagraph": 3,
+        "headers": [
+          "AI model",
+          "Task duration at 50% progress"
+        ],
+        "rows": [
+          [
+            "Anthropic's Fable 5.2",
+            "20 seconds"
+          ],
+          [
+            "OpenAI's GPT-6.2 Astra",
+            "32 seconds"
+          ],
+          [
+            "Physical Intelligence's π₁",
+            "6 min 53 sec"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "What this means for manufacturing",
+      "paragraphs": [
+        "One of the biggest barriers to industrial automation is the cost and complexity of programming robots for specific jobs.",
+        "For a factory producing millions of identical products, that investment makes sense. For a smaller manufacturer producing hundreds of different products in small quantities, it is much harder to justify.",
+        "Imagine a manufacturer being able to change a robot's assignment simply by providing new assembly instructions, rather than hiring an engineer to reprogram it every time.",
+        "Physical Intelligence is already demonstrating early versions of this concept. In one experiment, a robot packed hardware kits for approximately five hours, checking quantities with a scale and correcting its own mistakes.",
+        "The company is also making its models available to selected partners through its Pi API."
+      ]
+    },
+    {
+      "heading": "From programming to prompting",
+      "paragraphs": [
+        "Robots are still far from being able to reliably perform any task we give them. Physical Intelligence's more advanced demonstrations required additional training, and many tasks remain unfinished during testing.",
+        "However, the direction of the technology is becoming clearer.",
+        "Just as AI coding assistants are making software development accessible to people who do not know how to code, robot foundation models could make industrial automation accessible to businesses that cannot afford dedicated robotics engineers.",
+        "The opportunity is not simply to build better robots. It is to make robots easier for everyone to use."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Physical Intelligence’s December 16 announcement, demonstrations and benchmark",
+      "url": "https://www.pi.website/blog/pi1"
+    },
+    {
+      "label": "Physical Intelligence’s π₁ technical report",
+      "url": "https://www.pi.website/download/pi1.pdf"
+    },
+    {
+      "label": "Physical Intelligence’s original benchmark graphic",
+      "url": "https://pbs.twimg.com/media/HZq7Ge9aUAA-YfG?format=jpg&name=4096x4096"
+    },
+    {
+      "label": "Physical Intelligence’s October announcement of the Pi API beta",
+      "url": "https://www.pi.website/blog/api-beta"
+    },
+    {
+      "label": "Fortune’s reporting on the π₁ announcement",
+      "url": "https://fortune.com/2026/12/16/physical-intelligence-unveils-a-new-robot-brain-as-openais-skydive-fuels-talk-of-a-chatgpt-moment-for-robotics/"
+    },
+    {
+      "label": "Unite.AI’s coverage of Physical Intelligence’s training approach",
+      "url": "https://www.unite.ai/pi-1-puts-robot-actions-at-the-center-of-foundation-model-training/"
+    }
+  ]
+},
 {
   "slug": "drone-volt-power-line-splice-order",
   "title": "Drone Volt wins an order to inspect more than 150 power line joints",
