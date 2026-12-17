@@ -154,8 +154,8 @@ export default function HomePage() {
     },
     {
       eyebrow: "Latest podcast",
-      title: "TerraFirma’s $290M Raise + Cognex Buys RealSense + Mitsubishi Connects Robots to Elevators",
-      href: "https://open.spotify.com/episode/1ocEA5VoLtMiq4dhMCxrJ2",
+      title: "Physical Intelligence’s Breakthrough + China’s Robotics Boom + What’s Ahead for Physical AI in 2027",
+      href: "https://open.spotify.com/episode/78AX6Cj7ywQzoZxwIZB5p5",
       image: "/images/podcast/black-scarab-physical-ai-weekly-homepage.jpg",
       imageAlt: "Black Scarab Physical AI Weekly podcast cover",
       cta: "Listen on Spotify",
