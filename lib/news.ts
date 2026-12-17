@@ -46,6 +46,143 @@ export type NewsUpdate = {
 
 export const newsUpdates: NewsUpdate[] = [
 {
+  "slug": "gxo-locus-reebok",
+  "title": "GXO deploys 38 Locus Robotics AMRs to fulfill Reebok orders in Europe",
+  "summary": "The deployment highlights how logistics companies can automate specific warehouse tasks without replacing entire workflows.",
+  "category": "Deployment",
+  "publishedDate": "2026-12-17",
+  "publishedLabel": "December 17, 2026",
+  "publishedAt": "2026-12-17T13:15:02-05:00",
+  "taxonomy": {
+    "primaryIndustry": "warehousing-logistics",
+    "technologies": [
+      "autonomous-mobile-robots",
+      "robot-software"
+    ],
+    "applications": [
+      "warehouse-picking",
+      "material-handling"
+    ]
+  },
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "image": "/images/news/gxo-locus-reebok.png",
+  "imageAlt": "Workers and turquoise robots move orange shoeboxes through warehouse aisles inside the sole of a sneaker.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "cardImageAspect": "wide",
+  "readingTime": "3 min read",
+  "keyPoints": [
+    "GXO deployed 38 autonomous mobile robots (AMRs) at its warehouse in Roermond, the Netherlands, serving Reebok’s European operating partner, GB Brands.",
+    "Thirty robots assist with order picking, while eight help manage inventory and replenish shelves.",
+    "The robots work alongside employees across a 4,800-square-meter picking area.",
+    "Locus Robotics offers its robots through a subscription model, lowering the upfront cost of warehouse automation."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "GXO Logistics announced on December 16 that it is using 38 autonomous mobile robots from Locus Robotics to fulfill Reebok orders at its warehouse in Roermond, the Netherlands.",
+        "Rather than automating the entire warehouse, GXO is targeting two specific tasks: collecting products for customer orders and keeping picking shelves stocked."
+      ]
+    },
+    {
+      "heading": "Automating more than order picking",
+      "paragraphs": [
+        "A single version of Reebok’s Club C 85 sneaker comes in 19 different sizes, each with its own inventory count.",
+        "If a popular size runs out on a picking shelf, an order can be delayed even when additional pairs are available elsewhere in the warehouse.",
+        "Eight of GXO’s robots help address this problem by assisting workers with moving inventory from storage to picking locations. The remaining 30 help employees collect products for customer orders.",
+        "The distinction is important. Making workers faster at picking products offers limited benefits if the products they need are not readily available."
+      ]
+    },
+    {
+      "heading": "Two approaches to warehouse automation",
+      "paragraphs": [
+        "Locus robots navigate the warehouse independently, carrying products between workers. Instead of walking across multiple aisles to collect an entire order, employees can focus on picking items within smaller areas while robots handle the transportation.",
+        "But this is not the only approach GXO is taking.",
+        "In 2024, the company reported deploying approximately 500 robots at a French warehouse serving a sporting goods retailer. These robots move 70,000 storage bins, bringing merchandise directly to employees at picking stations.",
+        "The difference is that the French system brings inventory to workers, while the Dutch system moves orders between workers.",
+        "Both approaches aim to reduce unnecessary walking, but mobile robots like those from Locus can offer companies a more flexible way to introduce automation into existing warehouse layouts without extensive infrastructure changes."
+      ]
+    },
+    {
+      "heading": "The intelligence behind the robots",
+      "paragraphs": [
+        "Locus Robotics uses LocusONE, a proprietary AI-powered platform that coordinates workers, robots and warehouse tasks in real time. The software determines which tasks robots should perform, optimizes their routes and coordinates the fleet as order volumes change.",
+        "The company's Origin robot, designed for collaborative order picking, uses cameras and sensors to navigate its surroundings. It can carry up to 36 kilograms, operate for up to 14 hours and recharge in approximately 50 minutes.",
+        "Unlike general-purpose robots, these machines are designed to perform a narrow set of tasks within a structured environment.",
+        "GXO has not disclosed the specific robot models deployed in Roermond, while details about the underlying AI models and onboard processors remain unconfirmed."
+      ]
+    },
+    {
+      "heading": "How much does warehouse automation cost?",
+      "paragraphs": [
+        "Rather than requiring customers to purchase its robots upfront, Locus Robotics offers a Robots-as-a-Service (RaaS) subscription that includes hardware, software, maintenance and ongoing support.",
+        "Independent research firm Sacra estimates that the service costs approximately $2,000 per robot per month. At that rate, a fleet of 38 robots would cost around $76,000 per month, or $912,000 annually, excluding initial setup fees.",
+        "While GXO has not disclosed its actual contract terms, the subscription model is particularly interesting for logistics companies that experience significant changes in demand throughout the year.",
+        "Instead of making large upfront investments in permanent automation infrastructure, warehouse operators can expand their robotic fleets as their needs grow."
+      ]
+    },
+    {
+      "heading": "Automation, one task at a time",
+      "paragraphs": [
+        "Much of the attention surrounding Physical AI focuses on humanoid robots and fully autonomous facilities. However, deployments like GXO’s illustrate a more incremental path to adoption.",
+        "A robot does not need to identify, grasp and package a pair of sneakers to create economic value. Simply transporting products between employees can reduce the time workers spend walking and allow them to focus on other tasks.",
+        "For logistics companies, this could mean processing more orders with the same workforce, responding to seasonal demand more efficiently and introducing automation without rebuilding entire facilities.",
+        "GXO has not disclosed productivity improvements, cost savings or the expected return on investment for the Roermond deployment.",
+        "Nevertheless, the deployment illustrates an important principle: companies do not need to wait for robots capable of doing everything. They can begin generating value by automating individual tasks today and expand as the technology improves."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "GXO Logistics, the Roermond deployment for GB Brands",
+      "url": "https://gxo.com/news_article/locus-robotics-boost-productivity-in-the-netherlands/"
+    },
+    {
+      "label": "Warehouse Totaal, reporting from the Netherlands on the 38 robots",
+      "url": "https://www.warehousetotaal.nl/automatisering-en-robotisering/robotica/reebok-en-gxo-zetten-38-robots-in-voor-logistieke-operatie-in-roermond/146870/"
+    },
+    {
+      "label": "Reebok France, Club C 85 size options",
+      "url": "https://www.reebok.eu/en-fr/products/club-c-85-unisex-sneaker-100229839-2671"
+    },
+    {
+      "label": "Locus Robotics, how workers and robots share warehouse tasks",
+      "url": "https://locusrobotics.com/platform/how-it-works/"
+    },
+    {
+      "label": "Locus Robotics, how one worker picks for several robots",
+      "url": "https://locusrobotics.com/wp-content/uploads/2023/10/LR-eBook-Multi-Bot-Fulfillment.pdf#page=7"
+    },
+    {
+      "label": "GXO Logistics, the sporting goods warehouse in France",
+      "url": "https://gxo.com/news_article/gxo-deploys-large-scale-robotics-solution-in-europe/"
+    },
+    {
+      "label": "Reebok Europe, the role of GB Brands in delivery",
+      "url": "https://www.reebok.eu/pages/terms-conditions"
+    },
+    {
+      "label": "Locus Robotics, how LocusONE assigns work and coordinates the fleet",
+      "url": "https://locusrobotics.com/platform/locusone/"
+    },
+    {
+      "label": "Locus Robotics, Origin specifications and navigation",
+      "url": "https://locusrobotics.com/platform/locus-origin/"
+    },
+    {
+      "label": "Locus Robotics, subscription coverage, annual billing and setup fees",
+      "url": "https://locusrobotics.com/why-locus-robotics/robots-as-a-service/"
+    },
+    {
+      "label": "Sacra, estimated subscription cost per robot",
+      "url": "https://sacra.com/c/locus-robotics/"
+    }
+  ]
+},
+{
   "slug": "us-drone-tariff-relief",
   "title": "Drone makers can seek temporary tariff relief while building U.S. factories",
   "summary": "Commerce will use each plant’s projected annual output to limit how much a manufacturer can import without paying tariffs of up to 100%.",
