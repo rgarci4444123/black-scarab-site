@@ -46,6 +46,107 @@ export type NewsUpdate = {
 
 export const newsUpdates: NewsUpdate[] = [
 {
+  "slug": "us-drone-tariff-relief",
+  "title": "Drone makers can seek temporary tariff relief while building U.S. factories",
+  "summary": "Commerce will use each plant’s projected annual output to limit how much a manufacturer can import without paying tariffs of up to 100%.",
+  "category": "Policy",
+  "publishedDate": "2026-12-17",
+  "publishedLabel": "December 17, 2026",
+  "publishedAt": "2026-12-17T12:42:24-05:00",
+  "taxonomy": {
+    "primaryIndustry": "manufacturing",
+    "technologies": [
+      "drones"
+    ],
+    "applications": [
+      "robot-manufacturing"
+    ]
+  },
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "image": "/images/news/us-drone-tariff-relief.png",
+  "imageAlt": "A crane lowers a propeller onto a giant drone whose body is the steel frame of a factory.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "cardImageAspect": "wide",
+  "readingTime": "3 min read",
+  "keyPoints": [
+    "Commerce began accepting applications from drone and component manufacturers on December 15.",
+    "Companies can propose a new U.S. factory or an upgrade to an existing one.",
+    "Manufacturers must commit to construction before January 20, 2029, and report progress every six months."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "On December 15, the U.S. Department of Commerce began taking applications from drone and component makers seeking tariff relief while they build, expand or renovate U.S. factories.",
+        "For a manufacturer that imports drones equipped with thermal cameras, the savings could equal the entire value of a shipment.",
+        "To get relief, a manufacturer has to convince Commerce that its U.S. factory can produce the quantities it promises. The department will use the plant’s expected annual output to decide how much the company can bring into the country under the agreement."
+      ]
+    },
+    {
+      "heading": "How a thermal camera changes the tariff",
+      "paragraphs": [
+        "Imagine two shipments of small drones. Each shipment has a customs value of $100,000, the amount used to calculate the tariff. All the aircraft have a maximum takeoff weight of 25 kilograms or less, about 55 pounds.",
+        "The first shipment carries drones with standard video cameras. The second carries drones with thermal cameras, which show differences in temperature.",
+        "Under the standard rates that took effect on September 3, the first shipment would face a 25% tariff, or $25,000. The second would face a 100% tariff, or $100,000. That is a $75,000 difference for two shipments worth the same amount.",
+        "The example assumes both shipments face the full rates. Some imports qualify for lower rates or a later start date. The 100% rate also applies to drones above the weight threshold, docking stations and certain components.",
+        "President Donald Trump set those rates in August under Section 232, a provision of U.S. trade law that allows the government to restrict imports on national security grounds. The same order gave Commerce the power to offer manufacturers temporary relief from those duties."
+      ]
+    },
+    {
+      "heading": "How much can a factory make?",
+      "paragraphs": [
+        "Manufacturers apply by email to the Bureau of Industry and Security, part of the Commerce Department. For a factory expansion or renovation, the bureau asks how many units of each product the plant makes each year and how many it expects to make once the work is done.",
+        "Consider a manufacturer that already assembles drones in the United States but imports the docking stations where they land and recharge. It plans to add a production line for those stations.",
+        "The company would need to explain how many docks the new line could make each year and how many it wants to import while crews install the line. The application also asks who will import the docks, where they come from and which overseas factory makes them.",
+        "The manufacturer must commit to construction before January 20, 2029. Commerce asks for a start date, a completion date and an estimate of how quickly production will grow.",
+        "Reviewers can compare that schedule with the company’s spending plans. If the factory is supposed to turn out docks in the spring but the budget puts the machinery purchase in the following fall, the dates will be hard to defend."
+      ]
+    },
+    {
+      "heading": "The timing can change the savings",
+      "paragraphs": [
+        "Commerce can approve a plan, ask for more information or make approval depend on changes. As DroneXL points out, the department faces no deadline for a decision.",
+        "A manufacturer placing an overseas order while its application is pending could owe the full tariff if the shipment arrives before approval.",
+        "During construction, the agreement can waive Section 232 duties on covered drones and parts as well as the equipment needed to make them. U.S. Customs and Border Protection applies the relief when the importer files the shipment paperwork. Other restrictions on what can enter the country still apply.",
+        "For the dock maker, the tricky stretch could come just after construction. The line might be ready to run in June but take until September to make enough docks to fill customer orders. The agreement ties relief to construction, so the company could face tariffs again on the docks it imports over the summer."
+      ]
+    },
+    {
+      "heading": "What to watch in February",
+      "paragraphs": [
+        "A 25% tariff is scheduled to take effect on another group of drone components on February 9, 2027. For manufacturers that rely on those parts, an agreement in place by then could lower the cost of supplying an existing assembly line while they build a new one.",
+        "Companies that secure a deal must report costs and progress twice a year. Commerce generally expects an independent auditor to certify those reports and can withdraw relief if a company misses its milestones.",
+        "For the dock maker, the best measure of the project comes after the tariff break ends. How many customer orders can the new line fill without another shipment from overseas?"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "U.S. Department of Commerce, December 15 application procedures",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25491.htm"
+    },
+    {
+      "label": "White House, Proclamation 11055 on drone imports",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/08/adjusting-imports-of-unmanned-aircraft-systems-and-unmanned-aircraft-systems-components-into-the-united-states/"
+    },
+    {
+      "label": "U.S. Customs and Border Protection, tariff rates and product categories",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4281ea7"
+    },
+    {
+      "label": "KPMG, analysis of the application requirements",
+      "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/12/us-bis-uas-section-232-tariff-adjustments.html"
+    },
+    {
+      "label": "DroneXL, reporting on the timing of Commerce decisions",
+      "url": "https://dronexl.co/2026/12/13/commerce-drone-tariff-onshoring-agreements-section-232/"
+    }
+  ]
+},
+{
   "slug": "physical-intelligence-pi1",
   "title": "Physical Intelligence unveils π₁ for longer robot tasks",
   "summary": "Physical Intelligence's latest AI model brings robots closer to performing complex physical tasks through written instructions, much like we use AI assistants today.",
