@@ -46,6 +46,113 @@ export type NewsUpdate = {
 
 export const newsUpdates: NewsUpdate[] = [
 {
+  "slug": "agility-digit-air-force-inspection",
+  "title": "Agility’s Digit is set to join a US Air Force aircraft inspection team",
+  "summary": "Asylon Robotics wants one person to oversee at least five robots in a Georgia aircraft depot, including a humanoid that can use its hands.",
+  "category": "Robotics",
+  "publishedDate": "2026-12-18",
+  "publishedLabel": "December 18, 2026",
+  "publishedAt": "2026-12-18T16:01:09-05:00",
+  "taxonomy": {
+    "primaryIndustry": "defense-aerospace",
+    "technologies": [
+      "humanoid-robotics",
+      "drones",
+      "robot-software"
+    ],
+    "applications": [
+      "inspection"
+    ]
+  },
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "image": "/images/news/agility-digit-air-force-inspection.png",
+  "imageAlt": "A drone hovers near the nose of a transport plane as a humanoid and a four legged robot approach.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "cardImageAspect": "wide",
+  "readingTime": "3 min read",
+  "keyPoints": [
+    "The US Air Force awarded Asylon nearly $2 million for an 18 month research project.",
+    "Asylon says its Guardian drones and DroneDog robots already work together at Robins Air Force Base.",
+    "The companies aim to cut the time it takes to finish individual tasks by up to 50%."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Agility Robotics president Daniel Diez told investors on December 16 that Asylon Robotics is the new customer bringing Digit to a US Air Force aircraft inspection program in Georgia.",
+        "Asylon already has two ways to get a camera close to a plane at Robins Air Force Base. A Guardian drone can fly above a wing while a DroneDog robot walks underneath. What Asylon wants from Digit, Agility’s humanoid, is a pair of hands.",
+        "On December 1, the Air Force awarded Asylon $1,999,698 for an 18 month research project to coordinate different kinds of robots. Two days later, Asylon and Agility announced plans to add Digit to the inspection team at the Warner Robins Air Logistics Complex.",
+        "For Agility, the deal shows how it can reach a new industry through a company that already serves it. In the same update, Agility said it had signed agreements this year to put robots at eight new customer sites across its business. Five of those agreements date from early October or later."
+      ]
+    },
+    {
+      "heading": "From a warehouse to a hangar",
+      "paragraphs": [
+        "At a warehouse in Flowery Branch, Georgia, Digit already works alongside other machines. The robot picks up plastic bins and places them on a conveyor. GXO Logistics, which runs the warehouse, said in October that Digit had moved more than 100,000 bins there.",
+        "That job gives the warehouse a simple way to count how much work the robot gets done. At Robins, the value of an extra pair of hands depends in part on what the other machines can already do.",
+        "Asylon won a separate Air Force contract in July to develop a system for visual inspections. The company says its drones and ground robots now work together at the depot under that program.",
+        "Asylon designed its DroneIQ software to bring photographs and laser measurements together on one screen. A technician reviewing a close view of a panel could use a 3D model of the aircraft to see where that panel sits on the plane.",
+        "Consider a photo that shows a dark line on a panel. A technician might want a second look from another angle to see whether the line is a scratch or a shadow. If the drone can get that picture on its own, sending a humanoid adds little.",
+        "Now imagine the technician needs someone to hold a light in a particular spot while the camera moves. That is the kind of job where a robot with arms could save a person a trip out to the aircraft."
+      ]
+    },
+    {
+      "heading": "One person supervising five robots",
+      "paragraphs": [
+        "Asylon plans to connect Digit to DroneIQ and build software that uses AI to help decide which robot should take each assignment. The companies want one operator to direct at least five machines and let them carry out their tasks on their own.",
+        "The operator’s workload could change quickly if two robots need help at once. If the operator has to guide one machine through a tricky movement, how long does the other spend waiting? Tracking how often that happens and how long it lasts would help the Air Force judge how many robots one person can manage.",
+        "Asylon and Agility want to cut the time it takes to complete individual tasks by up to 50%. Diez also described a broader ambition on the call. He wants inspections that take days or even weeks to fit into a few hours.",
+        "The difference comes down to how much of an inspection the robots can handle. Even if a crew could photograph a plane in half the usual time, it might still spend most of the day examining what the pictures show."
+      ]
+    },
+    {
+      "heading": "What happens after the photos",
+      "paragraphs": [
+        "In May, the Air Force described how specialists at Robins look for damage that can be hard to see. Inspector Ben Wheeler said his team sends sound waves through metal to find hidden cracks. A fluorescent dye can also make tiny flaws stand out.",
+        "Engineers use those findings to decide how to address the damage. The sooner a technician gets a clear picture of a suspect area, the sooner the crew can decide whether to bring in a specialist.",
+        "The most useful comparison at Robins would be to give Asylon’s existing robots the same inspection job twice, once with Digit and once without it. How often did a technician have to walk back to the aircraft, and how long did it take to get an answer the crew could use?"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Agility Robotics on its December 16 business update",
+      "url": "https://investors.agilityrobotics.com/news-releases/news-release-details/agility-robotics-highlights-growing-commercial-momentum-and"
+    },
+    {
+      "label": "Daniel Diez on Asylon’s role in the investor call transcript",
+      "url": "https://stockanalysis.com/stocks/aglt/transcripts/839654-investor-update/"
+    },
+    {
+      "label": "Air Force award notice reproduced by HigherGov",
+      "url": "https://www.highergov.com/contract-opportunity/award-notice-sbir-p-00000-award-fa857127c0008-asylon-inc-8e719/"
+    },
+    {
+      "label": "Asylon and Agility on the planned trial at Robins",
+      "url": "https://asylonrobotics.com/company/news/asylon-air-force-contract-agility-humanoid-aircraft-inspections/"
+    },
+    {
+      "label": "Asylon on the existing visual inspection program",
+      "url": "https://asylonrobotics.com/company/news/asylon-awarded-phase-iii-u-s-air-force-aircraft-inspection-contract/"
+    },
+    {
+      "label": "GXO Logistics on Digit’s warehouse work in Georgia",
+      "url": "https://investors.gxo.com/news-releases/news-release-details/gxo-and-agility-robotics-expand-partnership-accelerate"
+    },
+    {
+      "label": "78th Air Base Wing on how inspectors find hidden damage",
+      "url": "https://www.dvidshub.net/news/printable/565755"
+    },
+    {
+      "label": "Embodied Wire on the two Air Force contracts",
+      "url": "https://embodiedwire.com/agility-digit-air-force-robins-aircraft-inspections"
+    }
+  ]
+},
+{
   "slug": "arm-anthropic-model-hardware-standard",
   "title": "Arm helps Anthropic bring its hardware standard to more factory devices",
   "summary": "Universal Robots has already used Claude to coordinate four robot arms. Arm’s contribution could help the same AI agent work with cameras and sensors from other manufacturers.",
