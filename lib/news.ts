@@ -46,6 +46,116 @@ export type NewsUpdate = {
 
 export const newsUpdates: NewsUpdate[] = [
 {
+  "slug": "arm-anthropic-model-hardware-standard",
+  "title": "Arm helps Anthropic bring its hardware standard to more factory devices",
+  "summary": "Universal Robots has already used Claude to coordinate four robot arms. Arm’s contribution could help the same AI agent work with cameras and sensors from other manufacturers.",
+  "category": "Technology",
+  "publishedDate": "2026-12-18",
+  "publishedLabel": "December 18, 2026",
+  "publishedAt": "2026-12-18T15:42:19-05:00",
+  "taxonomy": {
+    "primaryIndustry": "manufacturing",
+    "technologies": [
+      "industrial-robotics",
+      "robot-software",
+      "machine-vision"
+    ],
+    "applications": [
+      "robot-commissioning",
+      "quality-control"
+    ]
+  },
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "image": "/images/news/arm-anthropic-model-hardware-standard.png",
+  "imageAlt": "Red circuit traces connect an industrial camera to a chip in a blue robot arm.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "cardImageAspect": "wide",
+  "readingTime": "3 min read",
+  "keyPoints": [
+    "Arm contributed software that lets an AI agent find equipment on a network and see what each device can do.",
+    "Anthropic says a temperature sensor can now answer a request directly from its own chip.",
+    "Universal Robots plans to offer AI control through its PolyScope X software. The standard remains in a limited research preview."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Arm and Anthropic said on December 16 that they have extended the Model Hardware Standard so an AI agent can find and operate devices from different manufacturers across a factory network.",
+        "Anthropic, the company behind Claude, first invited researchers and manufacturers to test the standard in August. This week it named Arm as one of its main developers. The British chip designer has spent the past year working on the project with Anthropic and the Howard Hughes Medical Institute’s Janelia Research Campus.",
+        "One of the smallest devices illustrates what Arm brings to the project. Anthropic says the software can run on the chip inside a temperature sensor, even with little memory or power to spare.",
+        "An AI agent is a program that can use tools to carry out a task. The agent could run on a factory server and ask that sensor for a reading. The chip can send the answer back without a separate computer to relay the message."
+      ]
+    },
+    {
+      "heading": "How a camera and a robot could share a job",
+      "paragraphs": [
+        "Imagine a factory that makes metal brackets. A robot holds each bracket in front of a camera so the factory can check whether a machine drilled all four holes.",
+        "An engineer setting up that inspection needs to know how to tell the arm where to move and how to trigger the camera at just the right moment. Each manufacturer may have its own software and its own set of commands.",
+        "The Model Hardware Standard, or MHS, gives the equipment makers a common way to describe those functions. Each device needs a piece of software called a driver that translates a request into instructions the machine understands. Once a camera maker writes that driver, engineers could reuse it in other factories running different robots.",
+        "Arm contributed software called Device Connect that lets an AI agent find compatible equipment across a network. In the bracket example, the agent could look for a camera at the inspection station, check whether it was ready and ask it to take a picture once the robot was in place.",
+        "The factory decides which requests to allow. It could let the agent take another photo of a suspect bracket while keeping the robot’s movements under the control of an existing program."
+      ]
+    },
+    {
+      "heading": "What four robot arms did together",
+      "paragraphs": [
+        "In an August account of a test at its headquarters, Universal Robots described how Claude got four robot arms to pass objects to one another.",
+        "Each arm started with a separate job. Given instructions in ordinary language, Claude used MHS to find the four arms on the network and coordinate the handoffs through PolyScope X, the software that controls the robots.",
+        "The company says its own safety system stayed in charge. A robot can tell the agent about a movement limit through MHS, giving the software a chance to change its plan before the robot’s controls have to stop it.",
+        "According to Arm, Universal Robots has also shown that an AI agent can write programs for its robots. The robot maker plans to offer customers the option to use AI agents in PolyScope X."
+      ]
+    },
+    {
+      "heading": "Who will write the drivers?",
+      "paragraphs": [
+        "All four arms in the test came from one manufacturer. Extending that approach to a factory full of different brands depends in part on how many equipment makers build support into their products.",
+        "Chipmakers could give them a head start. Infineon is working to make its chips compatible with MHS. NXP Semiconductors is exploring whether to include support in eIQ, the software it supplies to developers building AI into devices.",
+        "For equipment already on the factory floor, a lot depends on whether the manufacturer still updates its software.",
+        "Luciano Lucas, who leads work on automated laboratories at Danaher, described that problem in an interview with R&D World. A lab instrument can still do its job after 15 years, even if its software has gone years without an upgrade. Getting an AI agent to work with it may require someone to build a custom connection to software the manufacturer has stopped supporting.",
+        "Arm has already made Device Connect available as open source software. Arm, Anthropic and Janelia are preparing to do the same with MHS. For now, companies apply to join the preview.",
+        "A useful test for a factory would be to swap the camera at the bracket station for one from another supplier. Engineers would still have to check that the new camera could spot a missing hole. The payoff would come if they could plug in the new driver and keep the program that coordinates the camera and the arm."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Arm on Device Connect and plans for PolyScope X",
+      "url": "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard"
+    },
+    {
+      "label": "Anthropic on networked equipment and small sensors",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+    },
+    {
+      "label": "Universal Robots on its test with four robot arms",
+      "url": "https://www.universal-robots.com/blog/testing-agentic-physical-ai-univeral-robots-cobots/"
+    },
+    {
+      "label": "Arm’s Device Connect documentation and sensor example",
+      "url": "https://deviceconnect.dev/"
+    },
+    {
+      "label": "Anthropic on how drivers work in the research preview",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-research-preview"
+    },
+    {
+      "label": "R&D World on Arm’s role in developing the standard",
+      "url": "https://www.rdworldonline.com/anthropic-arm-model-hardware-standard-ai-agents/"
+    },
+    {
+      "label": "R&D World interview with Danaher’s Luciano Lucas on older equipment",
+      "url": "https://www.rdworldonline.com/danaher-one-ai-agent-platform-lucas-qa/"
+    },
+    {
+      "label": "Model Hardware Standard research preview and access",
+      "url": "https://www.modelhardwarestandard.com/"
+    }
+  ]
+},
+{
   "slug": "gxo-locus-reebok",
   "title": "GXO deploys 38 Locus Robotics AMRs to fulfill Reebok orders in Europe",
   "summary": "The deployment highlights how logistics companies can automate specific warehouse tasks without replacing entire workflows.",
