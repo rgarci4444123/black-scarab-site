@@ -46,6 +46,128 @@ export type NewsUpdate = {
 
 export const newsUpdates: NewsUpdate[] = [
 {
+  "title": "BYD’s HK$390 million Horizon Robotics deal is a bet on physical AI",
+  "summary": "After investing in humanoid robots and touch sensors, BYD wants a bigger stake in the chipmaker that helps its cars see the road.",
+  "slug": "byd-horizon-robotics-investment-physical-ai",
+  "category": "Capital",
+  "readingTime": "3 min read",
+  "publishedDate": "2026-12-28",
+  "publishedLabel": "December 28, 2026",
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "image": "/images/news/byd-horizon-robotics.png",
+  "imageAlt": "A silver car leaves two red trails across an iridescent silicon wafer.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "keyPoints": [
+    "A BYD subsidiary has agreed to buy about HK$390 million in new Horizon Robotics shares, subject to approvals.",
+    "Horizon says the companies have brought more than 30 vehicle models into production together.",
+    "The companies signed a five year agreement to develop automotive technology and explore robotics."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "BYD plans to invest about HK$390 million in Horizon Robotics as the two companies explore whether the technology behind driver assistance systems can also power robots.",
+        "In November, the Chinese automaker showed how closely those two technologies can work together. At a BYD charging station in Abu Dhabi, a car parks itself and a robotic arm plugs it in.",
+        "The car has to judge how far it is from the charger. The arm has to find a much smaller target, the charging port, and feel how much resistance it meets as it pushes the plug into place.",
+        "Both machines use information from sensors to decide how to move. That is physical AI in practice, and BYD has been investing in the sensors, the computers and the robots themselves."
+      ]
+    },
+    {
+      "heading": "From batteries to cars to robots",
+      "paragraphs": [
+        "BYD started out making rechargeable batteries in Shenzhen in the 1990s. It entered the car business in 2003 and launched the F3DM, a hybrid that drivers could plug in to recharge, five years later.",
+        "Building cars gave BYD a market for its batteries. Today, its cars and the factories that make them give the company two places to put advances in robotics to work.",
+        "In its latest interim report, BYD disclosed investments in AGIBOT, which builds humanoid robots, and PaXini, which makes sensors that let a robot feel what it touches.",
+        "In August, BYD agreed to give PaXini access to its factories to test robots and collect data from manufacturing tasks, according to CnEVPost.",
+        "Consider a robot picking parts from a bin. Each part might sit at a different angle, and the hand needs to sense if a piece starts to slip. A car plant gives engineers a chance to see how often that happens over a full shift."
+      ]
+    },
+    {
+      "heading": "Why Horizon Robotics fits BYD’s strategy",
+      "paragraphs": [
+        "A sensor can tell a machine what is happening around it. The machine still needs a computer to decide what to do with that information. In some BYD cars, Horizon’s Journey 6M chip does that work for the God’s Eye C driver assistance system.",
+        "Horizon says BYD brought that system to cars priced around 100,000 yuan in 2025. By May of that year, more than a million BYD vehicles had already used earlier generations of Journey chips. Across the entire partnership, Horizon counts more than 30 models in production.",
+        "That experience could be valuable in robotics. A machine that needs to react quickly can process camera images on board, saving the time it would take to send them to a remote computer and wait for instructions. The challenge is fitting enough computing power into a machine at a price customers will pay.",
+        "Horizon is designing its next generation of chips with both markets in mind. On December 18 in Shenzhen, it unveiled Journey 7P, which it plans to launch in 2027 for applications including automated driving and consumer robots.",
+        "It also introduced HoloWorld, a collection of software tools for robots. Some help a machine understand where objects are. Others help it move its body or handle what it sees.",
+        "That gives BYD two ways to benefit. As a customer, it could use the chips in machines at its own plants. As a shareholder, it could gain from sales to other robot makers, even if BYD never buys those robots."
+      ]
+    },
+    {
+      "heading": "How much BYD would own",
+      "paragraphs": [
+        "Horizon disclosed two agreements on December 27, both signed two days earlier. One sets the terms for the investment. The other lays out how the companies intend to work together over the next five years.",
+        "Golden Link Worldwide, a subsidiary that BYD owns indirectly, agreed to buy 113.4 million new Horizon shares at HK$3.439 each. The purchase would raise its stake from about 0.02% to 0.73%.",
+        "Golden Link would also receive warrants, giving it three years to buy up to 92.9 million more shares at an initial price of HK$4.20 each. If it exercised all of them at that price, the total investment would reach about HK$780 million and its stake would rise to 1.30%, assuming no other changes to the share count.",
+        "The deal needs approval from Horizon shareholders and the Hong Kong stock exchange. Horizon says it will use the proceeds for everyday business expenses.",
+        "Most of the commercial terms in the partnership agreement are nonbinding, and specific projects require separate contracts. The clearest sign of progress would be an order from BYD for Horizon chips to run a machine outside the car, such as a robot on an assembly line."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Horizon Robotics, Proposed share and warrant issue to Golden Link Worldwide",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700037.pdf"
+    },
+    {
+      "label": "Horizon Robotics, Five year cooperation agreement with BYD",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700021.pdf"
+    },
+    {
+      "label": "Horizon Robotics, BYD investment and the companies’ work on more than 30 models",
+      "url": "https://www.horizon.auto/news/partnership/497"
+    },
+    {
+      "label": "BYD, Interim report on investments in robotics",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082801695.pdf"
+    },
+    {
+      "label": "BYD, From batteries to electric cars",
+      "url": "https://www.byd.com/eu/blog/Hello-we-are-BYD.html"
+    },
+    {
+      "label": "BYD, Robotic charging in Abu Dhabi",
+      "url": "https://media.byd.com/byd-introduces-worlds-first-integrated-solar-energy-storage-flash-charging-and-robotic-charging-system-in-the-abu-dhabi-desert/?lang=eng"
+    },
+    {
+      "label": "CnEVPost, BYD and PaXini’s plans for factory testing",
+      "url": "https://cnevpost.com/2026/08/31/byd-paxini-ties-auto-factories-robots/"
+    },
+    {
+      "label": "Horizon Robotics, Journey 7P and the HoloWorld robotics software",
+      "url": "https://www.horizon.auto/news/technology/495"
+    },
+    {
+      "label": "Horizon Robotics, Journey 6M and the cost of driver assistance",
+      "url": "https://www.horizon.auto/news/product/366"
+    },
+    {
+      "label": "CnEVPost, BYD’s proposed investment and driving technology partnership",
+      "url": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/"
+    },
+    {
+      "label": "Yicai, Horizon’s share price and BYD’s potential stake",
+      "url": "https://www.yicaiglobal.com/news/horizon-robotics-drops-after-revealing-byd-to-invest-usd995-million-to-boost-stake-in-chinese-smart-driving-tech-firm"
+    }
+  ],
+  "publishedAt": "2026-12-28T20:39:18Z",
+  "taxonomy": {
+    "primaryIndustry": "transportation-mobility",
+    "technologies": [
+      "edge-ai",
+      "embodied-ai",
+      "autonomous-vehicles"
+    ],
+    "applications": [
+      "autonomous-driving"
+    ]
+  },
+  "cardImageAspect": "wide"
+},
+{
   "slug": "agility-digit-air-force-inspection",
   "title": "Agility’s Digit is set to join a US Air Force aircraft inspection team",
   "summary": "Asylon Robotics wants one person to oversee at least five robots in a Georgia aircraft depot, including a humanoid that can use its hands.",
