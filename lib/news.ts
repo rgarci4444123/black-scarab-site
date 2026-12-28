@@ -46,6 +46,124 @@ export type NewsUpdate = {
 
 export const newsUpdates: NewsUpdate[] = [
 {
+  "title": "UBTECH and Molly Tea open a robotic tea shop in Shenzhen",
+  "summary": "Molly Tea is testing whether robots can draw a crowd and still keep the line moving.",
+  "slug": "ubtech-molly-tea-robotic-tea-shop-shenzhen",
+  "category": "Deployment",
+  "readingTime": "3 min read",
+  "publishedDate": "2026-12-28",
+  "publishedLabel": "December 28, 2026",
+  "author": {
+    "name": "Rodolfo Garcia Calderoni, CFA",
+    "href": "/about"
+  },
+  "image": "/images/news/ubtech-molly-tea.png",
+  "imageAlt": "A robotic gripper pours milk tea over ice, seen from inside the cup.",
+  "imageCaption": "Editorial illustration by Black Scarab.",
+  "keyPoints": [
+    "Molly Tea operates the shop inside the UBTECH Robotics Building.",
+    "A local reporter saw the three arms make a cup of milk tea within two minutes at a preview.",
+    "Staff restock ingredients, maintain the machines and help customers with more complicated requests."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "UBTECH and Molly Tea opened a tea shop in Shenzhen on December 28 where three robotic arms make the drinks and humanoid robots entertain the guests.",
+        "At a preview four days earlier, a reporter from Shenzhen Economic Daily watched Walker C1, a tall humanoid robot, host a tasting. It told guests that the arms behind the counter had made the drinks they were holding. Then it gave a group of small robots on the counter their cue to dance.",
+        "Some of the shop’s customers will miss the entire performance. Molly Tea runs the store and plans to take delivery orders, UBTECH’s chief financial officer told China Fund News.",
+        "For someone ordering tea from an office, the most interesting robot in the building may be the one that seals the cup."
+      ]
+    },
+    {
+      "heading": "Three arms share the counter",
+      "paragraphs": [
+        "The shop sits on the ground floor of the UBTECH Robotics Building in Shenzhen, the city where Molly Tea opened its first store. The chain specializes in Chinese teas scented with flowers such as jasmine.",
+        "At the new shop, the arm on the left picks up a cup and adds ice. The middle arm mixes tea and milk and pours the drink. The arm on the right labels the cup, seals it and sends it out for pickup.",
+        "Shenzhen Economic Daily reported that the process took no more than two minutes at the preview. UBTECH credits its partner Youhai Innovation with the three arms. According to 36Kr, software keeps a record of each step.",
+        "Each new drink on the menu means teaching staff a new recipe. UBTECH’s finance chief told China Fund News that automating the work could reduce mistakes and keep drinks tasting consistent across stores.",
+        "Employees restock ingredients, maintain the equipment and step in when something goes wrong. They handle the customer requests that take more than a quick answer."
+      ]
+    },
+    {
+      "heading": "The robots customers meet",
+      "paragraphs": [
+        "At the entrance, customers can tap a screen on a robot called Cruzr 1S and ask it to recommend a drink. Near the ordering area, Walker C1 answers questions about the shop and poses for photos. Ask for a picture and it can make a heart with its hands.",
+        "Another humanoid, U1 Pro, chats with customers near the register. On the counter, the little robots that danced at the tasting can also sing and perform martial arts routines, according to UBTECH.",
+        "The company’s chief executive, Zhou Jian, said this was UBTECH’s first commercial partnership with a tea brand.",
+        "A visitor might walk in to get a picture with Walker. A regular who stops by on the way back to work may care more about how quickly the line moves."
+      ],
+      "image": {
+        "src": "/images/news/ubtech-molly-tea-robots-teal.png",
+        "width": 1672,
+        "height": 941,
+        "alt": "Three robots stand at the Molly Tea entrance. The middle robot waves while the other two hold fuchsia cups.",
+        "caption": "Black Scarab illustration based on a photograph by UBTECH."
+      }
+    },
+    {
+      "heading": "When the afternoon orders arrive together",
+      "paragraphs": [
+        "The time it takes to make one cup tells us little about how long that regular will wait. The important number during a rush is the time between finished drinks.",
+        "Imagine three coworkers ordering milk tea together. While the last arm seals the first cup, the middle arm could already be mixing the second drink and the first arm could be adding ice to the third. How closely those jobs can overlap determines how quickly the group gets its order.",
+        "Now add a delivery driver waiting for four more drinks. All seven cups need a seal and a label. If the last arm falls behind, the shop could have plenty of tea ready to pour and a line of people waiting to leave.",
+        "UBTECH’s finance chief sees another opportunity later in the day. He told Shenzhen Economic Daily that he once wanted milk tea while watching a game late at night and could find nowhere to buy it. As he pointed out, rent covers the hours when the shop is closed, too.",
+        "Staying open later could bring in more sales from the same space. Whether those extra cups pay for the staff and equipment needed to keep the counter running will depend on how many people share his late night craving."
+      ]
+    },
+    {
+      "heading": "Which robots earn a second location?",
+      "paragraphs": [
+        "UBTECH says it wants to see how the system handles the afternoon rush and how quickly it can get the robots working in a different shop. Molly Tea could track how often visitors return and how long delivery drivers wait to collect orders.",
+        "UBTECH’s finance chief said the store’s results will determine whether the partners expand. Even then, the next location might look quite different.",
+        "A busy delivery shop might want the three arms and leave the dance troupe in Shenzhen."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "UBTECH Robotics, The shop opens and UBTECH describes each robot’s job",
+      "url": "https://q.futunn.com/feed/117863820623880"
+    },
+    {
+      "label": "36Kr, Opening day in Shenzhen",
+      "url": "https://eu.36kr.com/zh/p/4131369112790528"
+    },
+    {
+      "label": "Shenzhen Economic Daily, A reporter watches the three arms make milk tea",
+      "url": "https://www.sohu.com/a/1119826691_121010226"
+    },
+    {
+      "label": "China Fund News, UBTECH’s finance chief on delivery orders and expansion",
+      "url": "https://caifuhao.eastmoney.com/news/20261224225519400818960"
+    },
+    {
+      "label": "Molly Tea, The company’s origins in Shenzhen",
+      "url": "https://ca.mollytea.com/about-us/"
+    },
+    {
+      "label": "UBTECH Robotics, Walker C1 and its work in customer service",
+      "url": "https://www.ubtrobot.com/en/humanoid/products/walker-c1/"
+    }
+  ],
+  "publishedAt": "2026-12-28T20:57:10Z",
+  "taxonomy": {
+    "primaryIndustry": "hospitality-services",
+    "relevantIndustries": [
+      "retail"
+    ],
+    "technologies": [
+      "humanoid-robotics",
+      "manipulation",
+      "embodied-ai"
+    ],
+    "applications": [
+      "packaging"
+    ]
+  },
+  "cardImageAspect": "wide"
+},
+{
   "title": "BYD’s HK$390 million Horizon Robotics deal is a bet on physical AI",
   "summary": "After investing in humanoid robots and touch sensors, BYD wants a bigger stake in the chipmaker that helps its cars see the road.",
   "slug": "byd-horizon-robotics-investment-physical-ai",
