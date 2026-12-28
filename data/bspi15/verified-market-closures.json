@@ -70,5 +70,56 @@
     "verifiedAt": "2026-11-27T12:35:10.729627+00:00",
     "verificationMethod": "Official exchange calendars independently retrieved and checked for the exact exchange-local date.",
     "additionalSourceUrl": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
+  },
+  {
+    "mic": "XETR",
+    "name": "Christmas Eve and Christmas Day",
+    "from": "2026-12-24",
+    "through": "2026-12-25",
+    "sourceUrl": "https://www.cashmarket.deutsche-boerse.com/resource/blob/4580826/3e974decb414d6769cc2bc8e601f6c9a/data/xetra-trading-calendar-2026.pdf",
+    "evidence": "Deutsche Börse’s 2026 Xetra cash market calendar lists December 24 and 25 as non-trading dates. Siemens carries the December 23 close of EUR 263.55 on both sessions.",
+    "verifiedAt": "2026-12-28T20:17:32.249986+00:00",
+    "verificationMethod": "Checked official 2026 exchange trading calendar for each local session."
+  },
+  {
+    "mic": "XSTO",
+    "name": "Christmas Eve and Christmas Day",
+    "from": "2026-12-24",
+    "through": "2026-12-25",
+    "sourceUrl": "https://www.nasdaq.com/european-market-activity/trading-hours?market=stockholm",
+    "evidence": "Nasdaq Nordic’s 2026 equity schedule lists Stockholm closed December 24 and 25. Hexagon carries the December 23 close of SEK 108.50 on both sessions.",
+    "verifiedAt": "2026-12-28T20:17:32.249986+00:00",
+    "verificationMethod": "Checked official 2026 exchange trading calendar for each local session."
+  },
+  {
+    "mic": "XNAS",
+    "name": "Christmas Day",
+    "from": "2026-12-25",
+    "through": "2026-12-25",
+    "sourceUrl": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+    "evidence": "Nasdaq’s 2026 US calendar lists a 1 p.m. Eastern close on December 24 and a full closure on December 25. Carry December 24 closes for the Nasdaq listings, including Ouster.",
+    "verifiedAt": "2026-12-28T20:17:32.249986+00:00",
+    "verificationMethod": "Checked official 2026 exchange trading calendar for each local session."
+  },
+  {
+    "mic": "XNYS",
+    "name": "Christmas Day",
+    "from": "2026-12-25",
+    "through": "2026-12-25",
+    "sourceUrl": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx",
+    "evidence": "NYSE Group’s 2026 cash equity calendar lists an early close December 24 and a full closure December 25. Carry the December 24 Rockwell Automation close.",
+    "verifiedAt": "2026-12-28T20:17:32.249986+00:00",
+    "verificationMethod": "Checked official 2026 exchange trading calendar for each local session."
+  },
+  {
+    "mic": "INDX",
+    "name": "Christmas Day",
+    "from": "2026-12-25",
+    "through": "2026-12-25",
+    "sourceUrl": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx",
+    "evidence": "NYSE and Nasdaq calendars independently confirm a full US cash market closure December 25. Carry the December 24 S&P 500 and Nasdaq Composite closing levels.",
+    "verifiedAt": "2026-12-28T20:17:32.249986+00:00",
+    "verificationMethod": "Checked official 2026 exchange trading calendar for each local session.",
+    "additionalSourceUrl": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
   }
 ]

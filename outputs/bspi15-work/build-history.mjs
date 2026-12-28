@@ -33,7 +33,7 @@ function micExceptionFor(ticker, symbol, mic, api, date) {
 }
 assert.equal(instruments.length, 17);
 assert.equal(canonical[0].Date, '2026-10-01');
-const observations = audit.validatedObservations.map(o=>({Date:o.date,Ticker:o.ticker,'Marketstack Symbol':o.sourceSymbol,MIC:o.mic,'API Version':o.sourceApi,Close:o.close,'Validated Close':o.validatedClose,'Adjusted Close':o.adjustedClose,Dividend:o.dividend,'Split Factor':o.splitFactor}));
+const observations = audit.validatedObservations.filter(o=>!o.closedMarketRepeat).map(o=>({Date:o.date,Ticker:o.ticker,'Marketstack Symbol':o.sourceSymbol,MIC:o.mic,'API Version':o.sourceApi,Close:o.close,'Validated Close':o.validatedClose,'Adjusted Close':o.adjustedClose,Dividend:o.dividend,'Split Factor':o.splitFactor}));
 const source = new Map(observations.map(row => [row.Date + ':' + row.Ticker, row]));
 let ledger;
 try { ledger = JSON.parse(await fs.readFile(ledgerPath, 'utf8')); }

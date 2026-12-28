@@ -1,3 +1,4 @@
+import { classifyClosedMarketRows, matchesClosedMarketRepeat, verifiedClosureFor } from "./bspi15-dates.mjs";
 import fs from "node:fs/promises";
 import path from "node:path";
 import nextEnv from "@next/env";
@@ -208,6 +209,10 @@ const sourceRows = [
     dividend: Number(row.dividend ?? 0),
     splitFactor: Number(row.split_factor ?? 1),
     sourceApi: row.sourceApi,
+    ...(verifiedClosureFor(instrument["Expected MIC"], row.date.slice(0, 10), verifiedMarketClosures)
+      ? { hasTradingActivity: Number(row.volume ?? 0) !== 0
+          || [row.open, row.high, row.low].some(value => value != null && Number(value) !== Number(row.close)) }
+      : {}),
   };
 });
 
@@ -276,26 +281,25 @@ const comparisons = sourceRows
   });
 
 const mismatches = comparisons.filter((comparison) => comparison.status === "mismatch");
+const tradingRows = classifyClosedMarketRows(sourceRows, verifiedMarketClosures);
 const sourceByDateAndTicker = new Map(
-  sourceRows.map((row) => [`${row.date}|${row.ticker}`, row]),
+  tradingRows.map((row) => [`${row.date}|${row.ticker}`, row]),
 );
 const canonicalDates = closes
   .map((row) => row.Date)
   .filter((date) => date >= dateFrom && date <= dateTo);
 const verifiedClosures = [];
 function checkMissing(date, instrument, canonicalClose = null) {
-  const previous = sourceRows
+  const previous = tradingRows
     .filter((row) => row.ticker === instrument.Ticker && row.date < date)
     .sort((left, right) => right.date.localeCompare(left.date))[0];
-  const closure = verifiedMarketClosures.find((entry) =>
-    entry.mic === instrument["Expected MIC"]
-    && entry.from <= date && date <= entry.through
-    && entry.sourceUrl && entry.evidence && entry.verifiedAt,
-  );
+  const closure = verifiedClosureFor(instrument["Expected MIC"], date, verifiedMarketClosures);
+  const repeat = sourceRows.find(row => row.date === date && row.ticker === instrument.Ticker);
   const validCarry = closure && previous
     && (previous.mic === instrument["Expected MIC"] || approvedProviderMicException(previous, providerMicExceptions))
     && Number.isFinite(previous.close) && previous.close > 0
-    && (canonicalClose === null || canonicalClose === previous.validatedClose);
+    && (canonicalClose === null || canonicalClose === previous.validatedClose)
+    && (!repeat || matchesClosedMarketRepeat(repeat, previous));
   const detail = {
     date, ticker: instrument.Ticker,
     sourceSymbol: instrument["Marketstack Symbol"],
@@ -306,6 +310,7 @@ function checkMissing(date, instrument, canonicalClose = null) {
   if (validCarry) {
     verifiedClosures.push({ ...detail, holiday: closure.name,
       sourceUrl: closure.sourceUrl, evidence: closure.evidence,
+      ...(repeat ? { providerRepeat: repeat } : {}),
       canonicalClose, status: "verified-market-closure" });
     return null;
   }
@@ -335,7 +340,7 @@ const duplicateObservations = sourceRows.filter((row) => {
 const paginationErrors = [constituentResult, benchmarkResult]
   .filter((result) => result.response.pagination?.total > result.response.data.length)
   .map((result) => ({ requestUrl: result.requestUrl, pagination: result.response.pagination }));
-const requiredDateObservations = sourceRows.filter((row) => row.date === dateTo);
+const requiredDateObservations = tradingRows.filter((row) => row.date === dateTo);
 const passed = priceValidationErrors.length === 0 && corporateActionErrors.length === 0
   && identityErrors.length === 0 && mismatches.length === 0
   && missingSourceObservations.length === 0 && missingRequiredObservations.length === 0
@@ -397,6 +402,7 @@ const audit = {
     approvedProviderMicObservations: approvedMicObservations.length,
     missingSourceObservations: missingSourceObservations.length,
     verifiedClosureObservations: new Set(verifiedClosures.map((row) => `${row.date}|${row.ticker}`)).size,
+    closedMarketRepeats: sourceRows.filter(row => row.closedMarketRepeat).length,
     requiredDateObservations: requiredDateObservations.length,
     missingRequiredObservations: missingRequiredObservations.length,
     invalidObservations: invalidObservations.length,

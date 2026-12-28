@@ -1,3 +1,4 @@
+import { classifyClosedMarketRows, matchesClosedMarketRepeat } from "./bspi15-dates.mjs";
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
@@ -67,4 +68,22 @@ test('Inconsistent or stalled Marketstack pagination fails',async()=>{
  const {collectMarketstackPages}=await import('./bspi15-marketstack-pages.mjs');
  await assert.rejects(collectMarketstackPages(async()=>({pagination:{limit:2,offset:0,count:0,total:3},data:[]})));
  let n=0;await assert.rejects(collectMarketstackPages(async offset=>({pagination:{limit:1,offset,count:1,total:++n===1?2:3},data:[{close:1}]})));
+});
+
+test('Only verified closures can classify a repeated quote as a carry', () => {
+  const closure = { mic: 'XNAS', from: '2026-12-25', through: '2026-12-25',
+    sourceUrl: 'https://www.nasdaq.com/market-activity/stock-market-holiday-schedule',
+    evidence: 'Full closure', verifiedAt: '2026-12-28' };
+  const prior = { expectedMic: 'XNAS', date: '2026-12-24', validatedClose: 28.91 };
+  const repeated = { ...prior, date: '2026-12-25', close: 28.91, dividend: 0, splitFactor: 1 };
+  const openMarket = { ...repeated, expectedMic: 'XJPX' };
+  assert.deepEqual(classifyClosedMarketRows([prior, repeated, openMarket], [closure]), [prior, openMarket]);
+  assert.equal(repeated.closedMarketRepeat, true);
+  assert.equal(matchesClosedMarketRepeat(repeated, prior), true);
+  for (const mismatch of [{ close: 28.92 }, { validatedClose: 28.92 }, { dividend: 1 },
+    { splitFactor: 2 }, { hasTradingActivity: true }]) {
+    assert.equal(matchesClosedMarketRepeat({ ...repeated, ...mismatch }, prior), false);
+  }
+  const unverified = { ...openMarket, expectedMic: 'XNAS' };
+  assert.deepEqual(classifyClosedMarketRows([unverified], [{ ...closure, evidence: '' }]), [unverified]);
 });
