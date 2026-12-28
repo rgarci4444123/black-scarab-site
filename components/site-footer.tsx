@@ -22,6 +22,17 @@ function SocialLogo({ label, dark }: { label: string; dark: boolean }) {
     );
   }
 
+  if (label === "YouTube") {
+    return (
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+        <path
+          fillRule="evenodd"
+          d="M12 3.5s7.5 0 9.37.5a3 3 0 0 1 2.12 2.12C24 8 24 12 24 12s0 4-.51 5.88A3 3 0 0 1 21.37 20c-1.87.5-9.37.5-9.37.5s-7.5 0-9.37-.5a3 3 0 0 1-2.12-2.12C0 16 0 12 0 12s0-4 .51-5.88A3 3 0 0 1 2.63 4C4.5 3.5 12 3.5 12 3.5ZM9.6 8.4v7.2L15.84 12Z"
+        />
+      </svg>
+    );
+  }
+
   return (
     <svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true">
       <circle cx="12" cy="12" r="11" fill="currentColor" />
