@@ -1165,3 +1165,20 @@ Date,Ticker,Company,Marketstack Symbol,MIC,Currency,Type,Close,Adjusted Close,Di
 2026-12-25,OUST,Ouster,OUST,XNYS,USD,Constituent,28.91,28.91,0,1,v2
 2026-12-25,ROK,Rockwell Automation,ROK,XNYS,USD,Constituent,404.33,404.33,0,1,v2
 2026-12-25,TER,Teradyne,TER,XNAS,USD,Constituent,220.35,220.35,0,1,v2
+2026-12-28,002747,Estun Automation,002747.SZ,XSHE,CNY,Constituent,26.9,26.9,0,1,v2
+2026-12-28,300124,Inovance,300124.SZ,XSHE,CNY,Constituent,58.8,58.8,0,1,v2
+2026-12-28,6268,Nabtesco,6268.T,XJPX,JPY,Constituent,4405,4364,0,1,v2
+2026-12-28,6383,Daifuku,6383.T,XJPX,JPY,Constituent,4697,4647,0,1,v2
+2026-12-28,6506,Yaskawa Electric,6506.T,XJPX,JPY,Constituent,4406,4406,0,1,v2
+2026-12-28,6861,Keyence,6861.T,XJPX,JPY,Constituent,15565,15565,0,1,v2
+2026-12-28,6954,FANUC,6954.T,XJPX,JPY,Constituent,6125,6125,0,1,v2
+2026-12-28,CGNX,Cognex,CGNX,XNAS,USD,Constituent,49.18,49.18,0,1,v2
+2026-12-28,HEXA B,Hexagon,HEXA-B.ST,XSTO,SEK,Constituent,108.4,108.4,0,1,v2
+2026-12-28,HSAI,Hesai,HSAI,XNAS,USD,Constituent,16.99,16.99,0,1,v2
+2026-12-28,Nasdaq Composite,Nasdaq Composite,IXIC.INDX,INDX,USD,Benchmark,25090.6309,25090.6309,0,1,v1
+2026-12-28,NXPI,NXP Semiconductors,NXPI,XNAS,USD,Constituent,271.95,271.95,0,1,v2
+2026-12-28,OUST,Ouster,OUST,XNYS,USD,Constituent,28.72,28.72,0,1,v2
+2026-12-28,ROK,Rockwell Automation,ROK,XNYS,USD,Constituent,404.94,404.94,0,1,v2
+2026-12-28,S&P 500,S&P 500,GSPC.INDX,INDX,USD,Benchmark,7418.97,7418.97,0,1,v1
+2026-12-28,SIE,Siemens,SIE.DE,XETR,EUR,Constituent,264.9,264.9,0,1,v2
+2026-12-28,TER,Teradyne,TER,XNAS,USD,Constituent,228.06,228.06,0,1,v2
